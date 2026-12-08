@@ -49,7 +49,7 @@ const decemberEvents: (ChurchEvent & { date: string })[] = [
   { date: "2026-12-09", when: "Wednesday, December 9", title: "Deacons’ Meeting", detail: "" },
   { date: "2026-12-10", when: "Thursday, December 10", title: "Pastor Troy Masterson in LBA Chapel", detail: "11:30 AM" },
   { date: "2026-12-12", when: "Saturday, December 12", title: "Outreach Ministry", detail: "9:30 AM" },
-  { date: "2026-12-13", when: "Sunday, December 13", title: "Christmas Village", detail: "5:30–7:30 PM" },
+  { date: "2026-12-13", when: "Sunday, December 13", title: "Christmas Village", detail: "5:30–7:30 PM · Free to the public" },
   { date: "2026-12-16", when: "Wednesday, December 16", title: "Annual Church Meeting & Vote", detail: "" },
   { date: "2026-12-18", when: "Friday, December 18", title: "LBA Half Day", detail: "" },
   { date: "2026-12-18", when: "Friday, December 18", title: "Trustees’ Meeting", detail: "5:00 PM" },
@@ -124,22 +124,14 @@ export default function EventsPage() {
               </div>
             ) : null}
 
-            <div className="mb-16 overflow-hidden rounded-3xl border border-cream-dark bg-cream shadow-sm">
-              <img
-                src="/events/att-lasdiary62rrgqnz2mbjfvol-eypilbox7oc3b-fif0.jpeg"
-                alt="Thanksgiving Praise Service — Sunday, November 22 at 10 AM"
-                className="w-full h-auto block"
-              />
+            <div id="christmas-village" className="mb-16 overflow-hidden rounded-3xl border border-cream-dark bg-cream shadow-sm">
               <div className="p-8 md:p-10">
-                <p className="text-xs font-bold tracking-[0.18em] uppercase text-gold-dark mb-2">Sunday, November 22 · 10:00 AM</p>
-                <h2 className="font-serif text-3xl md:text-4xl font-bold text-text-dark mb-4">Thanksgiving Praise Service</h2>
-                <p className="text-text-body leading-relaxed max-w-3xl">Join us as we give thanks and praise to God together. No Small Groups that morning.</p>
+                <p className="text-xs font-bold tracking-[0.18em] uppercase text-gold-dark mb-2">Sunday, December 13 · 5:30–7:30 PM</p>
+                <h2 className="font-serif text-3xl md:text-4xl font-bold text-text-dark mb-4">Christmas Village</h2>
+                <p className="font-bold text-text-dark mb-3">Free to the Public</p>
+                <p className="text-text-body leading-relaxed max-w-3xl">Bring the whole family for crafts, games, a gift for every child, food, hot chocolate, apple cider, and much more!</p>
+                <p className="text-text-body mt-4">Liberty Baptist Church · 4249 Bahia Vista Street at McIntosh, Sarasota, Florida</p>
               </div>
-            </div>
-
-            <div className="mb-12 p-7 rounded-2xl border border-cream-dark bg-cream">
-              <h2 className="font-serif text-2xl font-bold text-text-dark mb-3">Thanksgiving Week Schedule</h2>
-              <p className="text-text-body leading-relaxed">No Wednesday service on November 25. The church office will be closed and Liberty Baptist Academy will be on Thanksgiving break November 23–27. There will be no Outreach Ministry on November 21 or 28.</p>
             </div>
 
             <div className="mb-12 p-7 rounded-2xl border border-cream-dark bg-cream">
