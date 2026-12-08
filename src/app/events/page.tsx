@@ -139,6 +139,13 @@ export default function EventsPage() {
               </div>
             </div>
 
+            <div id="christmas-eve" className="mb-12 p-8 md:p-10 rounded-3xl border border-cream-dark bg-cream shadow-sm">
+              <p className="text-xs font-bold tracking-[0.18em] uppercase text-gold-dark mb-2">Thursday, December 24 · 5:00 PM</p>
+              <h2 className="font-serif text-3xl md:text-4xl font-bold text-text-dark mb-4">Christmas Eve Candlelight Service</h2>
+              <p className="text-text-body leading-relaxed">Join us for a special Christmas Eve candlelight service as we celebrate the birth of Jesus Christ. Bring your family and friends!</p>
+              <p className="text-text-body mt-4">Liberty Baptist Church · 4249 Bahia Vista Street, Sarasota, Florida</p>
+            </div>
+
             <div className="mb-12 p-7 rounded-2xl border border-cream-dark bg-cream">
               <h2 className="font-serif text-2xl font-bold text-text-dark mb-3">Christmas &amp; New Year Schedule</h2>
               <p className="text-text-body leading-relaxed">The church office and Liberty Baptist Academy will be on Christmas break through January 5. There will be no Wednesday services on December 23 or 30, and no Outreach Ministry on December 19 or 26. December 20 and 27 will each have one Sunday service at 10:00 AM.</p>
