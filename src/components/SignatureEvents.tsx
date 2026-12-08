@@ -27,8 +27,12 @@ export default function SignatureEvents() {
 
         <AnimateOnScroll>
           <div className="relative overflow-hidden rounded-3xl bg-brown-deep shadow-xl mb-8">
-            <div className="grid">
-
+            <div className="grid lg:grid-cols-[1.15fr_0.85fr] items-center">
+              <img
+                src="/events/b037a8ad-2efb-4640-b0cd-7b28f018e2e2.png"
+                alt="Christmas Village — December 13, 5:30–7:30 PM, free to the public"
+                className="w-full h-auto block"
+              />
               <div className="p-9 md:p-14 flex flex-col justify-center">
                 <span className="inline-block text-xs font-bold tracking-[0.2em] uppercase text-gold-light mb-4">
                   Sunday, December 13 · 5:30–7:30 PM
