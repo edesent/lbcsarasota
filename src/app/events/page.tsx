@@ -125,6 +125,11 @@ export default function EventsPage() {
             ) : null}
 
             <div id="christmas-village" className="mb-16 overflow-hidden rounded-3xl border border-cream-dark bg-cream shadow-sm">
+              <img
+                src="/events/b037a8ad-2efb-4640-b0cd-7b28f018e2e2.png"
+                alt="Christmas Village — December 13, 5:30–7:30 PM, free to the public"
+                className="w-full h-auto block"
+              />
               <div className="p-8 md:p-10">
                 <p className="text-xs font-bold tracking-[0.18em] uppercase text-gold-dark mb-2">Sunday, December 13 · 5:30–7:30 PM</p>
                 <h2 className="font-serif text-3xl md:text-4xl font-bold text-text-dark mb-4">Christmas Village</h2>
