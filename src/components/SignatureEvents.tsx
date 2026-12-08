@@ -2,9 +2,9 @@ import Link from "next/link";
 import AnimateOnScroll from "./AnimateOnScroll";
 
 const upcomingEvents = [
-  { label: "Christmas Village Meeting", detail: "Sunday, November 15 — following the morning service." },
-  { label: "Outreach Ministry", detail: "Saturday, November 7 and 14 at 9:30 AM. No outreach November 21 or 28." },
-  { label: "Thanksgiving Week", detail: "No Wednesday service November 25; church office closed and LBA on Thanksgiving break November 23–27." },
+  { label: "Christmas Service & Christmas Offering", detail: "Sunday, December 20 — one service at 10:00 AM." },
+  { label: "Christmas Eve Candlelight Service", detail: "Thursday, December 24 at 5:00 PM." },
+  { label: "New Year’s Service", detail: "Sunday, December 27 — one service at 10:00 AM." },
 ];
 
 export default function SignatureEvents() {
@@ -27,40 +27,31 @@ export default function SignatureEvents() {
 
         <AnimateOnScroll>
           <div className="relative overflow-hidden rounded-3xl bg-brown-deep shadow-xl mb-8">
-            <div className="grid lg:grid-cols-[0.95fr_1.05fr]">
-              <div className="relative min-h-[320px] lg:min-h-[470px] overflow-hidden bg-brown-deep">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/events/att-lasdiary62rrgqnz2mbjfvol-eypilbox7oc3b-fif0.jpeg"
-                  alt="Thanksgiving Praise Service at Liberty Baptist Church"
-                  className="absolute inset-0 w-full h-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-brown-deep/65 via-brown-deep/10 to-transparent" />
-              </div>
+            <div className="grid">
 
               <div className="p-9 md:p-14 flex flex-col justify-center">
                 <span className="inline-block text-xs font-bold tracking-[0.2em] uppercase text-gold-light mb-4">
-                  Sunday, November 22 · 10:00 AM
+                  Sunday, December 13 · 5:30–7:30 PM
                 </span>
                 <h3 className="font-serif text-3xl md:text-5xl font-bold text-white leading-tight mb-3">
-                  Thanksgiving Praise Service
+                  Christmas Village
                 </h3>
                 <p className="font-serif text-xl md:text-2xl italic text-gold-light mb-5">
-                  A Special Sunday of Thanksgiving
+                  Free to the Public
                 </p>
                 <p className="text-white/78 leading-relaxed mb-7 max-w-2xl">
-                  Join us for a special morning of praise and thanksgiving as we give thanks to God together. There will be no Small Groups that morning.
+                  Bring the whole family for crafts, games, a gift for every child, food, hot chocolate, apple cider, and much more! Join us at 4249 Bahia Vista Street at McIntosh in Sarasota.
                 </p>
                 <div className="flex flex-wrap gap-3 text-sm text-white/80 mb-8">
-                  <span className="rounded-full border border-white/20 px-4 py-2">November 22</span>
-                  <span className="rounded-full border border-white/20 px-4 py-2">10:00 AM</span>
+                  <span className="rounded-full border border-white/20 px-4 py-2">December 13</span>
+                  <span className="rounded-full border border-white/20 px-4 py-2">5:30–7:30 PM</span>
                   <span className="rounded-full border border-white/20 px-4 py-2">Sarasota, Florida</span>
                 </div>
                 <a
-                  href="#services"
+                  href="/events#christmas-village"
                   className="inline-block self-start bg-gold text-brown-deep font-semibold text-sm tracking-wide uppercase px-8 py-3.5 rounded-full hover:bg-gold-light hover:-translate-y-0.5 hover:shadow-lg transition-all"
                 >
-                  Plan Your Visit
+                  Event Details
                 </a>
               </div>
             </div>
