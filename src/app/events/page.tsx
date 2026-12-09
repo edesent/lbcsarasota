@@ -146,6 +146,7 @@ export default function EventsPage() {
               <h2 className="font-serif text-3xl md:text-4xl font-bold text-text-dark mb-4">Christmas Eve Candlelight Service</h2>
               <p className="text-text-body leading-relaxed">Join us for a special Christmas Eve candlelight service as we celebrate the birth of Jesus Christ. Bring your family and friends!</p>
               <p className="text-text-body mt-4">Liberty Baptist Church · 4249 Bahia Vista Street, Sarasota, Florida</p>
+              </div>
             </div>
 
             <div className="mb-12 p-7 rounded-2xl border border-cream-dark bg-cream">
