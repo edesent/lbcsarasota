@@ -139,7 +139,9 @@ export default function EventsPage() {
               </div>
             </div>
 
-            <div id="christmas-eve" className="mb-12 p-8 md:p-10 rounded-3xl border border-cream-dark bg-cream shadow-sm">
+            <div id="christmas-eve" className="mb-12 overflow-hidden rounded-3xl border border-cream-dark bg-cream shadow-sm">
+              <img src="/img-5846.png" alt="Candlelight Christmas Eve Service — December 24 at 5:00 PM" className="w-full h-auto block" />
+              <div className="p-8 md:p-10">
               <p className="text-xs font-bold tracking-[0.18em] uppercase text-gold-dark mb-2">Thursday, December 24 · 5:00 PM</p>
               <h2 className="font-serif text-3xl md:text-4xl font-bold text-text-dark mb-4">Christmas Eve Candlelight Service</h2>
               <p className="text-text-body leading-relaxed">Join us for a special Christmas Eve candlelight service as we celebrate the birth of Jesus Christ. Bring your family and friends!</p>
