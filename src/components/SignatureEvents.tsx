@@ -8,6 +8,9 @@ const upcomingEvents = [
 ];
 
 export default function SignatureEvents() {
+  const now = Date.now();
+  const villageOver = now >= Date.parse("2026-12-14T00:00:00-05:00");
+  const eveOver = now >= Date.parse("2026-12-25T00:00:00-05:00");
   return (
     <section id="events" className="py-24 md:py-28 bg-warm-white">
       <div className="max-w-7xl mx-auto px-6">
@@ -20,11 +23,12 @@ export default function SignatureEvents() {
               Join Us for Our <em className="text-brown-light italic">Next Big Day.</em>
             </h2>
             <p className="text-text-body mt-4 leading-relaxed">
-              We&rsquo;d love to have you with us. Here&rsquo;s the next special Sunday on the calendar at Liberty.
+              We&rsquo;d love to have you with us. Here&rsquo;s the next special event on the calendar at Liberty.
             </p>
           </div>
         </AnimateOnScroll>
 
+        {!villageOver ? (
         <AnimateOnScroll>
           <div className="relative overflow-hidden rounded-3xl bg-brown-deep shadow-xl mb-8">
             <div className="grid lg:grid-cols-[1.15fr_0.85fr] items-center">
@@ -61,6 +65,44 @@ export default function SignatureEvents() {
             </div>
           </div>
         </AnimateOnScroll>
+        ) : !eveOver ? (
+        <AnimateOnScroll>
+          <div className="relative overflow-hidden rounded-3xl bg-brown-deep shadow-xl mb-8">
+            <div className="grid lg:grid-cols-[1.15fr_0.85fr] items-center">
+              <img
+                src="/img-5846.png"
+                alt="Candlelight Christmas Eve Service — December 24 at 5:00 PM"
+                className="w-full h-auto block"
+              />
+              <div className="p-9 md:p-14 flex flex-col justify-center">
+                <span className="inline-block text-xs font-bold tracking-[0.2em] uppercase text-gold-light mb-4">
+                  Thursday, December 24 · 5:00 PM
+                </span>
+                <h3 className="font-serif text-3xl md:text-5xl font-bold text-white leading-tight mb-3">
+                  Candlelight Christmas Eve Service
+                </h3>
+                <p className="font-serif text-xl md:text-2xl italic text-gold-light mb-5">
+                  A beautiful, meaningful service
+                </p>
+                <p className="text-white/78 leading-relaxed mb-7 max-w-2xl">
+                  Join us as we celebrate the birth of Jesus Christ. Bring your family and friends to 4249 Bahia Vista Street in Sarasota.
+                </p>
+                <div className="flex flex-wrap gap-3 text-sm text-white/80 mb-8">
+                  <span className="rounded-full border border-white/20 px-4 py-2">December 24</span>
+                  <span className="rounded-full border border-white/20 px-4 py-2">5:00 PM</span>
+                  <span className="rounded-full border border-white/20 px-4 py-2">Sarasota, Florida</span>
+                </div>
+                <a
+                  href="/events#christmas-eve"
+                  className="inline-block self-start bg-gold text-brown-deep font-semibold text-sm tracking-wide uppercase px-8 py-3.5 rounded-full hover:bg-gold-light hover:-translate-y-0.5 hover:shadow-lg transition-all"
+                >
+                  Event Details
+                </a>
+              </div>
+            </div>
+          </div>
+        </AnimateOnScroll>
+        ) : null}
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 mb-12">
           {upcomingEvents.map((event, i) => (
