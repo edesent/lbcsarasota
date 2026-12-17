@@ -100,6 +100,7 @@ const churchCalendar2027 = [
   ] },
   { month: "August", events: [
     { day: "10", title: "Pastor Aiken’s Birthday", detail: "" },
+    { day: "13–14", title: "“I Still Do” Couples Retreat", detail: "Rosen Shingle Creek, Orlando · Hosted by Gainesville Baptist Church · Registration opens in spring; register and pay by July 12, 2027.", registrationUrl: "https://www.gainesvillebaptistchurch.com/couples_retreat", eventUrl: "https://www.facebook.com/share/1ECvC7pbJe/?mibextid=wwXIfr" },
     { day: "28", title: "Church-wide Clean Up", detail: "" },
     { day: "29", title: "Communion", detail: "" },
   ] },
@@ -266,7 +267,7 @@ export default function EventsPage() {
                   <section key={month} id={`calendar-2027-${month.toLowerCase()}`} className="scroll-mt-24 rounded-2xl border border-cream-dark bg-cream p-5 sm:p-6">
                     <h3 className="mb-3 font-serif text-2xl font-bold text-text-dark">{month}</h3>
                     <ul className="divide-y divide-cream-dark">
-                      {events.map(({ day, title, detail }) => (
+                      {events.map(({ day, title, detail, registrationUrl, eventUrl }) => (
                         <li key={`${day}-${title}`} className="flex gap-4 py-3">
                           <span className="w-12 shrink-0 font-bold tabular-nums text-gold-dark">
                             <span className="sr-only">{month} </span>{day}
@@ -274,6 +275,12 @@ export default function EventsPage() {
                           <div>
                             <p className="font-semibold leading-snug text-text-dark">{title}</p>
                             {detail && <p className="mt-1 text-sm text-text-body">{detail}</p>}
+                            {registrationUrl && (
+                              <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+                                <a href={registrationUrl} className="font-semibold text-brown-light underline underline-offset-4">Registration information</a>
+                                {eventUrl && <a href={eventUrl} className="font-semibold text-brown-light underline underline-offset-4">Facebook event details</a>}
+                              </p>
+                            )}
                           </div>
                         </li>
                       ))}
