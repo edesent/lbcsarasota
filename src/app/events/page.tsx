@@ -3,6 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SubpageHero from "@/components/SubpageHero";
 import { weeklyEvents, type ChurchEvent } from "@/lib/events";
+import { churchCalendar2027 } from "@/lib/church-calendar-2027";
 
 export const metadata: Metadata = {
   title: "Church Calendar",
@@ -64,74 +65,6 @@ const decemberEvents: (ChurchEvent & { date: string })[] = [
 ];
 const allDatedEvents = [...novemberEvents, ...decemberEvents];
 
-const churchCalendar2027 = [
-  { month: "January", events: [
-    { day: "3", title: "Victory Sunday", detail: "" },
-    { day: "10", title: "Vision Sunday", detail: "" },
-    { day: "31", title: "Communion", detail: "" },
-  ] },
-  { month: "February", events: [
-    { day: "21", title: "Revival Breakfast", detail: "" },
-    { day: "21–24", title: "Revival Meeting", detail: "" },
-    { day: "28", title: "Dr. Jackson’s 75th Birthday", detail: "" },
-  ] },
-  { month: "March", events: [
-    { day: "7", title: "Car Show", detail: "" },
-    { day: "14", title: "Daylight Saving Time Begins", detail: "" },
-    { day: "26", title: "Camp Car Wash Fundraiser", detail: "" },
-    { day: "28", title: "Easter", detail: "" },
-  ] },
-  { month: "April", events: [
-    { day: "10", title: "Spring Cleaning Day", detail: "" },
-    { day: "25", title: "Annual Workers’ Meeting", detail: "" },
-  ] },
-  { month: "May", events: [
-    { day: "9", title: "Mother’s Day & Baby Dedication", detail: "No Sunday School" },
-    { day: "23", title: "Communion", detail: "" },
-    { day: "26", title: "Summer Kids’ Club Begins", detail: "" },
-    { day: "30", title: "Memorial Day Picnic", detail: "" },
-  ] },
-  { month: "June", events: [
-    { day: "20", title: "Father’s Day", detail: "No Sunday School" },
-  ] },
-  { month: "July", events: [
-    { day: "19–23", title: "Teen Extreme Camp at PCC", detail: "" },
-    { day: "25", title: "Super Summer Spectacular (VBS) with Rob Watkins", detail: "" },
-  ] },
-  { month: "August", events: [
-    { day: "10", title: "Pastor Aiken’s Birthday", detail: "" },
-    { day: "13–14", title: "“I Still Do” Couples Retreat", detail: "Rosen Shingle Creek, Orlando · Hosted by Gainesville Baptist Church · Registration opens in spring; register and pay by July 12, 2027.", registrationUrl: "https://www.gainesvillebaptistchurch.com/couples_retreat", eventUrl: "https://www.facebook.com/share/1ECvC7pbJe/?mibextid=wwXIfr" },
-    { day: "28", title: "Church-wide Clean Up", detail: "" },
-    { day: "29", title: "Communion", detail: "" },
-  ] },
-  { month: "September", events: [
-    { day: "12", title: "Liberty Baptist 49th Anniversary Sunday", detail: "" },
-    { day: "26", title: "Missions Emphasis Begins", detail: "" },
-    { day: "28", title: "Alaina Aiken’s Birthday", detail: "" },
-  ] },
-  { month: "October", events: [
-    { day: "3", title: "Missions Breakfast", detail: "" },
-    { day: "10", title: "Faith Promise Sunday & International Banquet", detail: "" },
-    { day: "24", title: "Trunk or Treat Outreach", detail: "" },
-    { day: "31", title: "Communion", detail: "" },
-  ] },
-  { month: "November", events: [
-    { day: "4", title: "Martha Jackson’s Birthday", detail: "" },
-    { day: "7", title: "Daylight Saving Time Ends", detail: "" },
-    { day: "21", title: "Thanksgiving Praise Service", detail: "No Sunday School" },
-    { day: "24", title: "No Midweek Service", detail: "" },
-  ] },
-  { month: "December", events: [
-    { day: "6", title: "Aikens’ Anniversary", detail: "" },
-    { day: "12", title: "Christmas Village", detail: "" },
-    { day: "19", title: "Christmas Service", detail: "" },
-    { day: "22", title: "Jacksons’ Anniversary", detail: "" },
-    { day: "22", title: "No Midweek Service", detail: "" },
-    { day: "24", title: "Christmas Eve Candlelight Service", detail: "" },
-    { day: "26", title: "No Sunday School", detail: "" },
-    { day: "29", title: "No Midweek Service", detail: "" },
-  ] },
-];
 
 function getUpcomingEvents<T extends ChurchEvent & { date: string }>(events: T[]) {
   const today = new Date();
@@ -255,6 +188,20 @@ export default function EventsPage() {
 
             <section id="2027-calendar" aria-labelledby="calendar-2027-heading" className="mt-16 scroll-mt-24">
               <h2 id="calendar-2027-heading" className="mb-6 font-serif text-3xl font-bold text-text-dark">2027 Church Calendar</h2>
+              <div className="mb-8 rounded-2xl border border-cream-dark bg-cream p-5 sm:p-6">
+                <h3 className="mb-2 font-serif text-xl font-bold text-text-dark">Add to your calendar</h3>
+                <p className="mb-4 text-sm text-text-body">Subscribe for updates, or download a one-time copy. Entries are shown as all-day; check this page for service times and event details.</p>
+                <div className="flex flex-wrap gap-3">
+                  <a href="webcal://www.lbcsarasota.com/events/2027.ics" className="rounded-full bg-brown-light px-4 py-2 text-sm font-semibold text-white">Subscribe on iPhone or Mac</a>
+                  <a href="/events/2027.ics" download="Liberty-Baptist-2027.ics" className="rounded-full border border-brown-light px-4 py-2 text-sm font-semibold text-brown-light">Download calendar (.ics)</a>
+                </div>
+                <details className="mt-4 text-sm text-text-body">
+                  <summary className="cursor-pointer font-semibold text-brown-light">Add to Google Calendar</summary>
+                  <p className="mt-2">On a computer, open <a href="https://calendar.google.com/" className="underline underline-offset-2">Google Calendar</a>. Beside <strong>Other calendars</strong>, choose <strong>+</strong> → <strong>From URL</strong>. Paste the link below, then select <strong>Add calendar</strong>.</p>
+                  <input aria-label="Calendar subscription URL" readOnly value="https://www.lbcsarasota.com/events/2027.ics" className="mt-2 w-full max-w-lg select-all rounded-lg border border-cream-dark bg-white px-3 py-2 text-text-dark" />
+                  <p className="mt-2">You can also paste this link into <strong>Add Subscription Calendar</strong> in Apple Calendar.</p>
+                </details>
+              </div>
               <nav aria-label="Jump to a month" className="mb-8 flex flex-wrap gap-2">
                 {churchCalendar2027.map(({ month }) => (
                   <a key={month} href={`#calendar-2027-${month.toLowerCase()}`} aria-label={month} className="rounded-full border border-cream-dark px-3 py-2 text-sm font-semibold text-brown-light hover:underline">
