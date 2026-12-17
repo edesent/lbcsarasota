@@ -64,6 +64,74 @@ const decemberEvents: (ChurchEvent & { date: string })[] = [
 ];
 const allDatedEvents = [...novemberEvents, ...decemberEvents];
 
+const churchCalendar2027 = [
+  { month: "January", events: [
+    { day: "3", title: "Victory Sunday", detail: "" },
+    { day: "10", title: "Vision Sunday", detail: "" },
+    { day: "31", title: "Communion", detail: "" },
+  ] },
+  { month: "February", events: [
+    { day: "21", title: "Revival Breakfast", detail: "" },
+    { day: "21–24", title: "Revival Meeting", detail: "" },
+    { day: "28", title: "Dr. Jackson’s 75th Birthday", detail: "" },
+  ] },
+  { month: "March", events: [
+    { day: "7", title: "Car Show", detail: "" },
+    { day: "14", title: "Daylight Saving Time Begins", detail: "" },
+    { day: "26", title: "Camp Car Wash Fundraiser", detail: "" },
+    { day: "28", title: "Easter", detail: "" },
+  ] },
+  { month: "April", events: [
+    { day: "10", title: "Spring Cleaning Day", detail: "" },
+    { day: "25", title: "Annual Workers’ Meeting", detail: "" },
+  ] },
+  { month: "May", events: [
+    { day: "9", title: "Mother’s Day & Baby Dedication", detail: "No Sunday School" },
+    { day: "23", title: "Communion", detail: "" },
+    { day: "26", title: "Summer Kids’ Club Begins", detail: "" },
+    { day: "30", title: "Memorial Day Picnic", detail: "" },
+  ] },
+  { month: "June", events: [
+    { day: "20", title: "Father’s Day", detail: "No Sunday School" },
+  ] },
+  { month: "July", events: [
+    { day: "19–23", title: "Teen Extreme Camp at PCC", detail: "" },
+    { day: "25", title: "Super Summer Spectacular (VBS) with Rob Watkins", detail: "" },
+  ] },
+  { month: "August", events: [
+    { day: "10", title: "Pastor Aiken’s Birthday", detail: "" },
+    { day: "28", title: "Church-wide Clean Up", detail: "" },
+    { day: "29", title: "Communion", detail: "" },
+  ] },
+  { month: "September", events: [
+    { day: "12", title: "Liberty Baptist 49th Anniversary Sunday", detail: "" },
+    { day: "26", title: "Missions Emphasis Begins", detail: "" },
+    { day: "28", title: "Alaina Aiken’s Birthday", detail: "" },
+  ] },
+  { month: "October", events: [
+    { day: "3", title: "Missions Breakfast", detail: "" },
+    { day: "10", title: "Faith Promise Sunday & International Banquet", detail: "" },
+    { day: "24", title: "Trunk or Treat Outreach", detail: "" },
+    { day: "31", title: "Communion", detail: "" },
+  ] },
+  { month: "November", events: [
+    { day: "4", title: "Martha Jackson’s Birthday", detail: "" },
+    { day: "7", title: "Daylight Saving Time Ends", detail: "" },
+    { day: "21", title: "Thanksgiving Praise Service", detail: "No Sunday School" },
+    { day: "24", title: "No Midweek Service", detail: "" },
+  ] },
+  { month: "December", events: [
+    { day: "6", title: "Aikens’ Anniversary", detail: "" },
+    { day: "12", title: "Christmas Village", detail: "" },
+    { day: "19", title: "Christmas Service", detail: "" },
+    { day: "22", title: "Jacksons’ Anniversary", detail: "" },
+    { day: "22", title: "No Midweek Service", detail: "" },
+    { day: "24", title: "Christmas Eve Candlelight Service", detail: "" },
+    { day: "26", title: "No Sunday School", detail: "" },
+    { day: "29", title: "No Midweek Service", detail: "" },
+  ] },
+];
+
 function getUpcomingEvents<T extends ChurchEvent & { date: string }>(events: T[]) {
   const today = new Date();
   const easternToday = new Intl.DateTimeFormat("en-CA", {
@@ -124,6 +192,10 @@ export default function EventsPage() {
               </div>
             ) : null}
 
+            <p className="mb-6">
+              <a href="#2027-calendar" className="font-semibold text-brown-light underline underline-offset-4">Jump to the 2027 Church Calendar</a>
+            </p>
+
             <section id="christmas-schedule" aria-label="Holiday service times" className="mb-12">
               <div className="grid items-center gap-6 rounded-3xl border border-cream-dark bg-cream p-5 shadow-sm sm:grid-cols-2 sm:p-8">
                 <div>
@@ -179,6 +251,37 @@ export default function EventsPage() {
               Other Upcoming Events
             </h2>
             <EventList items={upcomingEvents} />
+
+            <section id="2027-calendar" aria-labelledby="calendar-2027-heading" className="mt-16 scroll-mt-24">
+              <h2 id="calendar-2027-heading" className="mb-6 font-serif text-3xl font-bold text-text-dark">2027 Church Calendar</h2>
+              <nav aria-label="Jump to a month" className="mb-8 flex flex-wrap gap-2">
+                {churchCalendar2027.map(({ month }) => (
+                  <a key={month} href={`#calendar-2027-${month.toLowerCase()}`} aria-label={month} className="rounded-full border border-cream-dark px-3 py-2 text-sm font-semibold text-brown-light hover:underline">
+                    {month.slice(0, 3)}
+                  </a>
+                ))}
+              </nav>
+              <div className="grid gap-5 md:grid-cols-2">
+                {churchCalendar2027.map(({ month, events }) => (
+                  <section key={month} id={`calendar-2027-${month.toLowerCase()}`} className="scroll-mt-24 rounded-2xl border border-cream-dark bg-cream p-5 sm:p-6">
+                    <h3 className="mb-3 font-serif text-2xl font-bold text-text-dark">{month}</h3>
+                    <ul className="divide-y divide-cream-dark">
+                      {events.map(({ day, title, detail }) => (
+                        <li key={`${day}-${title}`} className="flex gap-4 py-3">
+                          <span className="w-12 shrink-0 font-bold tabular-nums text-gold-dark">
+                            <span className="sr-only">{month} </span>{day}
+                          </span>
+                          <div>
+                            <p className="font-semibold leading-snug text-text-dark">{title}</p>
+                            {detail && <p className="mt-1 text-sm text-text-body">{detail}</p>}
+                          </div>
+                        </li>
+                      ))}
+                    </ul>
+                  </section>
+                ))}
+              </div>
+            </section>
 
             <h2 className="font-serif text-3xl font-bold text-text-dark mt-16 mb-8">
               Weekly Gatherings
