@@ -52,7 +52,7 @@ export function GET() {
       ].filter(Boolean).join("\n");
       lines.push(
         "BEGIN:VEVENT",
-        "UID:2027-" + (month + 1) + "-" + name + "@lbcsarasota.com",
+        "UID:2027-" + (month + 1) + "-" + first + "-" + name + "@lbcsarasota.com",
         "DTSTAMP:" + timestamp,
         "DTSTART;VALUE=DATE:" + date(month, first),
         "DTEND;VALUE=DATE:" + date(month, last + 1),
