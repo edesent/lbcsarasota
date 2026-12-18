@@ -1,6 +1,7 @@
-import { churchCalendar2027 } from "@/lib/church-calendar-2027";
+import { upcomingChurchCalendar2027 } from "@/lib/upcoming-church-events";
 
 export const dynamic = "force-static";
+export const revalidate = 60;
 
 const calendarUrl = "https://www.lbcsarasota.com/events#2027-calendar";
 const utf8 = new TextEncoder();
@@ -40,7 +41,7 @@ export function GET() {
     "X-WR-TIMEZONE:America/New_York",
   ];
   const timestamp = new Date().toISOString().replace(/[-:]|\.\d{3}/g, "");
-  churchCalendar2027.forEach(({ events }, month) => {
+  upcomingChurchCalendar2027().forEach(({ events }, month) => {
     for (const { day, title, detail, registrationUrl, eventUrl } of events) {
       const [first, last = first] = day.split(/[–-]/).map(Number);
       const name = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
