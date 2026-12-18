@@ -3,6 +3,7 @@ import PreachingHero from "@/components/PreachingHero";
 import ServiceTimes from "@/components/ServiceTimes";
 import LatestSermon from "@/components/LatestSermon";
 import SignatureEvents from "@/components/SignatureEvents";
+import HolidaySchedule from "@/components/HolidaySchedule";
 import Connect from "@/components/Connect";
 import Missions from "@/components/Missions";
 import Welcome from "@/components/Welcome";
@@ -64,26 +65,7 @@ export default function Home() {
       <main>
         <PreachingHero />
         <Welcome />
-        <section id="christmas-schedule" aria-label="Holiday service times" className="mx-auto mb-10 max-w-5xl px-6">
-          <div className="grid items-center gap-6 rounded-3xl border border-cream-dark bg-cream p-5 shadow-sm sm:grid-cols-2 sm:p-8">
-            <div>
-              <p className="mb-2 text-xs font-bold uppercase tracking-[0.18em] text-gold-dark">December 20–30</p>
-              <h2 className="mb-4 font-serif text-3xl font-bold text-text-dark">Christmas Service Schedule</h2>
-              <ul className="space-y-2 text-text-body">
-                <li><strong>Sunday, December 20:</strong> Morning Worship at 10:00 AM</li>
-                <li><strong>Thursday, December 24:</strong> Christmas Eve Candlelight at 5:00 PM</li>
-                <li><strong>Sunday, December 27:</strong> Morning Worship at 10:00 AM</li>
-              </ul>
-              <div className="mt-5 space-y-1 border-t border-cream-dark pt-4 text-text-body">
-                <p><strong>No Sunday School (Small Groups):</strong> December 20 or 27</p>
-                <p><strong>No midweek service:</strong> December 23 or 30</p>
-              </div>
-            </div>
-            <a href="/events/christmas-services-2026.webp" aria-label="Open the Christmas service schedule graphic at full size" className="block w-full max-w-[25rem] justify-self-center">
-              <img src="/events/christmas-services-2026.webp" alt="" width={1000} height={1250} className="block h-auto w-full rounded-xl" />
-            </a>
-          </div>
-        </section>
+        <HolidaySchedule className="mx-auto mb-10 max-w-5xl px-6" />
         <ServiceTimes />
         <LatestSermon />
         <SignatureEvents />
