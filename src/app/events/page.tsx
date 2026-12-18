@@ -3,7 +3,10 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SubpageHero from "@/components/SubpageHero";
 import { weeklyEvents, type ChurchEvent } from "@/lib/events";
-import { churchCalendar2027 } from "@/lib/church-calendar-2027";
+import { easternToday, upcomingChurchCalendar2027 } from "@/lib/upcoming-church-events";
+import HolidaySchedule from "@/components/HolidaySchedule";
+
+export const revalidate = 60;
 
 export const metadata: Metadata = {
   title: "Church Calendar",
@@ -66,18 +69,6 @@ const decemberEvents: (ChurchEvent & { date: string })[] = [
 const allDatedEvents = [...novemberEvents, ...decemberEvents];
 
 
-function getUpcomingEvents<T extends ChurchEvent & { date: string }>(events: T[]) {
-  const today = new Date();
-  const easternToday = new Intl.DateTimeFormat("en-CA", {
-    timeZone: "America/New_York",
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-  }).format(today);
-
-  return events.filter((event) => event.date >= easternToday);
-}
-
 function EventList({ items }: { items: ChurchEvent[] }) {
   return (
     <div className="divide-y divide-cream-dark border-y border-cream-dark">
@@ -99,7 +90,9 @@ function EventList({ items }: { items: ChurchEvent[] }) {
 }
 
 export default function EventsPage() {
-  const upcomingEvents = getUpcomingEvents(allDatedEvents);
+  const today = easternToday();
+  const upcomingEvents = allDatedEvents.filter(({ date }) => date >= today);
+  const calendar = upcomingChurchCalendar2027(today).filter(({ events }) => events.length > 0);
 
   return (
     <>
@@ -130,43 +123,9 @@ export default function EventsPage() {
               <a href="#2027-calendar" className="font-semibold text-brown-light underline underline-offset-4">Jump to the 2027 Church Calendar</a>
             </p>
 
-            <section id="christmas-schedule" aria-label="Holiday service times" className="mb-12">
-              <div className="grid items-center gap-6 rounded-3xl border border-cream-dark bg-cream p-5 shadow-sm sm:grid-cols-2 sm:p-8">
-                <div>
-                  <p className="mb-2 text-xs font-bold uppercase tracking-[0.18em] text-gold-dark">December 20–30</p>
-                  <h2 className="mb-4 font-serif text-3xl font-bold text-text-dark">Christmas Service Schedule</h2>
-                  <ul className="space-y-2 text-text-body">
-                    <li><strong>Sunday, December 20:</strong> Morning Worship at 10:00 AM</li>
-                    <li><strong>Thursday, December 24:</strong> Christmas Eve Candlelight at 5:00 PM</li>
-                    <li><strong>Sunday, December 27:</strong> Morning Worship at 10:00 AM</li>
-                  </ul>
-                  <div className="mt-5 space-y-1 border-t border-cream-dark pt-4 text-text-body">
-                    <p><strong>No Sunday School (Small Groups):</strong> December 20 or 27</p>
-                    <p><strong>No midweek service:</strong> December 23 or 30</p>
-                  </div>
-                </div>
-                <a href="/events/christmas-services-2026.webp" aria-label="Open the Christmas service schedule graphic at full size" className="block w-full max-w-[25rem] justify-self-center">
-                  <img src="/events/christmas-services-2026.webp" alt="" width={1000} height={1250} className="block h-auto w-full rounded-xl" />
-                </a>
-              </div>
-            </section>
+            <HolidaySchedule className="mb-12" today={today} />
 
-            <div id="christmas-village" className="mb-16 overflow-hidden rounded-3xl border border-cream-dark bg-cream shadow-sm">
-              <img
-                src="/events/b037a8ad-2efb-4640-b0cd-7b28f018e2e2.png"
-                alt="Christmas Village — December 13, 5:30–7:30 PM, free to the public"
-                className="w-full h-auto block"
-              />
-              <div className="p-8 md:p-10">
-                <p className="text-xs font-bold tracking-[0.18em] uppercase text-gold-dark mb-2">Sunday, December 13 · 5:30–7:30 PM</p>
-                <h2 className="font-serif text-3xl md:text-4xl font-bold text-text-dark mb-4">Christmas Village</h2>
-                <p className="font-bold text-text-dark mb-3">Free to the Public</p>
-                <p className="text-text-body leading-relaxed max-w-3xl">Bring the whole family for crafts, games, a gift for every child, food, hot chocolate, apple cider, and much more!</p>
-                <p className="text-text-body mt-4">Liberty Baptist Church · 4249 Bahia Vista Street at McIntosh, Sarasota, Florida</p>
-              </div>
-            </div>
-
-            <div id="christmas-eve" className="mb-12 overflow-hidden rounded-3xl border border-cream-dark bg-cream shadow-sm">
+            {today <= "2026-12-24" && <div id="christmas-eve" className="mb-12 overflow-hidden rounded-3xl border border-cream-dark bg-cream shadow-sm">
               <img src="/img-5846.png" alt="Candlelight Christmas Eve Service — December 24 at 5:00 PM" className="w-full h-auto block" />
               <div className="p-8 md:p-10">
               <p className="text-xs font-bold tracking-[0.18em] uppercase text-gold-dark mb-2">Thursday, December 24 · 5:00 PM</p>
@@ -174,17 +133,18 @@ export default function EventsPage() {
               <p className="text-text-body leading-relaxed">Join us for a special Christmas Eve candlelight service as we celebrate the birth of Jesus Christ. Bring your family and friends!</p>
               <p className="text-text-body mt-4">Liberty Baptist Church · 4249 Bahia Vista Street, Sarasota, Florida</p>
               </div>
-            </div>
+            </div>}
 
-            <div className="mb-12 p-7 rounded-2xl border border-cream-dark bg-cream">
+            {today <= "2027-01-05" && <div className="mb-12 p-7 rounded-2xl border border-cream-dark bg-cream">
               <h2 className="font-serif text-2xl font-bold text-text-dark mb-3">Christmas &amp; New Year Schedule</h2>
-              <p className="text-text-body leading-relaxed">Liberty Baptist Academy classes resume Monday, January 4. The church office will be on Christmas break through January 5. There will be no Wednesday services on December 23 or 30, and no Outreach Ministry on December 19 or 26. December 20 and 27 will each have one Sunday service at 10:00 AM.</p>
-            </div>
+              {today <= "2027-01-04" && <p className="text-text-body leading-relaxed">Liberty Baptist Academy classes resume Monday, January 4.</p>}
+              <p className="text-text-body leading-relaxed">The church office will be on Christmas break through January 5.</p>
+            </div>}
 
-            <h2 className="font-serif text-3xl font-bold text-text-dark mb-8">
-              Other Upcoming Events
-            </h2>
-            <EventList items={upcomingEvents} />
+            {upcomingEvents.length > 0 && <>
+              <h2 className="font-serif text-3xl font-bold text-text-dark mb-8">Other Upcoming Events</h2>
+              <EventList items={upcomingEvents} />
+            </>}
 
             <section id="2027-calendar" aria-labelledby="calendar-2027-heading" className="mt-16 scroll-mt-24">
               <h2 id="calendar-2027-heading" className="mb-6 font-serif text-3xl font-bold text-text-dark">2027 Church Calendar</h2>
@@ -203,14 +163,14 @@ export default function EventsPage() {
                 </details>
               </div>
               <nav aria-label="Jump to a month" className="mb-8 flex flex-wrap gap-2">
-                {churchCalendar2027.map(({ month }) => (
+                {calendar.map(({ month }) => (
                   <a key={month} href={`#calendar-2027-${month.toLowerCase()}`} aria-label={month} className="rounded-full border border-cream-dark px-3 py-2 text-sm font-semibold text-brown-light hover:underline">
                     {month.slice(0, 3)}
                   </a>
                 ))}
               </nav>
               <div className="grid gap-5 md:grid-cols-2">
-                {churchCalendar2027.map(({ month, events }) => (
+                {calendar.map(({ month, events }) => (
                   <section key={month} id={`calendar-2027-${month.toLowerCase()}`} className="scroll-mt-24 rounded-2xl border border-cream-dark bg-cream p-5 sm:p-6">
                     <h3 className="mb-3 font-serif text-2xl font-bold text-text-dark">{month}</h3>
                     <ul className="divide-y divide-cream-dark">
