@@ -9,12 +9,26 @@ type Service = {
   hour: number;
   minute: number;
   label: string;
+  timeLabel?: string;
 };
 
 const streamedServices: Service[] = [
   { day: 0, hour: 10, minute: 0, label: "Sunday Morning Worship" },
   { day: 3, hour: 19, minute: 0, label: "Wednesday Bible Study" },
 ];
+
+// One-off Sarasota dates only; the weekly livestream schedule stays unchanged.
+const holidayOverrides: Partial<Record<string, Service | null>> = {
+  "2026-12-23": null,
+  "2026-12-24": {
+    day: 4,
+    hour: 17,
+    minute: 0,
+    label: "Christmas Eve Candlelight Service",
+    timeLabel: "Thursday, December 24 at 5:00 PM",
+  },
+  "2026-12-30": null,
+};
 
 function zonedParts(date: Date) {
   const parts = new Intl.DateTimeFormat("en-US", {
@@ -81,8 +95,11 @@ function nextService(now: Date) {
   for (let offset = 0; offset <= 7; offset += 1) {
     const calendar = new Date(localMidnight.getTime() + offset * 86400000);
     const weekday = calendar.getUTCDay();
+    const dateKey = calendar.toISOString().slice(0, 10);
+    const override = holidayOverrides[dateKey];
+    const services = override === undefined ? streamedServices : override === null ? [] : [override];
 
-    for (const service of streamedServices) {
+    for (const service of services) {
       if (weekday !== service.day) continue;
       const target = localTimeToEpoch(
         calendar.getUTCFullYear(),
@@ -146,7 +163,7 @@ export default function ServiceCountdown({ compact = false }: { compact?: boolea
       </div>
       <p className="font-serif text-lg md:text-xl font-semibold text-text-dark">{next.label}</p>
       <p className="text-sm text-text-light mt-1">
-        {next.day === 0 ? "Sunday at 10:00 AM" : "Wednesday at 7:00 PM"}
+        {next.timeLabel ?? (next.day === 0 ? "Sunday at 10:00 AM" : "Wednesday at 7:00 PM")}
       </p>
     </div>
   );
