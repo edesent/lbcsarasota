@@ -127,6 +127,7 @@ export default function RootLayout({
       <body className="min-h-screen flex flex-col">
         {children}
         <ChatWidget />
+        <SiteAnalytics measurementId="G-1TSH03HS9R" allowedPaths={["/","/about-us","/ministries","/events","/messages","/statement-of-faith","/plan-of-salvation"]} />
       </body>
     </html>
   );
