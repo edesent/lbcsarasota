@@ -9,6 +9,7 @@ const quickLinks = [
   { href: "/give", label: "Give Online" },
   { href: "/statement-of-faith", label: "What We Believe" },
   { href: "/plan-of-salvation", label: "Know Christ" },
+  { href: "/privacy-policy", label: "Privacy Notice" },
 ];
 
 const serviceTimes = [
