@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Source_Serif_4, Lato } from "next/font/google";
 import "./globals.css";
 import ChatWidget from "@/components/ChatWidget";
+import SiteAnalytics from "@/components/SiteAnalytics";
 
 // Matches the church's own wordmark: a transitional serif with wedge serifs
 // and moderate stroke contrast — not the didone look of Playfair.
