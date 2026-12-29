@@ -68,6 +68,7 @@ export const churchCalendar2027 = [
     { day: "10", title: "Pastor Aiken’s Birthday", detail: "" },
     { day: "11", title: "Church Meeting", detail: "" },
     { day: "13–14", title: "“I Still Do” Couples Retreat", detail: "Rosen Shingle Creek, Orlando · Hosted by Gainesville Baptist Church · Registration opens in spring; register and pay by July 12, 2027.", registrationUrl: "https://www.gainesvillebaptistchurch.com/couples_retreat", eventUrl: "https://www.facebook.com/share/1ECvC7pbJe/?mibextid=wwXIfr" },
+    { day: "18", title: "Kids4Truth Begins", detail: "Planned for the Wednesday following the start of school; confirm closer to the date." },
     { day: "18", title: "Security, Ushers & Greeters Team Meeting", detail: "" },
     { day: "19", title: "Trustees’ Meeting & Work Night", detail: "" },
     { day: "28", title: "Church-wide Clean Up", detail: "" },
