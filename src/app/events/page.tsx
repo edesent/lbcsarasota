@@ -141,6 +141,18 @@ export default function EventsPage() {
               <p className="text-text-body leading-relaxed">The church office will be on Christmas break through January 5.</p>
             </div>}
 
+            {today <= "2027-01-13" && (
+              <div id="pcc-proclaim" className="mb-12 scroll-mt-24 overflow-hidden rounded-3xl border border-cream-dark bg-cream shadow-sm">
+                <img src="/events/pcc-proclaim-team-jan-2027.jpg" alt="Pensacola Christian College Proclaim Ministry Team" className="w-full h-auto block" />
+                <div className="p-8 md:p-10">
+                  <p className="text-xs font-bold tracking-[0.18em] uppercase text-gold-dark mb-2">Wednesday, January 13, 2027 · 7:00 PM</p>
+                  <h2 className="font-serif text-3xl md:text-4xl font-bold text-text-dark mb-4">PCC Proclaim Ministry Team</h2>
+                  <p className="text-text-body leading-relaxed">Join us for an encouraging midweek service featuring special music, testimonies and Bible preaching from Pensacola Christian College’s Proclaim Ministry Team. Everyone is welcome!</p>
+                  <p className="text-text-body mt-4">Liberty Baptist Church · 4249 Bahia Vista Street, Sarasota, Florida</p>
+                </div>
+              </div>
+            )}
+
             {upcomingEvents.length > 0 && <>
               <h2 className="font-serif text-3xl font-bold text-text-dark mb-8">Other Upcoming Events</h2>
               <EventList items={upcomingEvents} />
