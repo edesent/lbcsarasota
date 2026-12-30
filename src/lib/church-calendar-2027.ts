@@ -4,6 +4,7 @@ export const churchCalendar2027 = [
     { day: "6", title: "Deacons’ Meeting", detail: "" },
     { day: "10", title: "Vision Sunday", detail: "" },
     { day: "13", title: "Church Meeting", detail: "" },
+    { day: "13", title: "PCC Proclaim Ministry Team", detail: "Evening service at 7:00 PM" },
     { day: "20", title: "Education Team Meeting", detail: "" },
     { day: "21", title: "Trustees’ Meeting & Work Night", detail: "" },
     { day: "31", title: "Communion", detail: "" },
