@@ -143,7 +143,7 @@ export default function EventsPage() {
 
             {today <= "2027-01-13" && (
               <div id="pcc-proclaim" className="mb-12 scroll-mt-24 overflow-hidden rounded-3xl border border-cream-dark bg-cream shadow-sm">
-                <img src="/events/pcc-proclaim-team-jan-2027.jpg" alt="Pensacola Christian College Proclaim Ministry Team" className="w-full h-auto block" />
+                <img src="/events/pcc-proclaim-january-13-2027.jpg" alt="PCC Proclaim Ministry Team — Wednesday, January 13, 2027 at 7:00 PM, Liberty Baptist Church" className="w-full h-auto block" />
                 <div className="p-8 md:p-10">
                   <p className="text-xs font-bold tracking-[0.18em] uppercase text-gold-dark mb-2">Wednesday, January 13, 2027 · 7:00 PM</p>
                   <h2 className="font-serif text-3xl md:text-4xl font-bold text-text-dark mb-4">PCC Proclaim Ministry Team</h2>
