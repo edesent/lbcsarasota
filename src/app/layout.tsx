@@ -19,7 +19,7 @@ const lato = Lato({
   display: "swap",
 });
 
-const SITE_URL = "https://lbcsarasota.elijahdesent.com";
+const SITE_URL = "https://www.lbcsarasota.com";
 const SITE_NAME = "Liberty Baptist Church";
 const SITE_TAGLINE = "We're Here For You";
 const SITE_DESCRIPTION =
