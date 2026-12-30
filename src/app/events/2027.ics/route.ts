@@ -42,7 +42,7 @@ export function GET() {
   ];
   const timestamp = new Date().toISOString().replace(/[-:]|\.\d{3}/g, "");
   upcomingChurchCalendar2027().forEach(({ events }, month) => {
-    for (const { day, title, detail, registrationUrl, eventUrl } of events) {
+    for (const { day, title, detail, registrationUrl, eventUrl, startUtc, location } of events) {
       const [first, last = first] = day.split(/[–-]/).map(Number);
       const name = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
       const description = [
