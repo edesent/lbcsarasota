@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { staff } from "@/lib/staff";
 import { archiveOrigin, sermonArchive, sermonHref } from "@/lib/sermon-archive";
 
-const SITE_URL = "https://lbcsarasota.elijahdesent.com";
+const SITE_URL = "https://www.lbcsarasota.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
