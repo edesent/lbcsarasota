@@ -21,6 +21,7 @@ export const churchCalendar2027: { month: string; events: ChurchCalendarEvent[] 
   ] },
   { month: "February", events: [
     { day: "3", title: "Deacons’ Meeting", detail: "" },
+    { day: "7", title: "Life at Liberty Class", detail: "5:00 PM · New and prospective members · Sign up in the lobby.", startUtc: "20270207T220000Z", location: "Liberty Baptist Church, Sarasota" },
     { day: "9", title: "First Seniors Ministry Meeting", detail: "9:30 AM at Der Dutchman, Sarasota · $16.49 per person · minimum 15 attendees.", startUtc: "20270209T143000Z", location: "Der Dutchman, Sarasota" },
     { day: "10", title: "Church Meeting", detail: "" },
     { day: "17", title: "Security, Ushers & Greeters Team Meeting", detail: "" },
