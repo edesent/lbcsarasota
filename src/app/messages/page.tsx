@@ -86,6 +86,17 @@ export default async function MessagesPage() {
           </header>
         )}
 
+        <section className="pt-12 bg-cream">
+          <div className="max-w-7xl mx-auto px-6">
+            <div className="rounded-2xl border border-cream-dark bg-warm-white p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-5 shadow-sm">
+              <div>
+                <h2 className="font-serif text-3xl font-bold text-text-dark">Search the Sermon Archive</h2>
+                <p className="mt-2 text-text-body">Find messages by title, speaker, Scripture and date, with video and sermon outlines.</p>
+              </div>
+              <a href="/messages/archive" className="shrink-0 inline-block rounded-full bg-brown-deep text-white font-bold text-center px-7 py-3.5 hover:bg-brown-light">Explore the Archive →</a>
+            </div>
+          </div>
+        </section>
         <section className="py-24 bg-cream">
           <div className="max-w-7xl mx-auto px-6">
             {videos.length > 0 ? (
