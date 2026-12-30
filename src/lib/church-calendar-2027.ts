@@ -11,7 +11,7 @@ export const churchCalendar2027 = [
   ] },
   { month: "February", events: [
     { day: "3", title: "Deacons’ Meeting", detail: "" },
-    { day: "9", title: "First Seniors Ministry Meeting", detail: "9:30 AM at Der Dutchman, Sarasota · $16.49 per person · minimum 15 attendees." },
+    { day: "9", title: "First Seniors Ministry Meeting", detail: "9:30 AM at Der Dutchman, Sarasota · $16.49 per person · minimum 15 attendees.", startUtc: "20270209T143000Z", location: "Der Dutchman, Sarasota" },
     { day: "10", title: "Church Meeting", detail: "" },
     { day: "17", title: "Security, Ushers & Greeters Team Meeting", detail: "" },
     { day: "18", title: "Trustees’ Meeting & Work Night", detail: "" },
