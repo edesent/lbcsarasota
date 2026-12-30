@@ -6,6 +6,7 @@ const upcomingEvents = [
   { date: "2026-12-20", label: "Christmas Service & Christmas Offering", detail: "Sunday, December 20 — one service at 10:00 AM." },
   { date: "2026-12-24", label: "Christmas Eve Candlelight Service", detail: "Thursday, December 24 at 5:00 PM." },
   { date: "2026-12-27", label: "New Year’s Service", detail: "Sunday, December 27 — one service at 10:00 AM." },
+  { date: "2027-02-07", label: "Life at Liberty Class", detail: "Sunday, February 7 at 5:00 PM. New and prospective members; sign up in the lobby." },
 ];
 
 export default function SignatureEvents() {
