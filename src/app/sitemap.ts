@@ -57,6 +57,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: archiveOrigin + "/messages/archive",
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    ...sermonArchive.map(s => ({
+      url: archiveOrigin + sermonHref(s),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
+    {
       url: `${SITE_URL}/events`,
       lastModified,
       changeFrequency: "weekly",
