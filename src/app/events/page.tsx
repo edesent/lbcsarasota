@@ -173,7 +173,7 @@ export default function EventsPage() {
               <h2 id="calendar-2027-heading" className="mb-6 font-serif text-3xl font-bold text-text-dark">2027 Church Calendar</h2>
               <div className="mb-8 rounded-2xl border border-cream-dark bg-cream p-5 sm:p-6">
                 <h3 className="mb-2 font-serif text-xl font-bold text-text-dark">Add to your calendar</h3>
-                <p className="mb-4 text-sm text-text-body">Subscribe for updates, or download a one-time copy. Entries are shown as all-day; check this page for service times and event details.</p>
+                <p className="mb-4 text-sm text-text-body">Subscribe for updates, or download a one-time copy. Events with confirmed start times appear at those times; others are all-day. Check this page for service times and event details.</p>
                 <div className="flex flex-wrap gap-3">
                   <a href="webcal://www.lbcsarasota.com/events/2027.ics" className="rounded-full bg-brown-light px-4 py-2 text-sm font-semibold text-white">Subscribe on iPhone or Mac</a>
                   <a href="/events/2027.ics" download="Liberty-Baptist-2027.ics" className="rounded-full border border-brown-light px-4 py-2 text-sm font-semibold text-brown-light">Download calendar (.ics)</a>
