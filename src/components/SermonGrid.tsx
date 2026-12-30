@@ -41,7 +41,7 @@ export default function SermonGrid({ videos }: { videos: SermonVideo[] }) {
             </h3>
           </div>
         </a>
-      ))}
+      ); })}
     </div>
   );
 }
