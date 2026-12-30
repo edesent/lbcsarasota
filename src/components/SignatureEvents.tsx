@@ -72,7 +72,7 @@ export default function SignatureEvents() {
           <AnimateOnScroll>
             <div className="overflow-hidden rounded-3xl bg-brown-deep shadow-xl mb-8">
               <div className="grid lg:grid-cols-[1.15fr_0.85fr] items-center">
-                <img src="/events/pcc-proclaim-team-jan-2027.jpg" alt="Pensacola Christian College Proclaim Ministry Team" className="w-full h-auto block" />
+                <img src="/events/pcc-proclaim-january-13-2027.jpg" alt="PCC Proclaim Ministry Team — Wednesday, January 13, 2027 at 7:00 PM, Liberty Baptist Church" className="w-full h-auto block" />
                 <div className="p-9 md:p-14 flex flex-col justify-center">
                   <span className="inline-block text-xs font-bold tracking-[0.2em] uppercase text-gold-light mb-4">Wednesday, January 13, 2027 · 7:00 PM</span>
                   <h3 className="font-serif text-3xl md:text-5xl font-bold text-white leading-tight mb-4">PCC Proclaim Ministry Team</h3>
