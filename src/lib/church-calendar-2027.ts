@@ -44,7 +44,7 @@ export const churchCalendar2027: { month: string; events: ChurchCalendarEvent[] 
     { day: "4", title: "Deacon Appreciation Sunday", detail: "" },
     { day: "4", title: "Life at Liberty Class", detail: "5:00 PM · New and prospective members · Sign up in the lobby.", startUtc: "20270404T210000Z", location: "Liberty Baptist Church, Sarasota" },
     { day: "7", title: "Deacons’ Meeting", detail: "" },
-    { day: "9–10", title: "Florida Men’s Advance", detail: "Friday–Saturday · Save the dates; 2027 registration and location details to follow." },
+    { day: "9–10", title: "Florida Men’s Advance", detail: "Friday–Saturday · Save the dates. The official site has not yet posted 2027 registration, venue or schedule details.", registrationUrl: "https://www.flmensadvance.info/" },
     { day: "10", title: "Spring Cleaning Day", detail: "" },
     { day: "14", title: "Church Meeting", detail: "" },
     { day: "15", title: "Trustees’ Meeting & Work Night", detail: "" },
