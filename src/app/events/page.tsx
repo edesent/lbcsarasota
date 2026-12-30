@@ -153,6 +153,17 @@ export default function EventsPage() {
               </div>
             )}
 
+            {today <= "2027-02-07" && (
+              <div id="life-at-liberty" className="mb-12 scroll-mt-24 overflow-hidden rounded-3xl border border-cream-dark bg-cream shadow-sm">
+                <div className="p-8 md:p-10">
+                  <p className="text-xs font-bold tracking-[0.18em] uppercase text-gold-dark mb-2">Sunday, February 7, 2027 · 5:00 PM</p>
+                  <h2 className="font-serif text-3xl md:text-4xl font-bold text-text-dark mb-4">Life at Liberty Class</h2>
+                  <p className="text-text-body leading-relaxed">A class for new and prospective members of Liberty Baptist Church. Sign up in the lobby.</p>
+                  <p className="text-text-body mt-4">Liberty Baptist Church · 4249 Bahia Vista Street, Sarasota, Florida</p>
+                </div>
+              </div>
+            )}
+
             {upcomingEvents.length > 0 && <>
               <h2 className="font-serif text-3xl font-bold text-text-dark mb-8">Other Upcoming Events</h2>
               <EventList items={upcomingEvents} />
