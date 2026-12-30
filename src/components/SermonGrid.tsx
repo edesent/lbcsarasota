@@ -6,13 +6,15 @@ import { sermonArchive, sermonHref } from "@/lib/sermon-archive";
 export default function SermonGrid({ videos }: { videos: SermonVideo[] }) {
   return (
     <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      {videos.map((v) => (
+      {videos.map((v) => {
+        const record = sermonArchive.find(s => s.videoId === v.id);
+        return (
         <a
           key={v.id}
-          href={`https://www.youtube.com/watch?v=${v.id}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={`Watch ${v.title} on YouTube (opens in a new tab)`}
+          href={record ? sermonHref(record) : `https://www.youtube.com/watch?v=${v.id}`}
+          target={record ? undefined : "_blank"}
+          rel={record ? undefined : "noopener noreferrer"}
+          aria-label={record ? `Watch ${record.title} and read the sermon outline` : `Watch ${v.title} on YouTube (opens in a new tab)`}
           className="group block text-left overflow-hidden rounded-2xl border border-cream-dark bg-warm-white shadow-sm hover:shadow-md hover:-translate-y-1 transition-all"
         >
           <div className="relative aspect-video overflow-hidden">
