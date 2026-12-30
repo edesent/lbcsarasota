@@ -1,4 +1,14 @@
-export const churchCalendar2027 = [
+export interface ChurchCalendarEvent {
+  day: string;
+  title: string;
+  detail: string;
+  registrationUrl?: string;
+  eventUrl?: string;
+  startUtc?: string;
+  location?: string;
+}
+
+export const churchCalendar2027: { month: string; events: ChurchCalendarEvent[] }[] = [
   { month: "January", events: [
     { day: "3", title: "Victory Sunday", detail: "" },
     { day: "6", title: "Deacons’ Meeting", detail: "" },
