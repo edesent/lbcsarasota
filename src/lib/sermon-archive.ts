@@ -61,6 +61,134 @@ export const sermonArchive: ArchivedSermon[] = [
     ],
     topics: ["New Year", "Joy", "Trusting God", "God’s will", "Christian living"],
   },
+  {
+    "slug": "merry-christmas-everybody-december-24-2026",
+    "videoId": "s_r6TqFAbX4",
+    "title": "Merry Christmas Everybody",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Pastor Emeritus",
+    "scripture": "Luke 2:8–11",
+    "scriptureBook": "Luke",
+    "date": "2026-12-24",
+    "videoPublishedDate": "2026-12-25",
+    "duration": "PT1H2M50S",
+    "sermonStart": 2001,
+    "scriptureQuote": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+    "description": "Why is Christmas good news for everyone? In this Christmas Eve message, Dr. Gary Jackson looks at the angels’ announcement to the shepherds and explains three reasons for rejoicing: the birth of the Savior, the fulfillment of Old Testament prophecy, and the gospel offered to all people.",
+    "points": [
+      {
+        "heading": "Because the Savior was born.",
+        "scripture": "Luke 2:11",
+        "explanation": "God knew our greatest need was a Savior. He gave us Jesus Christ, the greatest Christmas gift.",
+        "startSeconds": 2428
+      },
+      {
+        "heading": "Because the prophecies of the Old Testament were fulfilled.",
+        "scripture": "Luke 2:11; Psalm 2:7, 12; Genesis 3:15",
+        "explanation": "Jesus is the promised Christ, the Anointed One. His birth fulfills God’s promises rather than being an isolated event.",
+        "startSeconds": 2749
+      },
+      {
+        "heading": "Because the good news was for everyone.",
+        "scripture": "Luke 2:10, 17; John 3:16",
+        "explanation": "The shepherds shared the news of Christ’s birth. That message reaches every generation, and the gift of eternal life is offered to all who trust Christ.",
+        "startSeconds": 3198
+      }
+    ],
+    "topics": [
+      "Christmas",
+      "Jesus Christ",
+      "Salvation",
+      "Gospel",
+      "Prophecy"
+    ]
+  },
+  {
+    "slug": "what-to-do-when-you-feel-unloved-december-20-2026",
+    "videoId": "I5z4qJRnR3E",
+    "title": "What to Do When You Feel Unloved",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "1 John 4:14",
+    "scriptureBook": "1 John",
+    "date": "2026-12-20",
+    "videoPublishedDate": "2026-12-21",
+    "duration": "PT1H25M16S",
+    "sermonStart": 2436,
+    "scriptureQuote": "And we have seen and do testify that the Father sent the Son to be the Saviour of the world.",
+    "description": "In the Father’s Side of Christmas series, Pastor Anthony Aiken addresses the loneliness and sense of being unloved that can accompany the holidays. From 1 John 4:14, he points to God's love as Father, the sacrifice of Christ, and the opportunity to share that love with a world in need.",
+    "points": [
+      {
+        "heading": "Remember the love of the Father.",
+        "scripture": "1 John 4:14; Psalm 27:10; Matthew 7:11",
+        "explanation": "Our earthly relationships may disappoint us, but the Heavenly Father is perfect in His love and care. He knows our greatest need and has provided the gift of salvation.",
+        "startSeconds": 2807
+      },
+      {
+        "heading": "Remember the sacrifice of the Son.",
+        "scripture": "1 John 4:10, 14; Romans 5:6–8",
+        "explanation": "Christ came to save sinners, laying down His life for those who did not deserve it. His sacrifice demonstrates the depth of God's love.",
+        "startSeconds": 3653
+      },
+      {
+        "heading": "Remember the need of the world.",
+        "scripture": "1 John 4:11, 14; Luke 2:10",
+        "explanation": "The Christmas message is for all people. When we remember how deeply God loves us, we can turn our attention outward and share His love with others.",
+        "startSeconds": 4095
+      }
+    ],
+    "topics": [
+      "Christmas",
+      "Father’s Side of Christmas",
+      "Loneliness",
+      "God’s love",
+      "Salvation",
+      "Serving others"
+    ]
+  },
+  {
+    "slug": "o-little-town-of-bethlehem-december-16-2026",
+    "videoId": "nOzpZfn1Mqg",
+    "title": "O Little Town of Bethlehem",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Luke 2:11–17",
+    "scriptureBook": "Luke",
+    "date": "2026-12-16",
+    "videoPublishedDate": "2026-12-17",
+    "duration": "PT1H9M23S",
+    "sermonStart": 1824,
+    "scriptureQuote": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+    "description": "Why did God choose Bethlehem as the birthplace of Jesus? Pastor Anthony Aiken explores the biblical history of this little town, tracing how its smallness, sorrow, and story of redemption communicate the hope of Christmas.",
+    "points": [
+      {
+        "heading": "Bethlehem was a place of smallness.",
+        "scripture": "Micah 5:2; 1 Corinthians 1:27",
+        "explanation": "God chose an unexpected, little town to bring forth the Ruler of Israel. Its smallness reminds us that God delights in accomplishing great things through the humble.",
+        "startSeconds": 2010
+      },
+      {
+        "heading": "Bethlehem was a place of sorrow.",
+        "scripture": "Luke 2:10–11; Genesis 35:16–20; Jeremiah 31:15–17",
+        "explanation": "Bethlehem’s biblical history includes grief and loss. Yet God chose that place to announce the good news of Christ's birth, showing that joy can come on the other side of sorrow.",
+        "startSeconds": 2540
+      },
+      {
+        "heading": "Bethlehem was a place of salvation.",
+        "scripture": "Ruth 1:19–20; 1 John 2:2; Romans 1:16",
+        "explanation": "Ruth’s return to Bethlehem and redemption through Boaz illustrate how Christ redeems sinners and brings them into His family. Jesus paid the price of our salvation.",
+        "startSeconds": 3283
+      }
+    ],
+    "topics": [
+      "Christmas",
+      "Bethlehem",
+      "Humility",
+      "Sorrow",
+      "Redemption",
+      "Salvation"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
