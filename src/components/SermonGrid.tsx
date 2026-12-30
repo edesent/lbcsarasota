@@ -1,6 +1,7 @@
 "use client";
 
 import type { SermonVideo } from "@/lib/youtube";
+import { sermonArchive, sermonHref } from "@/lib/sermon-archive";
 
 export default function SermonGrid({ videos }: { videos: SermonVideo[] }) {
   return (
