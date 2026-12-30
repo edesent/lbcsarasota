@@ -34,11 +34,12 @@ export default function SermonGrid({ videos }: { videos: SermonVideo[] }) {
           </div>
           <div className="p-5">
             <p className="text-xs font-bold tracking-[0.18em] uppercase text-gold-dark">
-              {v.published}
+              {record ? sermonDate(record.date) : v.published}
             </p>
             <h3 className="mt-2 font-serif text-lg font-semibold text-text-dark leading-snug line-clamp-2">
-              {v.title}
+              {record ? record.title : v.title}
             </h3>
+            {record && <p className="mt-2 text-sm text-text-body">{record.speaker} · {record.scripture}</p>}
           </div>
         </a>
       ); })}
