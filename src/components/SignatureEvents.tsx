@@ -68,6 +68,22 @@ export default function SignatureEvents() {
         </AnimateOnScroll>
         ) : null}
 
+        {today <= "2027-01-13" && (
+          <AnimateOnScroll>
+            <div className="overflow-hidden rounded-3xl bg-brown-deep shadow-xl mb-8">
+              <div className="grid lg:grid-cols-[1.15fr_0.85fr] items-center">
+                <img src="/events/pcc-proclaim-team-jan-2027.jpg" alt="Pensacola Christian College Proclaim Ministry Team" className="w-full h-auto block" />
+                <div className="p-9 md:p-14 flex flex-col justify-center">
+                  <span className="inline-block text-xs font-bold tracking-[0.2em] uppercase text-gold-light mb-4">Wednesday, January 13, 2027 · 7:00 PM</span>
+                  <h3 className="font-serif text-3xl md:text-5xl font-bold text-white leading-tight mb-4">PCC Proclaim Ministry Team</h3>
+                  <p className="text-white/90 leading-relaxed mb-7">Join us for an encouraging midweek service featuring special music, testimonies and Bible preaching from Pensacola Christian College’s Proclaim Ministry Team. Everyone is welcome!</p>
+                  <Link href="/events#pcc-proclaim" className="inline-block self-start bg-gold text-brown-deep font-semibold text-sm tracking-wide uppercase px-8 py-3.5 rounded-full hover:bg-gold-light transition-all">Event Details</Link>
+                </div>
+              </div>
+            </div>
+          </AnimateOnScroll>
+        )}
+
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 mb-12">
           {comingUp.map((event, i) => (
             <AnimateOnScroll key={event.label} delay={i * 90}>
