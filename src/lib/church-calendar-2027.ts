@@ -42,6 +42,7 @@ export const churchCalendar2027: { month: string; events: ChurchCalendarEvent[] 
   ] },
   { month: "April", events: [
     { day: "4", title: "Deacon Appreciation Sunday", detail: "" },
+    { day: "4", title: "Life at Liberty Class", detail: "5:00 PM · New and prospective members · Sign up in the lobby.", startUtc: "20270404T210000Z", location: "Liberty Baptist Church, Sarasota" },
     { day: "7", title: "Deacons’ Meeting", detail: "" },
     { day: "10", title: "Spring Cleaning Day", detail: "" },
     { day: "14", title: "Church Meeting", detail: "" },
@@ -77,6 +78,7 @@ export const churchCalendar2027: { month: string; events: ChurchCalendarEvent[] 
   ] },
   { month: "August", events: [
     { day: "1", title: "Fall Class Launch & Teacher Appreciation", detail: "" },
+    { day: "1", title: "Life at Liberty Class", detail: "5:00 PM · New and prospective members · Sign up in the lobby.", startUtc: "20270801T210000Z", location: "Liberty Baptist Church, Sarasota" },
     { day: "4", title: "Deacons’ Meeting", detail: "" },
     { day: "10", title: "Pastor Aiken’s Birthday", detail: "" },
     { day: "11", title: "Church Meeting", detail: "" },
@@ -110,6 +112,7 @@ export const churchCalendar2027: { month: string; events: ChurchCalendarEvent[] 
     { day: "3", title: "Deacons’ Meeting", detail: "" },
     { day: "4", title: "Martha Jackson’s Birthday", detail: "" },
     { day: "7", title: "Daylight Saving Time Ends", detail: "" },
+    { day: "7", title: "Life at Liberty Class", detail: "5:00 PM · New and prospective members · Sign up in the lobby.", startUtc: "20271107T220000Z", location: "Liberty Baptist Church, Sarasota" },
     { day: "10", title: "Church Meeting", detail: "2028 Church Budget and Officers Proposed" },
     { day: "17", title: "Education Team Meeting", detail: "" },
     { day: "18", title: "Trustees’ Meeting & Work Night", detail: "Christmas lights installation" },
