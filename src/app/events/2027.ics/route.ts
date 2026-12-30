@@ -55,8 +55,11 @@ export function GET() {
         "BEGIN:VEVENT",
         "UID:2027-" + (month + 1) + "-" + first + "-" + name + "@lbcsarasota.com",
         "DTSTAMP:" + timestamp,
-        "DTSTART;VALUE=DATE:" + date(month, first),
-        "DTEND;VALUE=DATE:" + date(month, last + 1),
+        ...(startUtc ? ["DTSTART:" + startUtc] : [
+          "DTSTART;VALUE=DATE:" + date(month, first),
+          "DTEND;VALUE=DATE:" + date(month, last + 1),
+        ]),
+        ...(location ? ["LOCATION:" + text(location)] : []),
         "SUMMARY:" + text(title),
         "DESCRIPTION:" + text(description),
         "TRANSP:TRANSPARENT",
