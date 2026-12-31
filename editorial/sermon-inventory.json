@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream recording IDs verified in editorial/public-livestream-ids.json. First 113 detailed candidates tracked here; 98 archived, 13 caption export/incomplete-source gaps, two speaker attribution gaps, 774 other unclassified candidates.",
+  "coverage": "887 unique public livestream recording IDs verified in editorial/public-livestream-ids.json. First 128 detailed candidates tracked here; 98 archived, 18 caption export/incomplete-source gaps, two speaker attribution gaps, 769 other unclassified candidates (10 captions ready).",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -1627,6 +1627,126 @@
       "verifiedStreamedDate": "2026-02-04",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-02-04",
       "captionStatus": "Public watch-page transcript export timed out in first documented attempt; no message details inferred."
+    },
+    {
+      "videoId": "4bKJtsFcdDc",
+      "titleClue": "Sunday Morning Bible Study with Pastor Aiken",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-02-01",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-02-01",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "qQfHkRrPjXA",
+      "titleClue": "Wednesday Night Bible Study with Evangelist Brent Gellos",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-01-28",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-01-28",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "st_Rdgq5MNw",
+      "titleClue": "Sunday Morning Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-01-25",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-01-25",
+      "captionStatus": "Public watch-page transcript export timed out in first documented attempt; no message details inferred."
+    },
+    {
+      "videoId": "qhGzmwY1u3s",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-01-21",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-01-21",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "6nb3bzcMhQ8",
+      "titleClue": "Sunday Morning Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-01-18",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-01-18",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "uXic42VQLP0",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-01-14",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-01-14",
+      "captionStatus": "Public watch-page transcript export timed out in first documented attempt; no message details inferred."
+    },
+    {
+      "videoId": "FyQNj8_jYuI",
+      "titleClue": "Sunday Morning Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-01-11",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-01-11",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "YBDSfj4UJ14",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-01-07",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-01-07",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "qgti_qVIVw4",
+      "titleClue": "Sunday Morning Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-12-28",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-12-28",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "tgpxyZD_B-A",
+      "titleClue": "Christmas Eve Candlelight Service",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-12-24",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-12-24",
+      "captionStatus": "Public watch-page transcript export timed out in first documented attempt; no message details inferred."
+    },
+    {
+      "videoId": "JL9syVST3_0",
+      "titleClue": "Sunday Morning Worship Service - Merry Christmas!",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-12-21",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-12-21",
+      "captionStatus": "Public watch-page transcript export reported no transcript in first documented attempt; no message details inferred."
+    },
+    {
+      "videoId": "Hrbm8OFDjmM",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-12-17",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-12-17",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "V0eQ1j2Rm5Y",
+      "titleClue": "Sunday Morning Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-12-14",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-12-14",
+      "captionStatus": "Public watch-page transcript export timed out in first documented attempt; no message details inferred."
+    },
+    {
+      "videoId": "b4PP8RZnaR0",
+      "titleClue": "Sunday Small Groups with Pastor Anthony Aiken",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-12-14",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-12-14",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "hJ4SxlFUnhs",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-12-10",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-12-10",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
