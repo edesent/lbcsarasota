@@ -6614,6 +6614,206 @@ export const sermonArchive: ArchivedSermon[] = [
       "Obedience"
     ]
   },
+  {
+    "slug": "the-groans-will-be-turned-to-glory-september-1-2024",
+    "videoId": "cxx2kROrQbc",
+    "title": "The Groans Will Be Turned to Glory",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 8:18–27",
+    "scriptureBook": "Romans",
+    "date": "2024-09-01",
+    "sermonStart": 2174,
+    "description": "Dr. Gary Jackson explains how present suffering points believers toward the glory to come. Creation waits for deliverance, Christians await the redemption of their bodies, and the Holy Spirit intercedes when believers do not know how to pray.",
+    "points": [
+      {
+        "heading": "The creation groans",
+        "scripture": "Romans 8:18–22",
+        "explanation": "Creation is subject to corruption but awaits the freedom promised by God.",
+        "startSeconds": 2828
+      },
+      {
+        "heading": "The believer groans",
+        "scripture": "Romans 8:23–25",
+        "explanation": "Believers have the firstfruits of the Spirit and wait patiently for bodily redemption in hope.",
+        "startSeconds": 3495
+      },
+      {
+        "heading": "The Holy Spirit groans",
+        "scripture": "Romans 8:26–27",
+        "explanation": "The Spirit helps believers in their weakness and intercedes according to God's will.",
+        "startSeconds": 4060
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Suffering",
+      "Hope",
+      "Holy Spirit",
+      "Prayer"
+    ]
+  },
+  {
+    "slug": "god-is-in-control-august-28-2024",
+    "videoId": "ZC4WmucZZJU",
+    "title": "God Is in Control",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 1:1–7",
+    "scriptureBook": "Daniel",
+    "date": "2024-08-28",
+    "sermonStart": 1142,
+    "description": "Dr. Gary Jackson introduces Daniel's historical setting and shows how God's sovereignty remains evident in the Babylonian invasions and the training of the captives. He encourages Christians to trust the Lord and maintain their character even when world events are difficult to understand.",
+    "points": [
+      {
+        "heading": "The Babylonians invaded Jerusalem",
+        "scripture": "Daniel 1:1",
+        "explanation": "God permitted the siege even as He remained sovereign over the events.",
+        "startSeconds": 2094
+      },
+      {
+        "heading": "The Babylonians invaded again",
+        "scripture": "Daniel 1:2",
+        "explanation": "The Lord remained in control through subsequent invasions and the removal of the temple vessels.",
+        "startSeconds": 2577
+      },
+      {
+        "heading": "The Babylonians had a program for captives",
+        "scripture": "Daniel 1:3–7",
+        "explanation": "Daniel and his companions were selected and trained in Babylon, but God's purpose was not thwarted by the captors' program.",
+        "startSeconds": 3130
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Sovereignty of God",
+      "Faith",
+      "Character"
+    ]
+  },
+  {
+    "slug": "the-captivity-august-25-2024",
+    "videoId": "0NKy7Ov4Bmg",
+    "title": "The Captivity",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Jeremiah 1; Ezekiel 1; Daniel 1",
+    "scriptureBook": "Jeremiah",
+    "date": "2024-08-25",
+    "sermonStart": 1442,
+    "description": "In this Stepping Through the Scriptures lesson, Dr. Gary Jackson traces the captivity of Israel and Judah, considers Jewish life in exile, and explains God's providence through the prophets. He encourages believers to trust God, learn contentment, and faithfully share His Word.",
+    "points": [
+      {
+        "heading": "The historical background of the captivity",
+        "scripture": "2 Kings 17; Jeremiah 1; Daniel 1",
+        "explanation": "The northern and southern kingdoms experienced captivity following disobedience to God.",
+        "startSeconds": 2012
+      },
+      {
+        "heading": "Jewish life during the captivity",
+        "scripture": "Jeremiah 29",
+        "explanation": "The exiles were urged to live faithfully where God had placed them, learning contentment as they waited.",
+        "startSeconds": 3123
+      },
+      {
+        "heading": "God's providence during the captivity",
+        "scripture": "Ezekiel 3:17–18; Daniel 2; Daniel 7; Daniel 9",
+        "explanation": "God continued to reveal His purposes through Ezekiel and Daniel, including warnings and prophetic visions.",
+        "startSeconds": 3740
+      }
+    ],
+    "topics": [
+      "Old Testament",
+      "Israel",
+      "Captivity",
+      "Providence",
+      "Contentment"
+    ]
+  },
+  {
+    "slug": "its-not-enough-to-have-the-spirit-the-spirit-must-have-us-august-25-2024",
+    "videoId": "JCpTL860Ojc",
+    "title": "It's Not Enough to Have the Spirit; the Spirit Must Have Us",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 8:12–17",
+    "scriptureBook": "Romans",
+    "date": "2024-08-25",
+    "sermonStart": 1738,
+    "description": "Dr. Gary Jackson teaches that every Christian is indwelt by the Holy Spirit, but believers must yield their lives to His control. From Romans 8 he explains the Spirit's work in life, putting sinful deeds to death, adoption into God's family, and guidance.",
+    "points": [
+      {
+        "heading": "The Holy Spirit is the Spirit of life",
+        "scripture": "Romans 8:12–13",
+        "explanation": "Believers owe no allegiance to the flesh; the Spirit empowers them to live for God.",
+        "startSeconds": 2173
+      },
+      {
+        "heading": "The Holy Spirit is the Spirit of death",
+        "scripture": "Romans 8:13",
+        "explanation": "Through the Spirit, Christians are to put to death the deeds of the body rather than live after the flesh.",
+        "startSeconds": 2655
+      },
+      {
+        "heading": "The Holy Spirit is the Spirit of adoption",
+        "scripture": "Romans 8:14–17",
+        "explanation": "Believers receive the Spirit of adoption and can call God their Father.",
+        "startSeconds": 3012
+      },
+      {
+        "heading": "The Holy Spirit is the Spirit of guidance",
+        "scripture": "Romans 8:14",
+        "explanation": "God's children should follow the Spirit's leadership in daily life and service.",
+        "startSeconds": 3698
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Holy Spirit",
+      "Christian Life",
+      "Adoption",
+      "Guidance"
+    ]
+  },
+  {
+    "slug": "the-last-messages-of-the-bible-part-v-the-encouragement-august-21-2024",
+    "videoId": "0XgePTMJ2Ao",
+    "title": "The Last Messages of the Bible (Part V): The Encouragement",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Revelation 22:17–21",
+    "scriptureBook": "Revelation",
+    "date": "2024-08-21",
+    "sermonStart": 1705,
+    "description": "Dr. Gary Jackson concludes a study of Revelation's final messages with three encouragements: Christ is coming, God's Word is true, and His grace will keep believers. He urges Christians to share the invitation to receive Christ and to hold firmly to Scripture.",
+    "points": [
+      {
+        "heading": "God's Son is coming",
+        "scripture": "Revelation 22:17, 20",
+        "explanation": "The final invitation calls believers to look for Christ and invite others to receive the water of life.",
+        "startSeconds": 1910
+      },
+      {
+        "heading": "God's Word is truth",
+        "scripture": "Revelation 22:18–19",
+        "explanation": "Christ's testimony is trustworthy; God's Word is not to be altered or dismissed.",
+        "startSeconds": 2628
+      },
+      {
+        "heading": "God's grace will keep you",
+        "scripture": "Revelation 22:21",
+        "explanation": "The Bible's closing words remind believers that salvation and preservation depend on God's grace.",
+        "startSeconds": 3131
+      }
+    ],
+    "topics": [
+      "Revelation",
+      "Return of Christ",
+      "Scripture",
+      "Grace",
+      "Encouragement"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
