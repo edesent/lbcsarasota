@@ -4132,6 +4132,425 @@ export const sermonArchive: ArchivedSermon[] = [
       "Spiritual Growth"
     ]
   },
+  {
+    "slug": "discerning-gods-will-february-1-2026",
+    "videoId": "4bKJtsFcdDc",
+    "title": "Discerning God's Will",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Guest preacher (then pastor of Bible Baptist Church, Fort Pierce)",
+    "scripture": "Psalm 37:23–24",
+    "scriptureBook": "Psalms",
+    "date": "2026-02-01",
+    "sermonStart": 615,
+    "description": "Pastor Aiken teaches from one of his life verses how believers can faithfully discern the Lord's will when the future feels uncertain. Rather than demanding to know the final destination, Christians can cultivate godly character, obey the next step and trust their heavenly Father's guidance.",
+    "points": [
+      {
+        "heading": "A starting attribute",
+        "scripture": "Psalm 37:23",
+        "explanation": "God is more concerned with who we are than merely where we are going; pursue character that pleases Him.",
+        "startSeconds": 960
+      },
+      {
+        "heading": "A steady action",
+        "scripture": "Psalm 37:23",
+        "explanation": "God directs believers step by step. Obey the light He has given today rather than waiting to see the whole journey.",
+        "startSeconds": 1277
+      },
+      {
+        "heading": "A sovereign arrangement",
+        "scripture": "Psalm 37:23; Proverbs 3:5–6",
+        "explanation": "God orders the steps of those who trust and acknowledge Him; the believer can rely upon His promise to direct the path.",
+        "startSeconds": 1561
+      },
+      {
+        "heading": "A spiritual attitude",
+        "scripture": "Psalm 37:23; Philippians 4:4",
+        "explanation": "Delighting in the Lord's way is a choice of joyful obedience even in difficult circumstances.",
+        "startSeconds": 1941
+      },
+      {
+        "heading": "A strong assurance",
+        "scripture": "Psalm 37:24",
+        "explanation": "Even when the believer falls, the Lord upholds him; God's strength is not dependent on knowing every detail of the future.",
+        "startSeconds": 2338
+      }
+    ],
+    "topics": [
+      "God's Will",
+      "Faith",
+      "Trust",
+      "Spiritual Growth",
+      "Psalms"
+    ]
+  },
+  {
+    "slug": "prophecy-of-antiochus-epiphanes-part-2-january-21-2026",
+    "videoId": "qhGzmwY1u3s",
+    "title": "The Prophecy of Antiochus Epiphanes Reveals Truth About the Antichrist (Part 2)",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 11:29–35",
+    "scriptureBook": "Daniel",
+    "date": "2026-01-21",
+    "sermonStart": 1726,
+    "description": "Dr. Jackson continues the Daniel series, interpreting the historical ruler Antiochus Epiphanes as a foreshadowing of the Antichrist. His exposition urges believers to recognize deception, stand on God's Word and remain faithful.",
+    "points": [
+      {
+        "heading": "He broke the peace treaty",
+        "scripture": "Daniel 11:23–29",
+        "explanation": "The sermon examines the ruler's deceit and uses it to warn believers against placing their ultimate trust in human promises.",
+        "startSeconds": 2413
+      },
+      {
+        "heading": "He committed the abomination of desolation",
+        "scripture": "Daniel 11:29–31; 9:27",
+        "explanation": "Dr. Jackson explains the desecration in Daniel's prophecy and its relationship to his interpretation of future prophecy.",
+        "startSeconds": 2982
+      },
+      {
+        "heading": "He was resisted by a remnant",
+        "scripture": "Daniel 11:32–35",
+        "explanation": "Faithful people who know God demonstrate steadfastness in a time of opposition. The application is to stand firmly upon the truth of God's Word.",
+        "startSeconds": 3673
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Bible Prophecy",
+      "Discernment",
+      "Faithfulness"
+    ]
+  },
+  {
+    "slug": "avoid-spiritual-drifting-january-18-2026",
+    "videoId": "6nb3bzcMhQ8",
+    "title": "Avoid Spiritual Drifting",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Hebrews 2:1–4",
+    "scriptureBook": "Hebrews",
+    "date": "2026-01-18",
+    "sermonStart": 2048,
+    "description": "Continuing the Hebrews series on remaining faithful until Jesus returns, Dr. Jackson describes why believers drift, the serious consequences of neglect and how the truth of the gospel helps restore their focus.",
+    "points": [
+      {
+        "heading": "The reason for drifting",
+        "scripture": "Hebrews 2:1; Hebrews 10:25; Luke 18:1",
+        "explanation": "Careless church attendance, careless schedules and neglect of prayer can gradually cause Christians to drift from the Lord.",
+        "startSeconds": 2610
+      },
+      {
+        "heading": "The recompense for drifting",
+        "scripture": "Hebrews 2:2–3",
+        "explanation": "The warning of Scripture reminds believers that neglect and disobedience have consequences.",
+        "startSeconds": 3541
+      },
+      {
+        "heading": "The remedy for drifting",
+        "scripture": "Hebrews 2:3–4",
+        "explanation": "Keep the gospel central: it was declared by Jesus, confirmed by His apostles and attested by the Holy Spirit.",
+        "startSeconds": 4285
+      }
+    ],
+    "topics": [
+      "Hebrews",
+      "Faithfulness",
+      "Prayer",
+      "Christian Living",
+      "Spiritual Growth"
+    ]
+  },
+  {
+    "slug": "jesus-is-superior-to-angels-january-11-2026",
+    "videoId": "FyQNj8_jYuI",
+    "title": "Jesus Is Superior to Angels",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Hebrews 1:4–14",
+    "scriptureBook": "Hebrews",
+    "date": "2026-01-11",
+    "sermonStart": 2537,
+    "description": "Dr. Jackson studies Christ's superiority to angels and encourages Christians to depend on Jesus for strength to remain faithful until His return. The message distinguishes the ministry of angels from the authority and glory of the Son.",
+    "points": [
+      {
+        "heading": "Jesus' name is superior",
+        "scripture": "Hebrews 1:4–6",
+        "explanation": "The Son has a name above the angels and is worthy of their worship.",
+        "startSeconds": 3249
+      },
+      {
+        "heading": "Jesus' position is superior",
+        "scripture": "Hebrews 1:7–9",
+        "explanation": "Angels are God's servants; the Son reigns on an eternal throne of righteousness.",
+        "startSeconds": 3686
+      },
+      {
+        "heading": "Jesus' power is superior",
+        "scripture": "Hebrews 1:10–12",
+        "explanation": "The created world changes, but its Creator remains the same.",
+        "startSeconds": 4199
+      },
+      {
+        "heading": "Jesus' place is superior",
+        "scripture": "Hebrews 1:13–14",
+        "explanation": "Christ is at the Father's right hand. The angels minister according to God's will, while believers depend upon the Lord Jesus.",
+        "startSeconds": 4591
+      }
+    ],
+    "topics": [
+      "Hebrews",
+      "Jesus Christ",
+      "Faithfulness",
+      "Doctrine"
+    ]
+  },
+  {
+    "slug": "prophecy-of-antiochus-epiphanes-part-1-january-7-2026",
+    "videoId": "YBDSfj4UJ14",
+    "title": "The Prophecy of Antiochus Epiphanes Reveals Truth About the Antichrist (Part 1)",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 11:21–35",
+    "scriptureBook": "Daniel",
+    "date": "2026-01-07",
+    "sermonStart": 1230,
+    "description": "From Daniel 11, Dr. Jackson examines the character and rise of Antiochus Epiphanes as a historical illustration of his understanding of the Antichrist. He calls believers to compare teachings with Scripture and be ready for the Lord's return.",
+    "points": [
+      {
+        "heading": "He was vile",
+        "scripture": "Daniel 11:21; 2 Thessalonians 2:3",
+        "explanation": "The description of the ruler's character illustrates the danger of sin and rebellion against God.",
+        "startSeconds": 1896
+      },
+      {
+        "heading": "He came into office peaceably",
+        "scripture": "Daniel 11:21–22",
+        "explanation": "The ruler's deceptive rise demonstrates why believers should exercise discernment rather than trust appearances.",
+        "startSeconds": 2142
+      },
+      {
+        "heading": "He took control of the priesthood",
+        "scripture": "Daniel 11:22",
+        "explanation": "The sermon examines the biblical account of the ruler's interference in religious life and encourages faithfulness to God's truth.",
+        "startSeconds": 2750
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Bible Prophecy",
+      "Discernment",
+      "Faithfulness"
+    ]
+  },
+  {
+    "slug": "god-can-use-you-december-28-2025",
+    "videoId": "qgti_qVIVw4",
+    "title": "God Can Use You",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Acts 9:1–22; Proverbs 29:18",
+    "scriptureBook": "Acts",
+    "date": "2025-12-28",
+    "sermonStart": 1942,
+    "description": "As the year draws to a close, Dr. Jackson considers the example of Ananias, whose obedience helped Saul begin his ministry. God has a purpose for every believer, and ordinary Christians can serve Him faithfully.",
+    "points": [
+      {
+        "heading": "God uses the obscure",
+        "scripture": "Acts 9:10–12; 1 Corinthians 4:1–5",
+        "explanation": "Ananias was not famous, but his faithfulness mattered. God can work through people who serve quietly.",
+        "startSeconds": 3234
+      },
+      {
+        "heading": "God uses the obedient",
+        "scripture": "Acts 9:13–17; Romans 12:1–2",
+        "explanation": "Ananias obeyed the Lord even when the assignment seemed difficult. Surrender precedes service.",
+        "startSeconds": 3495
+      },
+      {
+        "heading": "God uses the ordinary",
+        "scripture": "Acts 9:10–19",
+        "explanation": "God's work is not dependent on public prominence or exceptional natural ability; offer yourself willingly to Him.",
+        "startSeconds": 3798
+      },
+      {
+        "heading": "God can use just one person",
+        "scripture": "Acts 9:17–22",
+        "explanation": "One faithful believer helped another who would be greatly used by God; do not underestimate personal obedience.",
+        "startSeconds": 4202
+      }
+    ],
+    "topics": [
+      "Service",
+      "God's Will",
+      "Faithfulness",
+      "Acts",
+      "Vision"
+    ]
+  },
+  {
+    "slug": "god-will-fulfill-his-word-december-17-2025",
+    "videoId": "Hrbm8OFDjmM",
+    "title": "God Will Fulfill His Word",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 11:13–20",
+    "scriptureBook": "Daniel",
+    "date": "2025-12-17",
+    "sermonStart": 1290,
+    "description": "Dr. Jackson continues Daniel 11, reviewing the historical events understood in the sermon as fulfillment of prophecy concerning northern dominance over southern rulers. The central lesson is confidence in the reliability of God's Word.",
+    "points": [
+      {
+        "heading": "The northern ruler takes fortified cities",
+        "scripture": "Daniel 11:15",
+        "explanation": "The sermon traces Antiochus the Great's advance and reads it in light of the prophecy.",
+        "startSeconds": 2390
+      },
+      {
+        "heading": "The southern forces cannot withstand him",
+        "scripture": "Daniel 11:15–16",
+        "explanation": "The preacher explains the changing balance of political power in the passage.",
+        "startSeconds": 2438
+      },
+      {
+        "heading": "He stands in the glorious land",
+        "scripture": "Daniel 11:16",
+        "explanation": "The sermon examines the reference to the land of Israel.",
+        "startSeconds": 2489
+      },
+      {
+        "heading": "He makes a treaty",
+        "scripture": "Daniel 11:17",
+        "explanation": "Dr. Jackson discusses the proposed agreement and dynastic marriage.",
+        "startSeconds": 2519
+      },
+      {
+        "heading": "His plan is foiled",
+        "scripture": "Daniel 11:17",
+        "explanation": "The second half of the verse illustrates the limits of human schemes.",
+        "startSeconds": 2638
+      },
+      {
+        "heading": "He turns toward the coastlands",
+        "scripture": "Daniel 11:18",
+        "explanation": "The sermon traces the ruler's subsequent reversal.",
+        "startSeconds": 2715
+      },
+      {
+        "heading": "He stumbles and falls",
+        "scripture": "Daniel 11:19–20",
+        "explanation": "The ruler falls and a successor rises, reminding listeners that God's Word and purposes endure beyond transient rulers.",
+        "startSeconds": 2800
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Bible Prophecy",
+      "God's Sovereignty",
+      "Scripture"
+    ]
+  },
+  {
+    "slug": "how-to-think-like-a-christian-december-14-2025",
+    "videoId": "b4PP8RZnaR0",
+    "title": "How to Think Like a Christian",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Guest preacher (then pastor of Bible Baptist Church, Fort Pierce)",
+    "scripture": "Philippians 4:8",
+    "scriptureBook": "Philippians",
+    "date": "2025-12-14",
+    "sermonStart": 476,
+    "description": "In this small-group Bible study, Pastor Aiken explains eight practical filters for the Christian mind from Philippians 4:8. He encourages believers to examine their thoughts against God's Word, seek His peace in prayer and let right thinking shape their words and actions.",
+    "points": [
+      {
+        "heading": "The reality test",
+        "scripture": "Philippians 4:8",
+        "explanation": "Ask whether a thought is actually true rather than giving weight to imagined anxieties.",
+        "startSeconds": 1177
+      },
+      {
+        "heading": "The respectability test",
+        "scripture": "Philippians 4:8",
+        "explanation": "Consider whether a thought is honest and honorable.",
+        "startSeconds": 1483
+      },
+      {
+        "heading": "The reasonability test",
+        "scripture": "Philippians 4:8; James 1:8",
+        "explanation": "Ask whether thinking is just and straight; turn to God in prayer for wisdom and stability.",
+        "startSeconds": 1623
+      },
+      {
+        "heading": "The reverence test",
+        "scripture": "Philippians 4:8",
+        "explanation": "Examine whether a thought is pure and pleasing to the Lord.",
+        "startSeconds": 1971
+      },
+      {
+        "heading": "The relationship test",
+        "scripture": "Philippians 4:8; 1 Corinthians 13",
+        "explanation": "Choose thoughts that foster love toward other people.",
+        "startSeconds": 2192
+      },
+      {
+        "heading": "The refinement test",
+        "scripture": "Philippians 4:8",
+        "explanation": "Focus on what is of good report instead of consuming or spreading negativity and gossip.",
+        "startSeconds": 2440
+      },
+      {
+        "heading": "The righteousness and recommendation tests",
+        "scripture": "Philippians 4:8",
+        "explanation": "Think on virtue and things worthy of praise, and let such thoughts be expressed in honorable actions and words.",
+        "startSeconds": 2668
+      }
+    ],
+    "topics": [
+      "Philippians",
+      "Christian Living",
+      "Thought Life",
+      "Prayer",
+      "Relationships"
+    ]
+  },
+  {
+    "slug": "the-powers-that-be-are-ordained-of-god-december-10-2025",
+    "videoId": "hJ4SxlFUnhs",
+    "title": "The Powers That Be Are Ordained of God",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 11:5–12; Romans 13:1",
+    "scriptureBook": "Daniel",
+    "date": "2025-12-10",
+    "sermonStart": 1434,
+    "description": "In his Daniel series, Dr. Jackson examines the shifting rulers and alliances of the north and south recorded prophetically in Daniel 11. He emphasizes God's sovereignty over earthly powers and the peace believers find in trusting the Lord.",
+    "points": [
+      {
+        "heading": "The third prophecy: the kings of the north and south",
+        "scripture": "Daniel 11:5",
+        "explanation": "The preacher explains the emerging northern and southern powers through the lens of Daniel's prophecy.",
+        "startSeconds": 2289
+      },
+      {
+        "heading": "The fourth prophecy: dominance of the southern kingdom",
+        "scripture": "Daniel 11:6–12",
+        "explanation": "The sermon traces five historical developments in the passage, including an attempted alliance, its failure, the rise of successors and shifting dominance.",
+        "startSeconds": 2756
+      },
+      {
+        "heading": "God's sovereignty over earthly power",
+        "scripture": "Daniel 11:11–12; Romans 13:1",
+        "explanation": "Earthly powers rise and fall; believers can find confidence in God's sovereign rule rather than human pride.",
+        "startSeconds": 3227
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Bible Prophecy",
+      "God's Sovereignty",
+      "Peace",
+      "Trust"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
