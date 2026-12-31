@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream recording IDs verified in editorial/public-livestream-ids.json. First 90 detailed candidates tracked here; 65 archived, three caption export gaps, one speaker attribution awaiting confirmation, 818 other candidates not yet classified. Recordings are not necessarily distinct sermons.",
+  "coverage": "887 unique public livestream recording IDs verified in editorial/public-livestream-ids.json. First 90 detailed candidates tracked here; 78 archived, three caption export gaps, two speaker attribution gaps, 804 other candidates not yet classified. Recordings are not necessarily distinct sermons.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -1006,73 +1006,210 @@
     {
       "videoId": "qlBSH56SjMQ",
       "titleClue": "Sunday Morning Worship Service",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-06-28",
+      "dateEvidence": "Public replay expanded description Streamed live on; full English auto-caption transcript confirms message.",
+      "captionStatus": "Full English captions exported; verified sermon title, text, points and timestamps.",
+      "archiveSlug": "the-believer-who-stays-focused-on-his-purpose-will-be-rewarded-part-2-june-28-2026",
+      "sermonStartSeconds": 2395,
+      "pointStartSeconds": [
+        3165,
+        3632,
+        4160
+      ]
     },
     {
       "videoId": "UCEdluV6Qpc",
       "titleClue": "Sunday Morning Bible Study Group - Joshua",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-06-28",
+      "dateEvidence": "Public replay expanded description Streamed live on; full English auto-caption transcript confirms message.",
+      "captionStatus": "Full English captions exported; verified sermon title, text, points and timestamps.",
+      "archiveSlug": "the-book-of-joshua-crossing-conquering-and-dividing-the-land-june-28-2026",
+      "sermonStartSeconds": 582,
+      "pointStartSeconds": [
+        981,
+        1969,
+        2328
+      ]
     },
     {
       "videoId": "wvhLS0di-BM",
       "titleClue": "Wednesday Night Bible Study",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-06-24",
+      "dateEvidence": "Public replay expanded description Streamed live on; full English auto-caption transcript confirms message.",
+      "captionStatus": "Full English captions exported; verified sermon title, text, points and timestamps.",
+      "archiveSlug": "your-bad-days-can-be-good-days-june-24-2026",
+      "sermonStartSeconds": 1464,
+      "pointStartSeconds": [
+        1709,
+        1940,
+        2141,
+        2479
+      ]
     },
     {
       "videoId": "jbhavt35VZA",
       "titleClue": "Father's Day Worship Service",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-06-21",
+      "dateEvidence": "Public replay expanded description Streamed live on; full English auto-caption transcript confirms message.",
+      "captionStatus": "Full English captions exported; verified sermon title, text, points and timestamps.",
+      "archiveSlug": "fathers-should-be-honored-june-21-2026",
+      "sermonStartSeconds": 2267,
+      "pointStartSeconds": [
+        3150,
+        3444,
+        4096
+      ]
     },
     {
       "videoId": "BebQ46HiE4w",
       "titleClue": "Wednesday Night Bible Study",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-06-17",
+      "dateEvidence": "Public replay expanded description Streamed live on; full English auto-caption transcript confirms message.",
+      "captionStatus": "Full English captions exported; verified sermon title, text, points and timestamps.",
+      "archiveSlug": "how-to-cope-with-stress-june-17-2026",
+      "sermonStartSeconds": 1327,
+      "pointStartSeconds": [
+        1641,
+        1847,
+        2168
+      ]
     },
     {
       "videoId": "_FbpD2-Nlb4",
       "titleClue": "Sunday Morning Worship Service",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-06-14",
+      "dateEvidence": "Public replay expanded description Streamed live on; full English auto-caption transcript confirms message.",
+      "captionStatus": "Full English captions exported; verified sermon title, text, points and timestamps.",
+      "archiveSlug": "the-book-of-deuteronomy-moses-final-addresses-june-14-2026",
+      "sermonStartSeconds": 462,
+      "pointStartSeconds": [
+        727,
+        1315,
+        1884,
+        2272
+      ]
     },
     {
       "videoId": "dgaExryyXrY",
       "titleClue": "Wednesday Night Bible Study",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-06-10",
+      "dateEvidence": "Public replay expanded description Streamed live on; full English auto-caption transcript confirms message.",
+      "captionStatus": "Full English captions exported; verified sermon title, text, points and timestamps.",
+      "archiveSlug": "the-crossroads-of-doubt-june-10-2026",
+      "sermonStartSeconds": 1591,
+      "pointStartSeconds": [
+        2018,
+        2364,
+        2989
+      ]
     },
     {
       "videoId": "QOWLkO0j1HM",
       "titleClue": "Sunday Morning Worship Service",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-06-07",
+      "dateEvidence": "Expanded replay shows Streamed live on June 7, 2026.",
+      "captionStatus": "Full captions exported; actual Bible survey of Numbers 1–36 begins 4:56 with four divisions (preparation for wilderness, wanderings, Balaam incident, preparations to enter Canaan). Likely recurring Bible survey teacher; speaker identity not explicit in transcript. Hold until confirmed from authoritative source; no guessed attribution."
     },
     {
       "videoId": "DNjwJQCky4U",
       "titleClue": "Wednesday Night Bible Study",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-06-03",
+      "dateEvidence": "Public replay expanded description Streamed live on; full English auto-caption transcript confirms message.",
+      "captionStatus": "Full English captions exported; verified sermon title, text, points and timestamps.",
+      "archiveSlug": "faith-in-action-june-3-2026",
+      "sermonStartSeconds": 1612,
+      "pointStartSeconds": [
+        2043,
+        2417,
+        3009
+      ]
     },
     {
       "videoId": "JE7sY0NRrKY",
       "titleClue": "Sunday Morning Worship Service",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-05-31",
+      "dateEvidence": "Public replay expanded description Streamed live on; full English auto-caption transcript confirms message.",
+      "captionStatus": "Full English captions exported; verified sermon title, text, points and timestamps.",
+      "archiveSlug": "the-book-of-leviticus-offerings-priesthood-and-atonement-may-31-2026",
+      "sermonStartSeconds": 299,
+      "pointStartSeconds": [
+        742,
+        1634,
+        1958,
+        2193
+      ]
     },
     {
       "videoId": "kMx5Q6pvk2E",
       "titleClue": "Wednesday Night Bible Study",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-05-27",
+      "dateEvidence": "Public replay expanded description Streamed live on; full English auto-caption transcript confirms message.",
+      "captionStatus": "Full English captions exported; verified sermon title, text, points and timestamps.",
+      "archiveSlug": "you-can-win-over-worry-may-27-2026",
+      "sermonStartSeconds": 1230,
+      "pointStartSeconds": [
+        1483,
+        1836,
+        2256,
+        2755
+      ]
     },
     {
       "videoId": "gPIv1FeBiYc",
       "titleClue": "Sunday Morning Worship Service - Memorial Day",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-05-24",
+      "dateEvidence": "Public replay expanded description Streamed live on; full English auto-caption transcript confirms message.",
+      "captionStatus": "Full English captions exported; verified sermon title, text, points and timestamps.",
+      "archiveSlug": "memorial-day-is-a-day-of-remembering-may-24-2026",
+      "sermonStartSeconds": 2432,
+      "pointStartSeconds": [
+        3054,
+        3603,
+        4087
+      ]
     },
     {
       "videoId": "WUN1qVGq780",
       "titleClue": "LBA Kindergarten Graduation and Awards Chapel - May 22, 2026",
       "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
-      "eligibility": "Special service or event; assess for a distinct public sermon before adding; avoid memorial personal details."
+      "eligibility": "Special service or event; assess for a distinct public sermon before adding; avoid memorial personal details.",
+      "verifiedStreamedDate": "2026-05-22",
+      "dateEvidence": "Public replay expanded description Streamed live on; full English auto-caption transcript confirms message.",
+      "captionStatus": "Full English captions exported; verified sermon title, text, points and timestamps. Distinct chapel sermon after public school graduation; archive only the sermon, no child identities or private awards details.",
+      "archiveSlug": "the-teenager-who-obeyed-god-may-22-2026",
+      "sermonStartSeconds": 3115,
+      "pointStartSeconds": [
+        3417,
+        3856,
+        3979
+      ]
     },
     {
       "videoId": "OAdgsG9zZ6s",
       "titleClue": "Wednesday Night Bible Study",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-05-20",
+      "dateEvidence": "Public replay expanded description Streamed live on; full English auto-caption transcript confirms message.",
+      "captionStatus": "Full English captions exported; verified sermon title, text, points and timestamps.",
+      "archiveSlug": "the-god-of-the-valleys-may-20-2026",
+      "sermonStartSeconds": 1408,
+      "pointStartSeconds": [
+        1821,
+        2443,
+        3093
+      ]
     },
     {
       "videoId": "nBS1Gq9ZRY0",
