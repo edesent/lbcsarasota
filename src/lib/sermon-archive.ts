@@ -7722,6 +7722,168 @@ export const sermonArchive: ArchivedSermon[] = [
       "Bible Prophecy"
     ]
   },
+  {
+    "videoId": "SJAsL7TVudw",
+    "title": "Fathers Should Be Loved",
+    "slug": "fathers-should-be-loved-june-16-2024",
+    "date": "2024-06-16",
+    "scripture": "Genesis 46:29; Ephesians 6:1–2; 1 John 3:18",
+    "scriptureBook": "Genesis",
+    "sermonStart": 2046,
+    "description": "On Father's Day, Dr. Gary Jackson uses Joseph's reunion with Jacob after years of separation to explain how children can honor their fathers through courtesy, practical care and visible affection. He encourages believers to demonstrate their love while they still have time.",
+    "points": [
+      {
+        "heading": "Show love by courtesy",
+        "scripture": "Genesis 46:29; Ephesians 6:1–2",
+        "explanation": "Joseph went out to meet his father despite his position of authority. Jackson applies his example to honoring and respecting parents.",
+        "startSeconds": 2922
+      },
+      {
+        "heading": "Show love by care",
+        "scripture": "Genesis 46:29; 47:11–12",
+        "explanation": "Joseph provided a home and food for his father and family during the famine. The sermon encourages children to care for their parents in practical ways.",
+        "startSeconds": 3273
+      },
+      {
+        "heading": "Show love by affection",
+        "scripture": "Genesis 46:29; 1 John 3:18",
+        "explanation": "Joseph embraced his father. Jackson emphasizes showing love in actions and truth, rather than words alone.",
+        "startSeconds": 3758
+      }
+    ],
+    "topics": [
+      "Family",
+      "Fatherhood",
+      "Honor",
+      "Love",
+      "Joseph"
+    ],
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor"
+  },
+  {
+    "videoId": "3i5JQYxlGXo",
+    "title": "The New Jerusalem (Part IV)",
+    "slug": "the-new-jerusalem-part-iv-june-12-2024",
+    "date": "2024-06-12",
+    "scripture": "Revelation 21:24–27",
+    "scriptureBook": "Revelation",
+    "sermonStart": 1522,
+    "description": "Continuing his study of the New Jerusalem, Dr. Gary Jackson reviews earlier characteristics of the heavenly city and explains three further features: its glory and honor, its gates that remain open, and the absence of sin. He connects the Lamb's book of life with salvation through Jesus Christ.",
+    "points": [
+      {
+        "heading": "The New Jerusalem will have glory and honor",
+        "scripture": "Revelation 21:24",
+        "explanation": "Jackson considers the nations and kings bringing their glory and honor into the city and urges believers to serve the Lord.",
+        "startSeconds": 1943
+      },
+      {
+        "heading": "Its gates will never close",
+        "scripture": "Revelation 21:25–26",
+        "explanation": "The open gates and absence of night illustrate the perfect peace of the city.",
+        "startSeconds": 2273
+      },
+      {
+        "heading": "No sin will enter the city",
+        "scripture": "Revelation 21:27",
+        "explanation": "Only those whose names are written in the Lamb's book of life enter; the preacher points to salvation through Christ.",
+        "startSeconds": 2457
+      }
+    ],
+    "topics": [
+      "Revelation",
+      "Heaven",
+      "New Jerusalem",
+      "Salvation",
+      "Bible Prophecy"
+    ],
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor"
+  },
+  {
+    "videoId": "X_7Wm59mpII",
+    "title": "In the Beginning",
+    "slug": "in-the-beginning-june-9-2024",
+    "date": "2024-06-09",
+    "scripture": "Genesis 1:1; 3:1–24; 4–8; 11:1–9; John 1:1, 14",
+    "scriptureBook": "Genesis",
+    "sermonStart": 680,
+    "description": "Beginning a survey of Scripture, Dr. Gary Jackson traces four events in Genesis: creation, the fall, divine judgment and the confusion of languages at Babel. He emphasizes God's role as Creator, the consequences of sin and the promise of redemption through Christ from the beginning.",
+    "points": [
+      {
+        "heading": "The creation",
+        "scripture": "Genesis 1–2; John 1:1, 14",
+        "explanation": "Jackson reviews the creation account, the work of God and the place of Christ in creation.",
+        "startSeconds": 1023
+      },
+      {
+        "heading": "The fall",
+        "scripture": "Genesis 3:1–21; Romans 5:12",
+        "explanation": "Adam and Eve's disobedience brings sin and its consequences; the sermon considers God's grace and the promise in Genesis 3:15.",
+        "startSeconds": 1556
+      },
+      {
+        "heading": "The judgment",
+        "scripture": "Genesis 3:22–24; 4:8–13; 6–8",
+        "explanation": "From Eden through Cain and the flood, Jackson explains the seriousness of sin and God's righteous judgment.",
+        "startSeconds": 1848
+      },
+      {
+        "heading": "The confusion of tongues",
+        "scripture": "Genesis 11:1–9",
+        "explanation": "The account of Babel illustrates humanity's refusal to obey God's direction and the resulting scattering of peoples.",
+        "startSeconds": 2011
+      }
+    ],
+    "topics": [
+      "Genesis",
+      "Creation",
+      "Fall",
+      "Grace",
+      "Bible Survey"
+    ],
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor"
+  },
+  {
+    "videoId": "1Xypd9ZVxvI",
+    "title": "Salvation Means Freedom",
+    "slug": "salvation-means-freedom-june-9-2024",
+    "date": "2024-06-09",
+    "scripture": "Romans 6:22–23; Ephesians 2:8–9; John 3:16",
+    "scriptureBook": "Romans",
+    "sermonStart": 1928,
+    "description": "From Romans 6:22–23, Dr. Gary Jackson explains that salvation is freedom rather than bondage. Through Christ, believers are freed from sin's dominion and its eternal wages, and receive eternal life as God's gracious gift rather than something they must earn.",
+    "points": [
+      {
+        "heading": "Salvation is freedom from sin",
+        "scripture": "Romans 6:22",
+        "explanation": "Jackson distinguishes freedom from the dominion of sin from the idea that Christians can never sin again.",
+        "startSeconds": 2258
+      },
+      {
+        "heading": "Salvation is freedom from the wages of sin",
+        "scripture": "Romans 6:23; Revelation 20:14; 21:8",
+        "explanation": "The preacher explains the consequences of sin and the freedom Christ provides from eternal separation from God.",
+        "startSeconds": 2501
+      },
+      {
+        "heading": "Salvation is a free gift of God",
+        "scripture": "Romans 6:23; Ephesians 2:8–9; John 3:16",
+        "explanation": "Eternal life is given by God's grace through faith in Christ, not earned by works.",
+        "startSeconds": 3059
+      }
+    ],
+    "topics": [
+      "Salvation",
+      "Grace",
+      "Faith",
+      "Romans",
+      "Eternal Life"
+    ],
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor"
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
