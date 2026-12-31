@@ -5477,6 +5477,396 @@ export const sermonArchive: ArchivedSermon[] = [
       "Deliverance"
     ]
   },
+  {
+    "slug": "god-shows-mercy-on-whom-he-will-have-mercy-march-16-2025",
+    "videoId": "aGgxt-5QURA",
+    "title": "God Shows Mercy on Whom He Will Have Mercy",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 9:14–21",
+    "scriptureBook": "Romans",
+    "date": "2025-03-16",
+    "sermonStart": 2353,
+    "description": "Dr. Jackson considers Paul's question about God's righteousness and mercy, using the examples of Moses, Pharaoh and the potter and clay. He encourages believers to trust God's prerogative, plan and purpose even when they cannot understand their circumstances.",
+    "points": [
+      {
+        "heading": "God's mercy is His prerogative",
+        "scripture": "Romans 9:14–16",
+        "explanation": "Mercy is not something anyone earns; God chooses to extend it in accordance with His righteousness.",
+        "startSeconds": 2773
+      },
+      {
+        "heading": "God's mercy is His plan",
+        "scripture": "Romans 9:17–18",
+        "explanation": "The example of Pharaoh illustrates God's purpose and authority; believers can trust His plan even when events do not unfold as anticipated.",
+        "startSeconds": 3261
+      },
+      {
+        "heading": "God's mercy is His purpose",
+        "scripture": "Romans 9:19–21",
+        "explanation": "The potter and clay illustrate that God's sovereign purpose calls for humility, submission and trust.",
+        "startSeconds": 4248
+      }
+    ],
+    "topics": [
+      "Mercy",
+      "Romans",
+      "God's Sovereignty",
+      "Faith"
+    ]
+  },
+  {
+    "slug": "who-are-israelites-february-9-2025",
+    "videoId": "28FpLNoyrIc",
+    "title": "Who Are Israelites?",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 9:4–5",
+    "scriptureBook": "Romans",
+    "date": "2025-02-09",
+    "sermonStart": 1861,
+    "description": "In this Romans exposition, Dr. Jackson reviews the privileges Paul enumerates for Israel, including their heritage, adoption, God's glory, covenants, law, worship, promises, patriarchs and the Messiah. He connects these biblical privileges with gratitude for God's grace and the responsibility to share the gospel.",
+    "points": [
+      {
+        "heading": "The privilege of Abraham's descendants",
+        "scripture": "Romans 9:4",
+        "explanation": "The sermon traces the Israelites' family heritage through Abraham, Isaac and Jacob.",
+        "startSeconds": 2420
+      },
+      {
+        "heading": "The privilege of adoption",
+        "scripture": "Romans 9:4",
+        "explanation": "Israel was set apart by God; the preacher contrasts this privilege with the believer's relationship to God through faith in Christ.",
+        "startSeconds": 2596
+      },
+      {
+        "heading": "The privilege of God's glory",
+        "scripture": "Romans 9:4",
+        "explanation": "The Old Testament accounts of God's presence among His people illustrate His glory.",
+        "startSeconds": 2841
+      },
+      {
+        "heading": "The privilege of covenants",
+        "scripture": "Romans 9:4",
+        "explanation": "God's covenants reveal His faithfulness and enduring grace.",
+        "startSeconds": 3108
+      },
+      {
+        "heading": "The privilege of God's law",
+        "scripture": "Romans 9:4",
+        "explanation": "The giving of the law was a significant responsibility and privilege.",
+        "startSeconds": 3465
+      },
+      {
+        "heading": "The privilege of God's service",
+        "scripture": "Romans 9:4",
+        "explanation": "God gave instructions for worship and service, underscoring the importance of serving Him.",
+        "startSeconds": 3604
+      },
+      {
+        "heading": "The privilege of God's promises",
+        "scripture": "Romans 9:4",
+        "explanation": "Believers can take encouragement from God's faithful promises.",
+        "startSeconds": 3986
+      },
+      {
+        "heading": "The privilege of the fathers",
+        "scripture": "Romans 9:5",
+        "explanation": "The heritage of the patriarchs supplied an important foundation.",
+        "startSeconds": 4303
+      },
+      {
+        "heading": "The privilege of the Messiah",
+        "scripture": "Romans 9:5",
+        "explanation": "Christ's earthly lineage and the offer of salvation give the passage its culminating significance.",
+        "startSeconds": 4402
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Israel",
+      "Covenants",
+      "Jesus Christ",
+      "Gospel"
+    ]
+  },
+  {
+    "slug": "the-christian-should-let-the-lord-have-his-way-february-5-2025",
+    "videoId": "Lg51HUQGtUM",
+    "title": "The Christian Should Let the Lord Have His Way in Their Life",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 5:10–17",
+    "scriptureBook": "Daniel",
+    "date": "2025-02-05",
+    "sermonStart": 1263,
+    "description": "Daniel's response to Belshazzar illustrates three attitudes that help Christians yield to God's will. Dr. Jackson challenges believers to cultivate an excellent, willing and yielded spirit through the work of the Holy Spirit.",
+    "points": [
+      {
+        "heading": "By having an excellent spirit",
+        "scripture": "Daniel 5:10–12",
+        "explanation": "Daniel's attitude and testimony point to a life displaying the fruit of the Spirit rather than complaining or gossip.",
+        "startSeconds": 1755
+      },
+      {
+        "heading": "By having a willing spirit",
+        "scripture": "Daniel 5:13–16",
+        "explanation": "Daniel was willing to serve and respond when needed; a believer should be available for God's purposes.",
+        "startSeconds": 2393
+      },
+      {
+        "heading": "By having a yielded spirit",
+        "scripture": "Daniel 5:16–17",
+        "explanation": "Daniel declined the king's rewards and answered faithfully, illustrating a life surrendered to the Lord.",
+        "startSeconds": 2725
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "God's Will",
+      "Christian Living",
+      "Holy Spirit"
+    ]
+  },
+  {
+    "slug": "believers-need-a-burden-for-the-lost-december-15-2024",
+    "videoId": "b5likX8dapU",
+    "title": "Believers Need a Burden for the Lost",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 9:1–3",
+    "scriptureBook": "Romans",
+    "date": "2024-12-15",
+    "sermonStart": 1663,
+    "description": "Dr. Jackson examines Paul's deep concern for his fellow Israelites and urges Christians to seek the Holy Spirit's love for people who need Christ. Paul demonstrates a sincere, intense and sacrificial burden for the lost.",
+    "points": [
+      {
+        "heading": "Paul's burden was sincere",
+        "scripture": "Romans 9:1",
+        "explanation": "Paul attests to the truth of his concern. The love produced by the Spirit gives believers genuine compassion.",
+        "startSeconds": 2183
+      },
+      {
+        "heading": "Paul's burden was intense",
+        "scripture": "Romans 9:2",
+        "explanation": "Paul's continuing sorrow illustrates a concern for others' spiritual needs that goes beyond a passing feeling.",
+        "startSeconds": 2727
+      },
+      {
+        "heading": "Paul's burden was sacrificial",
+        "scripture": "Romans 9:3",
+        "explanation": "Paul's extraordinary willingness to sacrifice for others illustrates the depth of his love and calls believers to share the gospel.",
+        "startSeconds": 3234
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Evangelism",
+      "Compassion",
+      "Holy Spirit",
+      "Salvation"
+    ]
+  },
+  {
+    "slug": "faithfulness-to-god-will-bring-the-blessings-of-god-december-11-2024",
+    "videoId": "EiXwouKM7RU",
+    "title": "Faithfulness to God Will Bring the Blessings of God",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 3:26–30",
+    "scriptureBook": "Daniel",
+    "date": "2024-12-11",
+    "sermonStart": 1554,
+    "description": "Dr. Jackson studies the aftermath of the fiery furnace, emphasizing the faithful testimony of Shadrach, Meshach and Abednego. The message encourages believers to remain faithful through trouble, honor the Lord and look toward eternal rewards.",
+    "points": [
+      {
+        "heading": "Remain faithful in our testimony",
+        "scripture": "Daniel 3:26",
+        "explanation": "Their public testimony remained consistent and honored God across the years.",
+        "startSeconds": 1846
+      },
+      {
+        "heading": "Remain faithful through our troubles",
+        "scripture": "Daniel 3:27",
+        "explanation": "Their deliverance illustrates God's power and encourages trust in difficulty.",
+        "startSeconds": 2282
+      },
+      {
+        "heading": "Remain faithful to God Almighty",
+        "scripture": "Daniel 3:28–29",
+        "explanation": "Their refusal to worship another god demonstrates steadfast allegiance to the Lord.",
+        "startSeconds": 2792
+      },
+      {
+        "heading": "Remain faithful for eternal rewards",
+        "scripture": "Daniel 3:30",
+        "explanation": "Their promotion prompts a broader application about serving God with an eternal perspective.",
+        "startSeconds": 3036
+      }
+    ],
+    "topics": [
+      "Faithfulness",
+      "Daniel",
+      "Trials",
+      "Christian Living",
+      "Eternal Rewards"
+    ]
+  },
+  {
+    "slug": "the-spirit-controlled-life-will-give-you-victory-december-4-2024",
+    "videoId": "VYH9GhG5PNw",
+    "title": "The Spirit Controlled Life Will Give You Victory",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 3:19–25",
+    "scriptureBook": "Daniel",
+    "date": "2024-12-04",
+    "sermonStart": 1528,
+    "description": "Using the account of Nebuchadnezzar's anger and the three Hebrews' experience in the fiery furnace, Dr. Jackson teaches that yielding to the Holy Spirit enables believers to respond to anger, trouble and severe trials in faith.",
+    "points": [
+      {
+        "heading": "Victory over anger",
+        "scripture": "Daniel 3:19; Ephesians 4:31–32",
+        "explanation": "Nebuchadnezzar's fury illustrates the dangers of anger, while the Spirit's fruit includes temperance and self-control.",
+        "startSeconds": 1862
+      },
+      {
+        "heading": "Victory over trouble",
+        "scripture": "Daniel 3:20–23",
+        "explanation": "The three Hebrews faced trouble without abandoning their trust in God. Faith does not require understanding every circumstance.",
+        "startSeconds": 2656
+      },
+      {
+        "heading": "Victory over fiery trials",
+        "scripture": "Daniel 3:24–25",
+        "explanation": "God's presence in the furnace encourages believers to trust Him through life's most severe trials.",
+        "startSeconds": 3041
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Holy Spirit",
+      "Anger",
+      "Trials",
+      "Victory"
+    ]
+  },
+  {
+    "slug": "christ-does-not-condemn-the-believer-december-1-2024",
+    "videoId": "w60o1YzTL5c",
+    "title": "Christ Does Not Condemn the Believer",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 8:34",
+    "scriptureBook": "Romans",
+    "date": "2024-12-01",
+    "sermonStart": 1676,
+    "description": "Dr. Jackson explains the assurance of Romans 8:34: Christ does not condemn those who believe, but intercedes for them. The message unfolds the significance of His death, resurrection and exaltation at the Father's right hand.",
+    "points": [
+      {
+        "heading": "Christ died for us",
+        "scripture": "Romans 8:34",
+        "explanation": "Christ bore the believer's sins, grounding forgiveness and assurance in His saving work.",
+        "startSeconds": 2165
+      },
+      {
+        "heading": "Christ has risen from the dead for us",
+        "scripture": "Romans 8:34; Romans 4:25",
+        "explanation": "His resurrection provides hope and assures believers of the effectiveness of His sacrifice.",
+        "startSeconds": 2673
+      },
+      {
+        "heading": "Christ has been exalted for us",
+        "scripture": "Romans 8:34; Hebrews 10:11–12",
+        "explanation": "Jesus is at God's right hand, interceding for His people. Believers can rest in His finished work and ongoing intercession.",
+        "startSeconds": 3019
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Assurance",
+      "Jesus Christ",
+      "Resurrection",
+      "Intercession"
+    ]
+  },
+  {
+    "slug": "the-christian-is-to-live-by-faith-november-20-2024",
+    "videoId": "icXsNuJmDZE",
+    "title": "The Christian Is to Live by Faith",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 3:8–18",
+    "scriptureBook": "Daniel",
+    "date": "2024-11-20",
+    "sermonStart": 1301,
+    "description": "Dr. Jackson uses Shadrach, Meshach and Abednego's refusal to worship the golden image as an example of living by faith. Christians are encouraged to obey even when circumstances seem confusing, believe God cares and trust His promises.",
+    "points": [
+      {
+        "heading": "By faith the Christian obeys God even when it doesn't make sense",
+        "scripture": "Daniel 3:8–12",
+        "explanation": "The three Hebrews remained obedient despite pressure and the threat of consequences.",
+        "startSeconds": 1631
+      },
+      {
+        "heading": "By faith a Christian believes God cares about their problems",
+        "scripture": "Daniel 3:13–15",
+        "explanation": "The king's threat tested their trust; believers can rely on God's care through their problems.",
+        "startSeconds": 2198
+      },
+      {
+        "heading": "By faith the Christian believes in the promises of God",
+        "scripture": "Daniel 3:16–18",
+        "explanation": "They trusted God's ability to deliver and refused idolatry even if deliverance did not come as expected.",
+        "startSeconds": 2480
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Faith",
+      "Obedience",
+      "God's Promises"
+    ]
+  },
+  {
+    "slug": "the-words-every-christian-longs-to-hear-november-17-2024",
+    "videoId": "zodV4BiMZUQ",
+    "title": "The Words Every Christian Longs to Hear",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Matthew 25:14–30",
+    "scriptureBook": "Matthew",
+    "date": "2024-11-17",
+    "sermonStart": 1927,
+    "description": "Dr. Jackson explores the parable of the talents and the joy of hearing the Lord commend a faithful servant. He explains the accountability and rewards of service, then concludes with three practical marks of the servant who longs to hear those words.",
+    "points": [
+      {
+        "heading": "Be genuine servants of God",
+        "scripture": "Matthew 25:14–30; Matthew 7:21",
+        "explanation": "The preacher distinguishes genuinely trusting Christ from merely professing Him.",
+        "startSeconds": 3783
+      },
+      {
+        "heading": "Be good servants of God",
+        "scripture": "Matthew 25:21, 23",
+        "explanation": "He calls Christians to righteousness and a life that honors the Lord.",
+        "startSeconds": 3815
+      },
+      {
+        "heading": "Be faithful servants of God",
+        "scripture": "Matthew 25:21, 23",
+        "explanation": "God has entrusted time, talent and resources to His servants; believers should use them faithfully in anticipation of Christ's return.",
+        "startSeconds": 3850
+      }
+    ],
+    "topics": [
+      "Matthew",
+      "Faithfulness",
+      "Stewardship",
+      "Service",
+      "Eternal Rewards"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
