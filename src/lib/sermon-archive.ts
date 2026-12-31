@@ -2393,6 +2393,449 @@ export const sermonArchive: ArchivedSermon[] = [
       "Stress"
     ]
   },
+  {
+    "slug": "the-book-of-ruth-the-family-return-and-promises-august-2-2026",
+    "videoId": "DOLjfi_nlFs",
+    "title": "The Book of Ruth: The Family, Return and Promises",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Pastor Emeritus",
+    "scripture": "Ruth 1–4",
+    "scriptureBook": "Ruth",
+    "date": "2026-08-02",
+    "sermonStart": 210,
+    "description": "Dr. Gary Jackson surveys Ruth, showing how God worked through Naomi's family, Ruth's return to Bethlehem and her marriage to Boaz to fulfill His promises in the line of the Messiah.",
+    "points": [
+      {
+        "heading": "The family.",
+        "scripture": "Ruth 1:1–18",
+        "explanation": "Naomi suffers loss, yet Ruth remains committed to her and to the God of Israel.",
+        "startSeconds": 443
+      },
+      {
+        "heading": "The return.",
+        "scripture": "Ruth 1:19–4:13",
+        "explanation": "Ruth and Naomi return to Bethlehem, where God provides through Boaz, the kinsman-redeemer.",
+        "startSeconds": 1044
+      },
+      {
+        "heading": "The promises.",
+        "scripture": "Ruth 4:14–22; Genesis 3:15; Matthew 1:5–6",
+        "explanation": "The genealogy illustrates God's faithfulness to His promise of a Redeemer.",
+        "startSeconds": 1599
+      }
+    ],
+    "topics": [
+      "Bible survey",
+      "Sunday school",
+      "Ruth",
+      "Redemption"
+    ]
+  },
+  {
+    "slug": "christians-can-overcome-discouragement-july-29-2026",
+    "videoId": "RWanwWeLyVA",
+    "title": "Christians Can Overcome Discouragement",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Pastor Emeritus",
+    "scripture": "1 Kings 19:1–18",
+    "scriptureBook": "1 Kings",
+    "date": "2026-07-29",
+    "sermonStart": 1528,
+    "description": "Dr. Gary Jackson considers Elijah's discouragement after a great victory, identifying when discouragement tends to occur, the things that deepen it, and God's provision of peace, perspective and purpose.",
+    "points": [
+      {
+        "heading": "The timing of discouragement.",
+        "scripture": "1 Kings 17:1; 18:1; 19:1–4",
+        "explanation": "Discouragement may follow prolonged struggles or even substantial victories; recognize vulnerability when it comes.",
+        "startSeconds": 1940
+      },
+      {
+        "heading": "The tools of discouragement.",
+        "scripture": "1 Kings 19:2–10",
+        "explanation": "Elijah faced attacks, isolation and anguish; these can distort our understanding of our circumstances.",
+        "startSeconds": 2734
+      },
+      {
+        "heading": "The treatment for discouragement.",
+        "scripture": "1 Kings 19:5–18",
+        "explanation": "Receive God's care and peace, regain a godly perspective and pursue the purpose He provides.",
+        "startSeconds": 3224
+      }
+    ],
+    "topics": [
+      "Encouragement",
+      "Discouragement",
+      "Faith",
+      "Christian living"
+    ]
+  },
+  {
+    "slug": "help-im-stuck-july-26-2026",
+    "videoId": "-z1kszvlcIg",
+    "title": "Help! I'm Stuck",
+    "speaker": "Evangelist Rob Watkins",
+    "speakerRole": "Evangelist",
+    "scripture": "Philippians 3:6–14",
+    "scriptureBook": "Philippians",
+    "date": "2026-07-26",
+    "sermonStart": 3130,
+    "description": "Evangelist Rob Watkins explains how Christ changes the way believers relate to their unchangeable past, uncertain future and sometimes mundane present. Knowing Christ gives the present meaning, redeems the past and secures the future.",
+    "points": [
+      {
+        "heading": "The past is unchangeable.",
+        "scripture": "Philippians 3:6–8, 13",
+        "explanation": "Paul's former life was real, but it did not have to determine how he would live for Christ.",
+        "startSeconds": 3585
+      },
+      {
+        "heading": "The future is uncertain.",
+        "scripture": "Philippians 3:13–14; Proverbs 27:1",
+        "explanation": "We cannot control tomorrow; look forward with faithful dependence on the Lord.",
+        "startSeconds": 3668
+      },
+      {
+        "heading": "The present can be mundane.",
+        "scripture": "Psalm 73; Philippians 3:10",
+        "explanation": "Daily routine loses meaning when our focus leaves God.",
+        "startSeconds": 3726
+      },
+      {
+        "heading": "The hinge: Jesus changes everything.",
+        "scripture": "Philippians 3:10, 13–14",
+        "explanation": "Knowing, loving and serving Christ elevates the present, redeems the past and secures the future.",
+        "startSeconds": 3914
+      }
+    ],
+    "topics": [
+      "Faith",
+      "Purpose",
+      "Hope",
+      "Christian living"
+    ]
+  },
+  {
+    "slug": "jesus-our-substitute-sharing-the-gospel-with-children-july-26-2026",
+    "videoId": "QYY42FlTx_I",
+    "title": "Jesus Our Substitute: Sharing the Gospel with Children",
+    "speaker": "Evangelist Rob Watkins",
+    "speakerRole": "Evangelist",
+    "scripture": "Romans 5:6–8",
+    "scriptureBook": "Romans",
+    "date": "2026-07-26",
+    "sermonStart": 1055,
+    "description": "In a Sunday school lesson for explaining the gospel to children, Evangelist Rob Watkins uses everyday illustrations and the repeated word 'for' in Romans 5 to clarify that Jesus died in our place.",
+    "points": [
+      {
+        "heading": "Christ was available.",
+        "scripture": "Romans 5:6",
+        "explanation": "Christ was there to meet a need that sinners could never meet for themselves.",
+        "startSeconds": 1757
+      },
+      {
+        "heading": "Christ was willing.",
+        "scripture": "Romans 5:6; Hebrews 12:2",
+        "explanation": "Jesus willingly went to the cross for sinners.",
+        "startSeconds": 1807
+      },
+      {
+        "heading": "Christ was qualified.",
+        "scripture": "Romans 5:8; Hebrews 4:15",
+        "explanation": "Only the sinless Son of God could take the place of sinners.",
+        "startSeconds": 1913
+      },
+      {
+        "heading": "Christ came at the right place and time.",
+        "scripture": "Romans 5:6, 8",
+        "explanation": "At the appointed time, Christ died for the ungodly, demonstrating God's love and opening the way of salvation.",
+        "startSeconds": 1966
+      }
+    ],
+    "topics": [
+      "Gospel",
+      "Salvation",
+      "Evangelism",
+      "Children",
+      "Sunday school"
+    ]
+  },
+  {
+    "slug": "christians-can-overcome-injustice-july-22-2026",
+    "videoId": "X-gCaj8S_G4",
+    "title": "Christians Can Overcome Injustice",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Pastor Emeritus",
+    "scripture": "Genesis 37:3–4; 50:19–21",
+    "scriptureBook": "Genesis",
+    "date": "2026-07-22",
+    "sermonStart": 2278,
+    "description": "From Joseph's experiences, Dr. Gary Jackson addresses the reality and roots of injustice, then shows how believers can respond faithfully without allowing mistreatment to control their lives.",
+    "points": [
+      {
+        "heading": "The reality of injustice.",
+        "scripture": "Genesis 37:3–4",
+        "explanation": "Joseph's family experienced unfairness, including favoritism and hatred. Injustice is a real part of a fallen world.",
+        "startSeconds": 2838
+      },
+      {
+        "heading": "The roots of injustice.",
+        "scripture": "Genesis 37:5–11",
+        "explanation": "Unfairness can grow from envy, pride and family conflict. Recognize the attitudes that contribute to it.",
+        "startSeconds": 3135
+      },
+      {
+        "heading": "The response to injustice.",
+        "scripture": "Genesis 50:19–21; Romans 12:19",
+        "explanation": "Take responsibility for your response, trust God's providence and leave vengeance to Him.",
+        "startSeconds": 3653
+      }
+    ],
+    "topics": [
+      "Forgiveness",
+      "Injustice",
+      "Joseph",
+      "Faith"
+    ]
+  },
+  {
+    "slug": "investing-time-for-eternity-july-19-2026",
+    "videoId": "f9p7ydJje1M",
+    "title": "Investing Time for Eternity",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "James 4:13–17",
+    "scriptureBook": "James",
+    "date": "2026-07-19",
+    "sermonStart": 2416,
+    "description": "Pastor Anthony Aiken explains that being busy is not the same as investing life wisely. James 4 reminds believers that life is brief, plans are uncertain and the will of God gives time eternal significance.",
+    "points": [
+      {
+        "heading": "An unwise procedure in life.",
+        "scripture": "James 4:13; Matthew 6:24",
+        "explanation": "Planning for profit or success while leaving God out can make even productive activity spiritually wasteful.",
+        "startSeconds": 2834
+      },
+      {
+        "heading": "An uncertain part of life.",
+        "scripture": "James 4:14; Proverbs 27:1",
+        "explanation": "Life is a vapor; tomorrow is not promised and time cannot be recovered.",
+        "startSeconds": 3396
+      },
+      {
+        "heading": "The urgent priority of life.",
+        "scripture": "James 4:15–17",
+        "explanation": "Invest the limited time God gives in His will and purposes instead of only temporary accomplishments.",
+        "startSeconds": 3890
+      }
+    ],
+    "topics": [
+      "Time",
+      "Stewardship",
+      "Purpose",
+      "Christian living"
+    ]
+  },
+  {
+    "slug": "the-book-of-judges-apostasy-appointment-and-appendices-july-19-2026",
+    "videoId": "TmmFhg04C08",
+    "title": "The Book of Judges: Apostasy, Appointment and Appendices",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Pastor Emeritus",
+    "scripture": "Judges 1–21",
+    "scriptureBook": "Judges",
+    "date": "2026-07-19",
+    "sermonStart": 466,
+    "description": "Dr. Gary Jackson surveys Judges, explaining Israel's recurring pattern of turning away from God, suffering consequences and receiving a deliverer. He concludes by examining the consequences of doing what seemed right in one's own eyes.",
+    "points": [
+      {
+        "heading": "The apostasy.",
+        "scripture": "Judges 1:1–2:5",
+        "explanation": "Israel's incomplete obedience opened the way to compromise and idolatry.",
+        "startSeconds": 610
+      },
+      {
+        "heading": "The appointment of the judges.",
+        "scripture": "Judges 2:6–16:31",
+        "explanation": "The Lord repeatedly raised deliverers as the people cried out in distress.",
+        "startSeconds": 1016
+      },
+      {
+        "heading": "The appendices.",
+        "scripture": "Judges 17–21",
+        "explanation": "The concluding accounts demonstrate the destructive consequences of spiritual disorder and self-directed living.",
+        "startSeconds": 2550
+      }
+    ],
+    "topics": [
+      "Bible survey",
+      "Sunday school",
+      "Judges",
+      "Obedience"
+    ]
+  },
+  {
+    "slug": "reaching-your-potential-july-15-2026",
+    "videoId": "ey0AVHZznDI",
+    "title": "Reaching Your Potential",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Joshua 17:7–18",
+    "scriptureBook": "Joshua",
+    "date": "2026-07-15",
+    "sermonStart": 1640,
+    "description": "Pastor Anthony Aiken challenges believers to make full use of what God has entrusted to them, drawing spiritual lessons from the tribe of Manasseh's failure to possess all that was available to it.",
+    "points": [
+      {
+        "heading": "Execute the enemy.",
+        "scripture": "Joshua 17:12–13; 1 Corinthians 6:12",
+        "explanation": "Deal with the sins and distractions that keep you from serving God wholeheartedly.",
+        "startSeconds": 2115
+      },
+      {
+        "heading": "Eliminate excuses.",
+        "scripture": "Joshua 17:14–16",
+        "explanation": "Take responsibility for using the resources God has already given, rather than blaming circumstances.",
+        "startSeconds": 2755
+      },
+      {
+        "heading": "Elevate your expansion.",
+        "scripture": "Joshua 17:17–18",
+        "explanation": "Move beyond self-imposed limits and be willing to do the work God has placed before you.",
+        "startSeconds": 3155
+      }
+    ],
+    "topics": [
+      "Purpose",
+      "Service",
+      "Spiritual growth",
+      "Joshua"
+    ]
+  },
+  {
+    "slug": "the-christian-has-the-power-to-forgive-july-8-2026",
+    "videoId": "kdjVjfQoznI",
+    "title": "The Christian Has the Power to Forgive",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Ephesians 4:31–32",
+    "scriptureBook": "Ephesians",
+    "date": "2026-07-08",
+    "sermonStart": 1648,
+    "description": "Founding Pastor Dr. Gary Jackson explains that Christian forgiveness flows from God's forgiveness of our own sin, Christ's example and the grace He provides to believers.",
+    "points": [
+      {
+        "heading": "The power to forgive comes from being forgiven.",
+        "scripture": "Ephesians 4:32; Matthew 18:23–35",
+        "explanation": "Remember the mercy God has shown you when someone else has wronged you.",
+        "startSeconds": 1915
+      },
+      {
+        "heading": "The power to forgive comes from Jesus' example.",
+        "scripture": "Luke 15:2; Luke 23:34",
+        "explanation": "Follow Christ's example of compassion and forgiveness, even toward those who oppose Him.",
+        "startSeconds": 2490
+      },
+      {
+        "heading": "The power to forgive comes from God's grace.",
+        "scripture": "Ephesians 4:32",
+        "explanation": "Depend on the grace of God to forgive others rather than relying solely on your own strength.",
+        "startSeconds": 2787
+      }
+    ],
+    "topics": [
+      "Forgiveness",
+      "Grace",
+      "Relationships",
+      "Christian living"
+    ]
+  },
+  {
+    "slug": "god-made-america-great-july-5-2026",
+    "videoId": "Rlbwi2BkDjc",
+    "title": "God Made America Great",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Job 12:23",
+    "scriptureBook": "Job",
+    "date": "2026-07-05",
+    "sermonStart": 1980,
+    "description": "In this Independence Day message, Founding Pastor Dr. Gary Jackson presents a biblical perspective on God's sovereignty over nations. He calls listeners to recognize God's authority, seek His blessing, take seriously His judgment and pursue gospel witness.",
+    "points": [
+      {
+        "heading": "God is sovereign over America.",
+        "scripture": "Job 12:23",
+        "explanation": "Recognize that the Lord is sovereign over nations and human history.",
+        "startSeconds": 2250
+      },
+      {
+        "heading": "God instituted America's government.",
+        "scripture": "Romans 13:1",
+        "explanation": "Remember God's authority over civil government and the responsibilities it entails.",
+        "startSeconds": 2465
+      },
+      {
+        "heading": "God blessed America.",
+        "scripture": "Deuteronomy 28:10–14",
+        "explanation": "The preacher emphasizes gratitude for God's blessings and the importance of obedience.",
+        "startSeconds": 2689
+      },
+      {
+        "heading": "God will judge America.",
+        "scripture": "Psalm 75:6–7",
+        "explanation": "Do not take God's blessing for granted; nations remain accountable to Him.",
+        "startSeconds": 3029
+      },
+      {
+        "heading": "God has a purpose for America.",
+        "scripture": "Matthew 28:19–20",
+        "explanation": "Use the opportunities God gives to spread the gospel and serve Christ.",
+        "startSeconds": 3241
+      }
+    ],
+    "topics": [
+      "Independence Day",
+      "God's sovereignty",
+      "Gospel",
+      "Christian living"
+    ]
+  },
+  {
+    "slug": "the-christian-should-love-their-enemies-july-1-2026",
+    "videoId": "6CjKFmMj4mY",
+    "title": "The Christian Should Love Their Enemies",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Matthew 5:43–48",
+    "scriptureBook": "Matthew",
+    "date": "2026-07-01",
+    "sermonStart": 1627,
+    "description": "Founding Pastor Dr. Gary Jackson teaches from the Sermon on the Mount why Christians should love those who oppose them and how that love is expressed in blessing, doing good and prayer.",
+    "points": [
+      {
+        "heading": "God commands it.",
+        "scripture": "Matthew 5:43–44",
+        "explanation": "Jesus commands His followers to love their enemies rather than respond with hatred.",
+        "startSeconds": 1885
+      },
+      {
+        "heading": "God expects it.",
+        "scripture": "Matthew 5:44–45",
+        "explanation": "Bless those who curse you, do good and pray for those who mistreat you.",
+        "startSeconds": 2319
+      },
+      {
+        "heading": "God rewards it.",
+        "scripture": "Matthew 5:45–48",
+        "explanation": "Living in the Father's love goes beyond loving only those who love us in return.",
+        "startSeconds": 2993
+      }
+    ],
+    "topics": [
+      "Love",
+      "Forgiveness",
+      "Relationships",
+      "Sermon on the Mount"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
