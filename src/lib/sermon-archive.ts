@@ -4551,6 +4551,443 @@ export const sermonArchive: ArchivedSermon[] = [
       "Trust"
     ]
   },
+  {
+    "slug": "why-was-jesus-born-december-7-2025",
+    "videoId": "guwvLrFapPI",
+    "title": "Why Was Jesus Born?",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "John 18:37",
+    "scriptureBook": "John",
+    "date": "2025-12-07",
+    "sermonStart": 2472,
+    "description": "Preaching on Jesus' own explanation of His birth, Dr. Gary Jackson considers four purposes of the incarnation: declaring truth, destroying the devil's works, dying for sinners and drawing the lost to Himself. He encourages believers to remember the meaning of Christmas and share the gospel.",
+    "points": [
+      {
+        "heading": "To declare the truth",
+        "scripture": "John 18:37",
+        "explanation": "Christ came into the world to bear witness to the truth and fulfill Scripture, revealing God to humanity.",
+        "startSeconds": 2733
+      },
+      {
+        "heading": "To destroy the devil",
+        "scripture": "1 John 3:8; Genesis 3:15",
+        "explanation": "The Son of God came to undo the works of the devil; believers are urged to put on the armor of God.",
+        "startSeconds": 3230
+      },
+      {
+        "heading": "To die for sinners",
+        "scripture": "John 12:27; Matthew 1:21; Mark 10:45; Hebrews 2:9",
+        "explanation": "Jesus' name, life and sacrificial death point to His purpose of saving sinners.",
+        "startSeconds": 3868
+      },
+      {
+        "heading": "To draw the lost to Himself",
+        "scripture": "Luke 19:10",
+        "explanation": "The Savior came to seek and save the lost; Christians should share that good news with others.",
+        "startSeconds": 4494
+      }
+    ],
+    "topics": [
+      "Christmas",
+      "Jesus Christ",
+      "Incarnation",
+      "Salvation",
+      "Gospel"
+    ]
+  },
+  {
+    "slug": "the-church-is-made-up-of-different-kinds-of-people-part-3-november-16-2025",
+    "videoId": "dTnzZwOPy0Y",
+    "title": "The Church Is Made Up of Different Kinds of People (Part 3)",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 16:10–18",
+    "scriptureBook": "Romans",
+    "date": "2025-11-16",
+    "sermonStart": 1902,
+    "description": "Continuing his exposition of Romans 16, Dr. Jackson describes three kinds of people within the church: those approved in Christ, those outstanding in service and those who cause division. He calls believers to faithfulness and unity in Jesus Christ.",
+    "points": [
+      {
+        "heading": "The approved",
+        "scripture": "Romans 16:10; James 1:12",
+        "explanation": "Apelles is commended as approved in Christ, illustrating faithfulness under testing.",
+        "startSeconds": 2444
+      },
+      {
+        "heading": "The outstanding",
+        "scripture": "Romans 16:10–15",
+        "explanation": "Paul names believers who labor in the Lord; their relationship with Christ makes their service distinct.",
+        "startSeconds": 3190
+      },
+      {
+        "heading": "The divisive",
+        "scripture": "Romans 16:17–18",
+        "explanation": "Paul warns the church to recognize divisive activity, selfish motives and deceptive words, while pursuing unity and serving Christ.",
+        "startSeconds": 3669
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Church Membership",
+      "Unity",
+      "Faithfulness",
+      "Discernment"
+    ]
+  },
+  {
+    "slug": "god-sent-an-angel-to-answer-daniels-prayer-november-12-2025",
+    "videoId": "iuWepGQkl9E",
+    "title": "God Sent an Angel to Answer Daniel's Prayer",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 10:10–13",
+    "scriptureBook": "Daniel",
+    "date": "2025-11-12",
+    "sermonStart": 1295,
+    "description": "In his study of Daniel, Dr. Jackson explains the heavenly messenger's response to Daniel's prayer. The passage encourages believers to remain faithful in prayer even when the answer seems delayed, recognizing the reality of spiritual warfare.",
+    "points": [
+      {
+        "heading": "The angel touched Daniel",
+        "scripture": "Daniel 10:10–11",
+        "explanation": "Daniel was strengthened by the messenger after his time of prayer and fasting.",
+        "startSeconds": 1586
+      },
+      {
+        "heading": "The angel told Daniel his prayer had been heard",
+        "scripture": "Daniel 10:12",
+        "explanation": "God heard Daniel from the first day he humbled himself and prayed.",
+        "startSeconds": 1938
+      },
+      {
+        "heading": "The angel took twenty-one days to reach Daniel",
+        "scripture": "Daniel 10:13; Ephesians 6:12",
+        "explanation": "The delayed answer illustrates unseen spiritual opposition and the need for perseverance in prayer.",
+        "startSeconds": 2299
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Prayer",
+      "Spiritual Warfare",
+      "Perseverance"
+    ]
+  },
+  {
+    "slug": "the-church-is-made-up-of-different-kinds-of-people-part-2-november-9-2025",
+    "videoId": "h_e2F3rmJzo",
+    "title": "The Church Is Made Up of Different Kinds of People (Part 2)",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 16:6–8",
+    "scriptureBook": "Romans",
+    "date": "2025-11-09",
+    "sermonStart": 2491,
+    "description": "Dr. Jackson continues his Romans 16 series by highlighting fellow workers, fellow sufferers and friends within the church. He urges believers to labor willingly, support those who suffer and welcome others with Christlike love.",
+    "points": [
+      {
+        "heading": "The laborers",
+        "scripture": "Romans 16:6",
+        "explanation": "Mary labored diligently for the Lord and fellow believers; Christians should serve faithfully without resentment.",
+        "startSeconds": 2898
+      },
+      {
+        "heading": "The sufferers",
+        "scripture": "Romans 16:7",
+        "explanation": "Andronicus and Junia shared in suffering with Paul, reminding the church to support one another and endure for Christ.",
+        "startSeconds": 3358
+      },
+      {
+        "heading": "The friends",
+        "scripture": "Romans 16:8; John 13:34–35",
+        "explanation": "Paul's affection for Amplias illustrates Christian friendship and love extended to fellow believers and those who need the gospel.",
+        "startSeconds": 4079
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Church Membership",
+      "Christian Service",
+      "Friendship",
+      "Love"
+    ]
+  },
+  {
+    "slug": "the-introduction-to-daniels-last-vision-pictures-gods-will-november-5-2025",
+    "videoId": "1AS3WtOtLDM",
+    "title": "The Introduction to Daniel's Last Vision Pictures God's Will",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 10:4–9",
+    "scriptureBook": "Daniel",
+    "date": "2025-11-05",
+    "sermonStart": 1463,
+    "description": "Dr. Jackson examines the setting, messenger and power of Daniel's final vision. He draws practical application for believers who desire to know and remain in God's will, emphasizing trust and obedient readiness.",
+    "points": [
+      {
+        "heading": "The place of the vision",
+        "scripture": "Daniel 10:4",
+        "explanation": "Daniel was by the Hiddekel (Tigris) River when the vision came; the preacher applies this to being where God wants us to be.",
+        "startSeconds": 1914
+      },
+      {
+        "heading": "The person giving the vision",
+        "scripture": "Daniel 10:5–8",
+        "explanation": "Daniel's encounter with the heavenly messenger highlights the greatness and authority of God's revelation.",
+        "startSeconds": 2704
+      },
+      {
+        "heading": "The power of the vision",
+        "scripture": "Daniel 10:9",
+        "explanation": "Daniel's response to the voice of the messenger demonstrates the overwhelming power of the revelation.",
+        "startSeconds": 3290
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "God's Will",
+      "Bible Prophecy",
+      "Obedience"
+    ]
+  },
+  {
+    "slug": "the-introduction-to-daniels-last-vision-includes-prayer-and-fasting-october-29-2025",
+    "videoId": "JF8qqOfh3mc",
+    "title": "The Introduction to Daniel's Last Vision Includes Prayer and Fasting",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 10:2–3",
+    "scriptureBook": "Daniel",
+    "date": "2025-10-29",
+    "sermonStart": 1892,
+    "description": "In the second study of the introduction to Daniel's final vision, Dr. Jackson considers the purpose, proof and period of Daniel's prayer and fasting. He emphasizes seeking God's will and giving spiritual concerns priority.",
+    "points": [
+      {
+        "heading": "The purpose of Daniel's praying and fasting",
+        "scripture": "Daniel 10:2",
+        "explanation": "Daniel mourned over the spiritual circumstances of God's people and sought the Lord earnestly.",
+        "startSeconds": 2469
+      },
+      {
+        "heading": "The proof of Daniel's praying and fasting",
+        "scripture": "Daniel 10:3; Matthew 6:33",
+        "explanation": "Daniel set aside pleasant food to devote attention to spiritual matters; believers are urged to put God's kingdom first.",
+        "startSeconds": 2865
+      },
+      {
+        "heading": "The period of Daniel's praying and fasting",
+        "scripture": "Daniel 10:2–3",
+        "explanation": "Daniel continued for three weeks, illustrating persistence and serious devotion to prayer.",
+        "startSeconds": 3117
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Prayer",
+      "Fasting",
+      "Spiritual Priorities"
+    ]
+  },
+  {
+    "slug": "christians-need-a-passion-to-be-a-blessing-to-others-october-26-2025",
+    "videoId": "uK0rH671PJU",
+    "title": "Christians Need a Passion to Be a Blessing to Others",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 15:22–33",
+    "scriptureBook": "Romans",
+    "date": "2025-10-26",
+    "sermonStart": 2235,
+    "description": "Drawing on Paul's plans and relationships in Romans 15, Dr. Jackson challenges Christians to cultivate a sincere passion for sharing the gospel, encouraging believers, helping those in need and praying for others.",
+    "points": [
+      {
+        "heading": "A passion for preaching the gospel",
+        "scripture": "Romans 15:20–22",
+        "explanation": "Paul's commitment to making Christ known motivated his travels and ministry; Christians likewise are called to share the gospel.",
+        "startSeconds": 3025
+      },
+      {
+        "heading": "A passion for encouraging the saints",
+        "scripture": "Romans 15:23–24; Romans 1:11–12",
+        "explanation": "Paul sought fellowship and mutual strengthening in faith, teaching believers to encourage one another.",
+        "startSeconds": 3613
+      },
+      {
+        "heading": "A passion for helping the needy",
+        "scripture": "Romans 15:25–29",
+        "explanation": "Paul carried a contribution to needy believers in Jerusalem, illustrating willingness to serve practically.",
+        "startSeconds": 4221
+      },
+      {
+        "heading": "A passion for praying for others",
+        "scripture": "Romans 15:30–33; Ephesians 6:18",
+        "explanation": "Paul requested prayer for protection, acceptance of his service and fellowship; the church is urged to intercede for one another.",
+        "startSeconds": 4762
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Christian Service",
+      "Gospel",
+      "Encouragement",
+      "Prayer"
+    ]
+  },
+  {
+    "slug": "the-introduction-to-daniels-last-vision-october-22-2025",
+    "videoId": "HsSjWSc_OfY",
+    "title": "The Introduction to Daniel's Last Vision",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 10:1, 4",
+    "scriptureBook": "Daniel",
+    "date": "2025-10-22",
+    "sermonStart": 1160,
+    "description": "Beginning the final vision in the book of Daniel, Dr. Jackson examines its period, prophecy and recipient. His message emphasizes the reliability of God's Word and the importance of studying Scripture with trust in the Lord.",
+    "points": [
+      {
+        "heading": "The period of Daniel's last vision",
+        "scripture": "Daniel 10:1, 4",
+        "explanation": "Daniel identifies the historical setting and time of the vision, grounding the prophecy in a stated historical period.",
+        "startSeconds": 1528
+      },
+      {
+        "heading": "The prophecy of Daniel's last vision",
+        "scripture": "Daniel 10:1",
+        "explanation": "The revelation came from God; Daniel received understanding, encouraging believers to seek understanding of Scripture.",
+        "startSeconds": 2056
+      },
+      {
+        "heading": "The person of Daniel's last vision",
+        "scripture": "Daniel 10:1; Daniel 1:7",
+        "explanation": "Daniel is clearly identified as the recipient of the vision; God equipped him to receive and understand His revelation.",
+        "startSeconds": 2398
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Bible Prophecy",
+      "Scripture",
+      "God's Revelation"
+    ]
+  },
+  {
+    "slug": "the-minister-of-god-has-a-mission-october-19-2025",
+    "videoId": "l7GOzN2Lb3Y",
+    "title": "The Minister of God Has a Mission",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 15:14–21",
+    "scriptureBook": "Romans",
+    "date": "2025-10-19",
+    "sermonStart": 2533,
+    "description": "In Romans 15, Dr. Jackson outlines the mission of God's servant as partner, priest, preacher and pioneer. While addressing Paul's ministry, he applies the principles to every believer's responsibility to share the gospel and serve the Lord.",
+    "points": [
+      {
+        "heading": "He is a partner",
+        "scripture": "Romans 15:14–15",
+        "explanation": "Paul recognizes the goodness and knowledge of fellow believers and their ability to encourage one another.",
+        "startSeconds": 3062
+      },
+      {
+        "heading": "He is a priest",
+        "scripture": "Romans 15:16",
+        "explanation": "Paul describes ministering the gospel so that the Gentiles' offering may be acceptable to God, sanctified by the Holy Spirit.",
+        "startSeconds": 3528
+      },
+      {
+        "heading": "He is a preacher",
+        "scripture": "Romans 15:17–19",
+        "explanation": "A faithful preacher gives Christ the credit, emphasizes obedience, maintains integrity, relies on God's power and fulfills the work entrusted to him.",
+        "startSeconds": 4039
+      },
+      {
+        "heading": "He is a pioneer",
+        "scripture": "Romans 15:20–21",
+        "explanation": "Paul strives to preach where Christ has not been named, encouraging Christians to reach those who have not heard.",
+        "startSeconds": 4670
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Ministry",
+      "Gospel",
+      "Missions",
+      "Christian Service"
+    ]
+  },
+  {
+    "slug": "daniels-prophecy-of-the-seventy-weeks-october-15-2025",
+    "videoId": "wgut8gMKdu4",
+    "title": "Daniel's Prophecy of the Seventy Weeks",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 9:25–27",
+    "scriptureBook": "Daniel",
+    "date": "2025-10-15",
+    "sermonStart": 1185,
+    "description": "Dr. Jackson studies Daniel's seventy-week prophecy in three periods. He explains his dispensational understanding of the passage's historical fulfillment and future events, emphasizing readiness for Christ's return rather than date-setting.",
+    "points": [
+      {
+        "heading": "The first period: seven weeks",
+        "scripture": "Daniel 9:25",
+        "explanation": "The first period concerns the decree to restore Jerusalem and rebuilding in difficult circumstances.",
+        "startSeconds": 1631
+      },
+      {
+        "heading": "The second period: sixty-two weeks",
+        "scripture": "Daniel 9:26",
+        "explanation": "The second period leads to Messiah being cut off and the subsequent destruction described in the text.",
+        "startSeconds": 2136
+      },
+      {
+        "heading": "The third period: one week",
+        "scripture": "Daniel 9:27",
+        "explanation": "In his interpretation, the remaining week concerns future tribulation; he urges believers to be ready for the Lord's return.",
+        "startSeconds": 2683
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Bible Prophecy",
+      "Second Coming",
+      "Messiah",
+      "Readiness"
+    ]
+  },
+  {
+    "slug": "missions-begins-and-ends-with-worship-october-12-2025",
+    "videoId": "AvhzkSV0ORM",
+    "title": "Missions Begins and Ends With Worship",
+    "speaker": "Derek Thomas",
+    "speakerRole": "Missionary to Ukraine",
+    "scripture": "Psalm 96:1–3",
+    "scriptureBook": "Psalms",
+    "date": "2025-10-12",
+    "sermonStart": 4287,
+    "description": "Missionary Derek Thomas shares a message at Liberty's missions conference on the connection between worship and evangelism. From Psalm 96 and John 4, he encourages believers to surrender to God, go, give and pray so others may worship Christ.",
+    "points": [
+      {
+        "heading": "Missions begins from a heart of worship",
+        "scripture": "Psalm 96:1–3; Isaiah 6:8; 2 Corinthians 8:5",
+        "explanation": "A heart that recognizes God's glory desires to proclaim His salvation. Thomas applies this to willingness to go, give and pray.",
+        "startSeconds": 4681
+      },
+      {
+        "heading": "Missions ends with hearts that worship",
+        "scripture": "John 4:23–24; Revelation 7:9–10",
+        "explanation": "God seeks true worshippers; the purpose of gospel outreach is for people from every nation to know and worship Him.",
+        "startSeconds": 5894
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Worship",
+      "Gospel",
+      "Surrender",
+      "Prayer"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
