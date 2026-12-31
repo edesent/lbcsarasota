@@ -7,22 +7,54 @@
     {
       "videoId": "qXoFWFHZmYA",
       "titleClue": "12/27/26 How To Have A Happy New Year",
-      "studioStreamedDate": "2026-12-27"
+      "studioStreamedDate": "2026-12-27",
+      "captionStatus": "Earlier verified recording transcript, sermon title, Scripture and delivery timestamps used in published archive page.",
+      "archiveSlug": "how-to-have-a-happy-new-year-december-27-2026",
+      "sermonStartSeconds": 1889,
+      "pointStartSeconds": [
+        2153,
+        3185,
+        4042
+      ]
     },
     {
       "videoId": "s_r6TqFAbX4",
       "titleClue": "12/24/26 Merry Christmas Everybody",
-      "studioStreamedDate": "2026-12-24"
+      "studioStreamedDate": "2026-12-24",
+      "captionStatus": "Earlier verified recording transcript, sermon title, Scripture and delivery timestamps used in published archive page.",
+      "archiveSlug": "merry-christmas-everybody-december-24-2026",
+      "sermonStartSeconds": 2001,
+      "pointStartSeconds": [
+        2428,
+        2749,
+        3198
+      ]
     },
     {
       "videoId": "I5z4qJRnR3E",
       "titleClue": "12/20/26 What To Do When You Feel Unloved",
-      "studioStreamedDate": "2026-12-20"
+      "studioStreamedDate": "2026-12-20",
+      "captionStatus": "Earlier verified recording transcript, sermon title, Scripture and delivery timestamps used in published archive page.",
+      "archiveSlug": "what-to-do-when-you-feel-unloved-december-20-2026",
+      "sermonStartSeconds": 2436,
+      "pointStartSeconds": [
+        2807,
+        3653,
+        4095
+      ]
     },
     {
       "videoId": "nOzpZfn1Mqg",
       "titleClue": "12/16/26 O Little Town of Bethlehem",
-      "studioStreamedDate": "2026-12-16"
+      "studioStreamedDate": "2026-12-16",
+      "captionStatus": "Earlier verified recording transcript, sermon title, Scripture and delivery timestamps used in published archive page.",
+      "archiveSlug": "o-little-town-of-bethlehem-december-16-2026",
+      "sermonStartSeconds": 1824,
+      "pointStartSeconds": [
+        2010,
+        2540,
+        3283
+      ]
     },
     {
       "videoId": "s9JtL_7KcqM",
