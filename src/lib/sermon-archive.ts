@@ -190,6 +190,138 @@ export const sermonArchive: ArchivedSermon[] = [
     ]
   },
   {
+    "slug": "what-to-do-when-youre-worried-december-13-2026",
+    "videoId": "s9JtL_7KcqM",
+    "title": "What to Do When You’re Worried",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Matthew 1:18–25",
+    "scriptureBook": "Matthew",
+    "date": "2026-12-13",
+    "duration": "PT1H21M31S",
+    "sermonStart": 2118,
+    "description": "In the Father’s Side of Christmas series, Pastor Anthony Aiken draws three practical lessons from Joseph’s response to an unexpected situation. Rather than letting assumptions and fear take control, bring your concerns to God, face what is true, and obey what God has revealed.",
+    "points": [
+      {
+        "heading": "Ask God.",
+        "scripture": "Matthew 1:20–23; Philippians 4:6–7; James 1:5",
+        "explanation": "When uncertainty weighs on your mind, turn to the Lord in prayer. Ask for His wisdom, seek His will, and trust Him to give peace instead of relying entirely on your own understanding.",
+        "startSeconds": 2480
+      },
+      {
+        "heading": "Accept reality.",
+        "scripture": "Matthew 1:19–20; Romans 8:28",
+        "explanation": "Joseph was deliberating over assumptions until God revealed the truth. Distinguish what you actually know from what you fear might happen, and trust God even when the facts are difficult.",
+        "startSeconds": 3161
+      },
+      {
+        "heading": "Act on truth.",
+        "scripture": "Matthew 1:24–25; Matthew 2:13–15",
+        "explanation": "Joseph obeyed the instruction God gave him, taking the next step rather than remaining paralyzed by worry. Respond faithfully to the truth you have received.",
+        "startSeconds": 3596
+      }
+    ],
+    "topics": [
+      "Christmas",
+      "Father’s Side of Christmas",
+      "Joseph",
+      "Worry",
+      "Prayer",
+      "Trusting God",
+      "Obedience"
+    ]
+  },
+  {
+    "slug": "look-up-its-christmas-december-9-2026",
+    "videoId": "WNbP6i_kApA",
+    "title": "Look Up! It’s Christmas",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Matthew 2:1–12; Luke 2:8–14; Matthew 27:45–46; Acts 1:9–11",
+    "scriptureBook": "Matthew",
+    "date": "2026-12-09",
+    "duration": "PT1H7M14S",
+    "sermonStart": 1341,
+    "description": "The skies were not silent at Christmas. Pastor Anthony Aiken traces four biblical messages connected with the sky: the star, the angels, the darkness at Christ’s crucifixion, and His ascension. The message calls believers to keep attentive, humble hearts and to watch for the Lord’s return.",
+    "points": [
+      {
+        "heading": "The message from a star.",
+        "scripture": "Matthew 2:1–12; Psalm 19:1–3",
+        "explanation": "The wise men noticed the sign and sought the King, while others who knew the Scriptures failed to respond. Keep your heart open and receptive to God’s truth.",
+        "startSeconds": 1500
+      },
+      {
+        "heading": "The message of the angels.",
+        "scripture": "Luke 2:8–14",
+        "explanation": "God announced the birth of the Savior to humble shepherds. The good news was for all people, and we should receive it with humility and joy.",
+        "startSeconds": 2472
+      },
+      {
+        "heading": "The message of darkness.",
+        "scripture": "Matthew 27:45–46; John 1:4–5",
+        "explanation": "The darkness at the crucifixion points to Christ’s suffering and the world’s rejection of Him. Yet darkness cannot overcome the light; the cross is not the end of the story.",
+        "startSeconds": 2920
+      },
+      {
+        "heading": "The message of the ascension.",
+        "scripture": "Acts 1:9–11",
+        "explanation": "Jesus ascended, and the angels promised He would return. Live attentively, faithfully working and watching for His coming.",
+        "startSeconds": 3326
+      }
+    ],
+    "topics": [
+      "Christmas",
+      "Wise men",
+      "Angels",
+      "Crucifixion",
+      "Ascension",
+      "Second coming",
+      "Faithfulness"
+    ]
+  },
+  {
+    "slug": "how-to-have-the-best-of-times-in-the-worst-of-times-december-6-2026",
+    "videoId": "vgLs4mWllgw",
+    "title": "How to Have the Best of Times in the Worst of Times",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Luke 1:5–25",
+    "scriptureBook": "Luke",
+    "date": "2026-12-06",
+    "duration": "PT1H14M27S",
+    "sermonStart": 2074,
+    "description": "Beginning the Father’s Side of Christmas series, Pastor Anthony Aiken examines Zacharias and Elisabeth in Luke 1. Their circumstances did not prevent God from working. The sermon encourages believers to remain faithful in service, keep trusting God’s promises, and rejoice in His goodness even when life is difficult.",
+    "points": [
+      {
+        "heading": "Keep serving.",
+        "scripture": "Luke 1:5–9",
+        "explanation": "Zacharias continued faithfully in his priestly duties despite personal disappointment. Difficult circumstances are not a reason to stop serving or shining for the Lord.",
+        "startSeconds": 2377
+      },
+      {
+        "heading": "Keep believing.",
+        "scripture": "Luke 1:8–20",
+        "explanation": "God heard Zacharias’s prayer even after years of waiting. Keep trusting the Lord and His ability to answer, even when you cannot see how the situation will change.",
+        "startSeconds": 3126
+      },
+      {
+        "heading": "Keep rejoicing.",
+        "scripture": "Luke 1:22–25, 57–64",
+        "explanation": "God’s mercy brought joy to Elisabeth, Zacharias and those around them. Remember the Lord’s goodness and rejoice in His promises even when the season is difficult.",
+        "startSeconds": 3707
+      }
+    ],
+    "topics": [
+      "Christmas",
+      "Father’s Side of Christmas",
+      "Zacharias",
+      "Faithfulness",
+      "Prayer",
+      "Hope",
+      "Joy"
+    ]
+  },
+  {
     "slug": "its-the-thought-that-counts-december-2-2026",
     "videoId": "2ajOgqamgGY",
     "title": "It’s the Thought That Counts",
