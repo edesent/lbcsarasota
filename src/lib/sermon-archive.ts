@@ -7380,6 +7380,180 @@ export const sermonArchive: ArchivedSermon[] = [
       "Faithfulness"
     ]
   },
+  {
+    "videoId": "i8-t03madUs",
+    "title": "America Is Still Worth Fighting and Dying For!",
+    "slug": "america-is-still-worth-fighting-and-dying-for-june-30-2024",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2024-06-30",
+    "scripture": "1 Samuel 17:17–37; Romans 13:1–6; Genesis 37:5–11; John 4:24",
+    "scriptureBook": "1 Samuel",
+    "sermonStart": 1812,
+    "description": "In this patriotic sermon, Dr. Gary Jackson draws from David's question in 1 Samuel 17 and applies biblical passages to three freedoms he values in America: choosing leaders, pursuing dreams and worshipping God. He closes by urging listeners to use those freedoms responsibly.",
+    "points": [
+      {
+        "heading": "We are free to choose our leaders",
+        "scripture": "Romans 13:1–6",
+        "explanation": "The preacher discusses civic responsibility and his understanding of the biblical role of government.",
+        "startSeconds": 2438
+      },
+      {
+        "heading": "We are free to follow our dreams",
+        "scripture": "Genesis 37:5–11",
+        "explanation": "Joseph's dreams serve as an illustration of vision and perseverance in pursuing one's calling.",
+        "startSeconds": 3008
+      },
+      {
+        "heading": "We are free to worship God",
+        "scripture": "John 4:24",
+        "explanation": "He emphasizes the importance of worshipping sincerely and according to the truth of Scripture.",
+        "startSeconds": 3958
+      }
+    ],
+    "topics": [
+      "Christian Life",
+      "Civic Responsibility",
+      "Freedom",
+      "Worship",
+      "1 Samuel"
+    ]
+  },
+  {
+    "videoId": "fkp1WxIF4y0",
+    "title": "That Ye May Know",
+    "slug": "that-ye-may-know-june-26-2024",
+    "speaker": "Evangelist Rob Watkins",
+    "speakerRole": "Guest Evangelist",
+    "date": "2024-06-26",
+    "scripture": "1 John 5:12–13; Romans 8:1; Matthew 11:28",
+    "scriptureBook": "1 John",
+    "sermonStart": 565,
+    "description": "During a special evening service, Evangelist Rob Watkins uses Gospel illustrations before teaching 1 John 5:12–13 on assurance of salvation. He emphasizes freedom from condemnation in Christ, rest from trying to earn salvation, Christ's substitutionary sacrifice and personal faith in Him.",
+    "points": [
+      {
+        "heading": "No condemnation in Christ",
+        "scripture": "Romans 8:1",
+        "explanation": "A Gospel illustration shows that those who trust Jesus are safe from sin's penalty because He paid their price.",
+        "startSeconds": 618
+      },
+      {
+        "heading": "Christ gives rest",
+        "scripture": "Matthew 11:28",
+        "explanation": "Christ offers rest from burdens; good works are not a way to earn eternal life.",
+        "startSeconds": 1612
+      },
+      {
+        "heading": "He that hath the Son hath life",
+        "scripture": "1 John 5:12–13",
+        "explanation": "The gift of eternal life rests on receiving Christ, and John writes so believers can know they have eternal life.",
+        "startSeconds": 2512
+      },
+      {
+        "heading": "Jesus died as our substitute",
+        "scripture": "1 John 5:12–13",
+        "explanation": "Watkins explains how Christ died in our place and invites listeners to trust Him personally.",
+        "startSeconds": 2656
+      }
+    ],
+    "topics": [
+      "Salvation",
+      "Assurance",
+      "Eternal Life",
+      "1 John",
+      "Gospel"
+    ]
+  },
+  {
+    "videoId": "PCcIb5nPmtw",
+    "title": "He Who Hears and Believes…Has!",
+    "slug": "he-who-hears-and-believes-has-june-25-2024",
+    "speaker": "Evangelist Rob Watkins",
+    "speakerRole": "Guest Evangelist",
+    "date": "2024-06-25",
+    "scripture": "John 5:24; Romans 6:23",
+    "scriptureBook": "John",
+    "sermonStart": 382,
+    "description": "Evangelist Rob Watkins explains three key words in John 5:24: hears, believes and has. Using visual illustrations, he teaches that forgiveness and everlasting life are a present gift received by faith in Jesus Christ rather than good works.",
+    "points": [
+      {
+        "heading": "Christ cleanses from sin",
+        "scripture": "1 John 1:7",
+        "explanation": "An object lesson illustrates the cleansing work of Christ's sacrifice.",
+        "startSeconds": 456
+      },
+      {
+        "heading": "Hear Christ's Word",
+        "scripture": "John 5:24",
+        "explanation": "Watkins begins with Jesus' solemn promise and explains the significance of hearing His words.",
+        "startSeconds": 1620
+      },
+      {
+        "heading": "Believe on Him",
+        "scripture": "John 5:24",
+        "explanation": "Faith means trusting Christ and His saving work rather than simply listening or knowing about Him.",
+        "startSeconds": 1727
+      },
+      {
+        "heading": "Has everlasting life",
+        "scripture": "John 5:24; Romans 6:23",
+        "explanation": "The promise is present possession: the believer passes from death to life and is freed from condemnation.",
+        "startSeconds": 1762
+      }
+    ],
+    "topics": [
+      "John",
+      "Faith",
+      "Salvation",
+      "Eternal Life",
+      "Gospel"
+    ]
+  },
+  {
+    "videoId": "s1nJbKBHl90",
+    "title": "Receive and Believe",
+    "slug": "receive-and-believe-june-24-2024",
+    "speaker": "Evangelist Rob Watkins",
+    "speakerRole": "Guest Evangelist",
+    "date": "2024-06-24",
+    "scripture": "John 1:11–12; John 3:16; Romans 6:23",
+    "scriptureBook": "John",
+    "sermonStart": 1068,
+    "description": "Evangelist Rob Watkins uses object lessons and John 1:11–12 to explain receiving Christ and believing on His name. Founding Pastor Dr. Gary Jackson follows with a Gospel explanation of eternal life as a free gift by faith.",
+    "points": [
+      {
+        "heading": "Christ died in our place",
+        "scripture": "John 3:16",
+        "explanation": "The opening visual lessons teach the change from condemnation to acceptance through faith in Christ.",
+        "startSeconds": 1239
+      },
+      {
+        "heading": "Receive Christ",
+        "scripture": "John 1:11–12",
+        "explanation": "The sermon contrasts rejection of Christ with welcoming Him and receiving the gift of eternal life.",
+        "startSeconds": 1942
+      },
+      {
+        "heading": "Believe on His name",
+        "scripture": "John 1:12; John 3:16",
+        "explanation": "Watkins uses a chair illustration to distinguish knowing about Christ from personally placing one's trust in Him.",
+        "startSeconds": 2130
+      },
+      {
+        "heading": "Eternal life is a free gift",
+        "scripture": "Romans 6:23; Ephesians 2:8–9; Romans 10:9–13",
+        "explanation": "Dr. Jackson's concluding Gospel explanation emphasizes salvation through faith in Jesus rather than works.",
+        "startSeconds": 2350
+      }
+    ],
+    "topics": [
+      "John",
+      "Salvation",
+      "Faith",
+      "Eternal Life",
+      "Gospel"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
