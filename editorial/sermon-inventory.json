@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 223 detailed candidates tracked; 184 archived, 36 caption export/incomplete-source gaps, two speaker attribution gaps, one memorial excluded, 664 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 227 detailed candidates tracked; 188 archived, 36 caption export/incomplete-source gaps, two speaker attribution gaps, one memorial excluded, 660 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -3222,6 +3222,71 @@
         1893,
         2318,
         3129
+      ],
+      "sourceVerification": "Actual sermon message, scripture and outline in English captions; speaker and historical service date verified."
+    },
+    {
+      "videoId": "SJAsL7TVudw",
+      "titleClue": "Fathers Should Be Loved",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-06-16",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jun 16, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "fathers-should-be-loved-june-16-2024",
+      "sermonStartSeconds": 2046,
+      "pointStartSeconds": [
+        2922,
+        3273,
+        3758
+      ],
+      "sourceVerification": "Actual sermon message, scripture and outline in English captions; speaker and historical service date verified."
+    },
+    {
+      "videoId": "3i5JQYxlGXo",
+      "titleClue": "The New Jerusalem (Part IV)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-06-12",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jun 12, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "the-new-jerusalem-part-iv-june-12-2024",
+      "sermonStartSeconds": 1522,
+      "pointStartSeconds": [
+        1943,
+        2273,
+        2457
+      ],
+      "sourceVerification": "Actual sermon message, scripture and outline in English captions; speaker and historical service date verified."
+    },
+    {
+      "videoId": "X_7Wm59mpII",
+      "titleClue": "In The Beginning",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-06-09",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jun 9, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "in-the-beginning-june-9-2024",
+      "sermonStartSeconds": 680,
+      "pointStartSeconds": [
+        1023,
+        1556,
+        1848,
+        2011
+      ],
+      "sourceVerification": "Actual sermon message, scripture and outline in English captions; speaker and historical service date verified."
+    },
+    {
+      "videoId": "1Xypd9ZVxvI",
+      "titleClue": "Salvation Means Freedom",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-06-09",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jun 9, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "salvation-means-freedom-june-9-2024",
+      "sermonStartSeconds": 1928,
+      "pointStartSeconds": [
+        2258,
+        2501,
+        3059
       ],
       "sourceVerification": "Actual sermon message, scripture and outline in English captions; speaker and historical service date verified."
     }
