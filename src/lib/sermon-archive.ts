@@ -5867,6 +5867,429 @@ export const sermonArchive: ArchivedSermon[] = [
       "Eternal Rewards"
     ]
   },
+  {
+    "slug": "the-church-is-to-pray-for-missions-november-17-2024",
+    "videoId": "B4ty6dxxQYU",
+    "title": "The Church Is to Pray for Missions",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Matthew 9:35–38",
+    "scriptureBook": "Matthew",
+    "date": "2024-11-17",
+    "sermonStart": 2241,
+    "description": "Dr. Jackson draws from Jesus' ministry and compassion for the multitude to explain how churches can pray for missions. He emphasizes concern for the lost, heartfelt compassion and a willingness to pray for and become fellow laborers in the harvest.",
+    "points": [
+      {
+        "heading": "Pray for more concern",
+        "scripture": "Matthew 9:35",
+        "explanation": "Christ went through cities and villages teaching and ministering. Believers should develop an active concern for the people around them.",
+        "startSeconds": 3199
+      },
+      {
+        "heading": "Pray for more compassion",
+        "scripture": "Matthew 9:36",
+        "explanation": "Jesus saw the multitude as sheep without a shepherd. The church should seek that same compassion for people who need the gospel.",
+        "startSeconds": 3557
+      },
+      {
+        "heading": "Pray for more laborers",
+        "scripture": "Matthew 9:37–38",
+        "explanation": "Christ commands prayer for laborers in the harvest. Believers should also be willing to serve where God directs them.",
+        "startSeconds": 4394
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Prayer",
+      "Matthew",
+      "Evangelism",
+      "Compassion"
+    ]
+  },
+  {
+    "slug": "gods-word-teaches-us-to-live-righteously-november-13-2024",
+    "videoId": "piCPAwIrZFI",
+    "title": "God's Word Teaches Us to Live Righteously",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 3:1–7",
+    "scriptureBook": "Daniel",
+    "date": "2024-11-13",
+    "sermonStart": 1706,
+    "description": "From Nebuchadnezzar's golden image and the command to worship it, Dr. Jackson draws three lessons about biblical righteousness: maintaining faithfulness to God, allowing nothing to come between the believer and the Lord, and standing for what is right.",
+    "points": [
+      {
+        "heading": "Do not yoke together with false religions",
+        "scripture": "Daniel 3:1; 2 Corinthians 6:14",
+        "explanation": "Daniel's setting reminds believers to be faithful to God rather than joining in worship contrary to Scripture.",
+        "startSeconds": 2029
+      },
+      {
+        "heading": "Do not let anything come between God and us",
+        "scripture": "Daniel 3:2–3",
+        "explanation": "The summoned officials illustrate pressure to give allegiance to something other than God. Christians should keep Him first.",
+        "startSeconds": 2648
+      },
+      {
+        "heading": "Stand for righteousness",
+        "scripture": "Daniel 3:4–7",
+        "explanation": "The demand to worship the image illustrates the need to remain faithful to God's Word even under pressure.",
+        "startSeconds": 3031
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Righteousness",
+      "Worship",
+      "Faithfulness"
+    ]
+  },
+  {
+    "slug": "there-is-only-one-true-god-november-6-2024",
+    "videoId": "pmQPZ7IkvdE",
+    "title": "There Is Only One True God",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 2:46–49",
+    "scriptureBook": "Daniel",
+    "date": "2024-11-06",
+    "sermonStart": 1575,
+    "description": "After Daniel reveals the king's dream, Nebuchadnezzar acknowledges God's greatness. Dr. Jackson explains four truths about the one true God: He alone deserves worship, knows our hearts, works things together for good and is in control.",
+    "points": [
+      {
+        "heading": "He is the only one who deserves our worship",
+        "scripture": "Daniel 2:46–47",
+        "explanation": "God alone is worthy of the worship and reverence that belong to Him.",
+        "startSeconds": 1876
+      },
+      {
+        "heading": "He knows the secrets of our hearts",
+        "scripture": "Daniel 2:47",
+        "explanation": "The God who disclosed the king's dream knows the inner thoughts and circumstances of His people.",
+        "startSeconds": 2320
+      },
+      {
+        "heading": "He works all things together for good",
+        "scripture": "Daniel 2:48; Romans 8:28",
+        "explanation": "Daniel's promotion points to God's ability to work through circumstances that believers may not understand.",
+        "startSeconds": 2610
+      },
+      {
+        "heading": "He is in control of all things",
+        "scripture": "Daniel 2:49",
+        "explanation": "The Lord remains sovereign over the affairs of people and nations, encouraging trust in His providence.",
+        "startSeconds": 2925
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "God's Sovereignty",
+      "Worship",
+      "Faith"
+    ]
+  },
+  {
+    "slug": "what-in-the-world-is-going-on-with-missions-november-3-2024",
+    "videoId": "4ZzyfI_41b4",
+    "title": "What in the World Is Going on With Missions?",
+    "speaker": "George Zarris",
+    "speakerRole": "Missionary, Christian Radio International",
+    "scripture": "Matthew 28:19–20; Acts 1:8",
+    "scriptureBook": "Matthew",
+    "date": "2024-11-03",
+    "sermonStart": 2856,
+    "description": "Missionary George Zarris challenges assumptions about the reach of the gospel and describes the importance of Christian missions. Drawing from the Great Commission and his radio ministry experience, he encourages believers to regard missions as foundational, compounding and eternal.",
+    "points": [
+      {
+        "heading": "Missions is foundational to the Christian life",
+        "scripture": "Matthew 28:19–20; Romans 10:11–17",
+        "explanation": "A believer's mission grows out of Christ's commission to communicate the gospel to others.",
+        "startSeconds": 3565
+      },
+      {
+        "heading": "Missions is compounding",
+        "scripture": "Acts 1:8",
+        "explanation": "Gospel ministry reaches beyond one person as believers share Christ with others; missions multiplies through discipleship and faithful service.",
+        "startSeconds": 4048
+      },
+      {
+        "heading": "Missions is eternal",
+        "scripture": "Matthew 28:19–20",
+        "explanation": "The preacher emphasizes the lasting spiritual significance of evangelism and encourages believers to participate in it.",
+        "startSeconds": 4999
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Great Commission",
+      "Evangelism",
+      "Discipleship"
+    ]
+  },
+  {
+    "slug": "keep-your-focus-on-the-lord-october-30-2024",
+    "videoId": "0BEQkXDGYpc",
+    "title": "Keep Your Focus on the Lord",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 2:31–45",
+    "scriptureBook": "Daniel",
+    "date": "2024-10-30",
+    "sermonStart": 1491,
+    "description": "Dr. Jackson studies Nebuchadnezzar's dream of the great image and its interpretation in Daniel 2. Rather than allowing uncertainty to dominate their thoughts, Christians can keep their focus on the Lord, the rock of salvation and the One who will return.",
+    "points": [
+      {
+        "heading": "He has not given us a spirit of fear",
+        "scripture": "Daniel 2:31–33; 2 Timothy 1:7",
+        "explanation": "The king's fear contrasts with the confidence believers can find in God's power, love and presence.",
+        "startSeconds": 2052
+      },
+      {
+        "heading": "He is the rock of our salvation",
+        "scripture": "Daniel 2:34–35; Ephesians 2:20",
+        "explanation": "The stone in the dream directs attention to Christ as the believer's sure foundation and hope.",
+        "startSeconds": 2497
+      },
+      {
+        "heading": "He is coming back again",
+        "scripture": "Daniel 2:36–45",
+        "explanation": "The dream's interpretation reminds believers of God's ultimate kingdom and calls them to stay focused on Christ's return.",
+        "startSeconds": 3087
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Prophecy",
+      "Hope",
+      "Jesus Christ",
+      "Faith"
+    ]
+  },
+  {
+    "slug": "the-church-is-to-support-missions-october-27-2024",
+    "videoId": "cTezapdWHUw",
+    "title": "The Church Is to Support Missions",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Philippians 4:10–19",
+    "scriptureBook": "Philippians",
+    "date": "2024-10-27",
+    "sermonStart": 2217,
+    "description": "Dr. Jackson studies Paul's gratitude to the church at Philippi for supporting his ministry. He identifies three promises that encourage churches to participate in missions, give faithfully and trust the Lord's provision.",
+    "points": [
+      {
+        "heading": "The supporting church is a partaker in the missionaries' ministry",
+        "scripture": "Philippians 4:14–16",
+        "explanation": "The Philippian church shared in Paul's ministry by supporting him. Likewise, churches can partner with gospel workers.",
+        "startSeconds": 3017
+      },
+      {
+        "heading": "The supporting church receives fruit to its account",
+        "scripture": "Philippians 4:17–18",
+        "explanation": "Paul valued the fruit associated with the church's generosity, not merely the gifts themselves.",
+        "startSeconds": 3771
+      },
+      {
+        "heading": "The supporting church will have its needs met",
+        "scripture": "Philippians 4:19",
+        "explanation": "Paul's promise of God's provision is presented in the context of a church that gave to ministry. The preacher encourages faith rather than a formula for wealth.",
+        "startSeconds": 4093
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Giving",
+      "Philippians",
+      "Faith",
+      "Christian Service"
+    ]
+  },
+  {
+    "slug": "god-is-real-october-23-2024",
+    "videoId": "QobB3J_2EHU",
+    "title": "God Is Real",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 2:24–30",
+    "scriptureBook": "Daniel",
+    "date": "2024-10-23",
+    "sermonStart": 2011,
+    "description": "Daniel's approach to the king reveals confidence in the living God. Dr. Jackson emphasizes God's power to make believers witnesses, His heavenly authority and His knowledge of every heart.",
+    "points": [
+      {
+        "heading": "He will give us power to witness for Him",
+        "scripture": "Daniel 2:24–25",
+        "explanation": "Daniel's boldness before the king's representatives illustrates confidence in God's power to enable faithful witness.",
+        "startSeconds": 2346
+      },
+      {
+        "heading": "He is in heaven",
+        "scripture": "Daniel 2:26–28",
+        "explanation": "Daniel credits the God of heaven, rather than human wisdom, for revealing the secret of the king's dream.",
+        "startSeconds": 2879
+      },
+      {
+        "heading": "He knows the secrets of our hearts",
+        "scripture": "Daniel 2:29–30; 1 John 3:20",
+        "explanation": "God knows the thoughts and burdens of every heart; believers can bring their needs to Him honestly.",
+        "startSeconds": 3340
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "God",
+      "Evangelism",
+      "Prayer",
+      "Faith"
+    ]
+  },
+  {
+    "slug": "the-goodness-of-god-in-the-book-of-job-october-20-2024",
+    "videoId": "GFb9vDf51KM",
+    "title": "The Goodness of God in the Book of Job",
+    "speaker": "Aaron Simonsen",
+    "speakerRole": "Missionary to Kenya",
+    "scripture": "Job 1–3; 38; 42",
+    "scriptureBook": "Job",
+    "date": "2024-10-20",
+    "sermonStart": 3429,
+    "description": "In this missions conference message, missionary Aaron Simonsen considers the character of God, the intentions of Satan and Job's response to suffering. He invites believers to trust God's goodness even when life is difficult, looking at His affirmation, protection, correction and restoration.",
+    "points": [
+      {
+        "heading": "God is the affirming One",
+        "scripture": "Job 1:1–8",
+        "explanation": "God recognized Job's character; believers can take encouragement from God's care and the assurance offered in Scripture.",
+        "startSeconds": 3586
+      },
+      {
+        "heading": "God is protective",
+        "scripture": "Job 1:6–12",
+        "explanation": "God placed limits on what the adversary could do. The preacher emphasizes God's goodness and protection even in difficulty.",
+        "startSeconds": 3822
+      },
+      {
+        "heading": "Recognize the intentions of the adversary",
+        "scripture": "Job 1:9–11; Revelation 12:10",
+        "explanation": "The sermon identifies Satan's attempts to accuse, oppose and cause believers to question God's goodness.",
+        "startSeconds": 4179
+      },
+      {
+        "heading": "Job's response in suffering",
+        "scripture": "Job 2:9–10; 13:15; 23:10",
+        "explanation": "Job experienced uncertainty and grief alongside faith. His experience encourages believers to keep trusting the Lord.",
+        "startSeconds": 4447
+      },
+      {
+        "heading": "God corrects",
+        "scripture": "Job 38:1–3",
+        "explanation": "God's answer to Job brings a renewal of his perspective and demonstrates the value of God's correction.",
+        "startSeconds": 4903
+      },
+      {
+        "heading": "God restores",
+        "scripture": "Job 42:1–10",
+        "explanation": "Job's renewed trust and God's restoration direct attention to the character of God rather than a guarantee of a particular earthly reward.",
+        "startSeconds": 5019
+      }
+    ],
+    "topics": [
+      "Job",
+      "Faith",
+      "Trials",
+      "God's Goodness",
+      "Missions"
+    ]
+  },
+  {
+    "slug": "faith-promise-missions-the-widow-of-zarephath-october-16-2024",
+    "videoId": "HrRJ_Yz-ZNk",
+    "title": "Faith Promise Missions: The Widow of Zarephath",
+    "speaker": "Dr. Arthur Lockard",
+    "speakerRole": "BEAMS Executive Director",
+    "scripture": "1 Kings 17:8–16; Acts 1:8",
+    "scriptureBook": "1 Kings",
+    "date": "2024-10-16",
+    "sermonStart": 1637,
+    "description": "Dr. Arthur Lockard, BEAMS executive director, discusses the power, people and financial stewardship involved in fulfilling the Great Commission. He then draws lessons from Elijah and the widow of Zarephath about trusting God's promises and acting in faith.",
+    "points": [
+      {
+        "heading": "Three essentials of the Great Commission",
+        "scripture": "Acts 1:8; Isaiah 6:8",
+        "explanation": "Gospel ministry relies on God's power, willing laborers and financial support from churches.",
+        "startSeconds": 1637
+      },
+      {
+        "heading": "She had a promise from God",
+        "scripture": "1 Kings 17:8–14",
+        "explanation": "The widow receives God's promise through Elijah, calling her to trust Him in the midst of hardship.",
+        "startSeconds": 2205
+      },
+      {
+        "heading": "She acted on the promise",
+        "scripture": "1 Kings 17:15",
+        "explanation": "She responded in faith, demonstrating trust through her actions.",
+        "startSeconds": 2383
+      },
+      {
+        "heading": "She received the promise",
+        "scripture": "1 Kings 17:16",
+        "explanation": "God provided in accordance with His word. The preacher calls believers to faith and willing participation in missions.",
+        "startSeconds": 2476
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Giving",
+      "Faith",
+      "1 Kings",
+      "Great Commission"
+    ]
+  },
+  {
+    "slug": "gods-plan-for-world-evangelism-october-6-2024",
+    "videoId": "3N7SnI197jQ",
+    "title": "God's Plan for World Evangelism",
+    "speaker": "Dave Smith",
+    "speakerRole": "Guest Evangelist",
+    "scripture": "2 Corinthians 8:1–9; 9:7",
+    "scriptureBook": "2 Corinthians",
+    "date": "2024-10-06",
+    "sermonStart": 3300,
+    "description": "Guest evangelist Dave Smith preaches from Paul's teaching on the churches of Macedonia and their giving. He explains faith promise missions as an expression of grace, willing personal commitment and devotion to Christ.",
+    "points": [
+      {
+        "heading": "Grace giving for the gospel",
+        "scripture": "2 Corinthians 8:1–7",
+        "explanation": "The Macedonians gave even amid trials, demonstrating grace and willing participation in gospel work.",
+        "startSeconds": 3726
+      },
+      {
+        "heading": "A personal decision",
+        "scripture": "2 Corinthians 8:8",
+        "explanation": "The commitment to missions giving should spring from sincere love rather than coercion.",
+        "startSeconds": 4111
+      },
+      {
+        "heading": "A personal determination",
+        "scripture": "2 Corinthians 9:7",
+        "explanation": "Each believer should thoughtfully and cheerfully determine what to give.",
+        "startSeconds": 4461
+      },
+      {
+        "heading": "A decision of devotion",
+        "scripture": "2 Corinthians 8:9",
+        "explanation": "Christ's grace and sacrifice provide the motivation for generosity and personal service.",
+        "startSeconds": 5119
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Giving",
+      "2 Corinthians",
+      "Grace",
+      "Evangelism"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
