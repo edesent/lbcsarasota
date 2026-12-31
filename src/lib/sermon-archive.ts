@@ -363,6 +363,230 @@ export const sermonArchive: ArchivedSermon[] = [
       "Christian living"
     ]
   },
+  {
+    "slug": "growth-patterns-of-the-believer-november-29-2026",
+    "videoId": "V49Zy-nb_zI",
+    "title": "Growth Patterns of the Believer",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "1 John 2:12–14",
+    "scriptureBook": "1 John",
+    "date": "2026-11-29",
+    "duration": "PT1H38M33S",
+    "sermonStart": 2405,
+    "description": "Continuing his study through 1 John, Pastor Anthony Aiken explains how growth in the Christian life provides assurance. From 1 John 2:12–14, he identifies new believers, young believers, and mature believers, with a warning about remaining spiritually immature.",
+    "points": [
+      {
+        "heading": "New believers.",
+        "scripture": "1 John 2:12; John 3:3–7",
+        "explanation": "Growth begins with the new birth. A person must place faith in Christ for salvation before spiritual growth can begin.",
+        "startSeconds": 2801
+      },
+      {
+        "heading": "Young believers.",
+        "scripture": "1 John 2:13–14",
+        "explanation": "As believers grow, the Word of God abides in them, giving strength and victory over sin.",
+        "startSeconds": 3363
+      },
+      {
+        "heading": "A warning about immature believers.",
+        "scripture": "1 John 2:13; 1 Corinthians 3:1–3",
+        "explanation": "Remaining childlike in spiritual maturity is not the same as being a new believer. A believer can hinder growth by living according to the flesh.",
+        "startSeconds": 4437
+      },
+      {
+        "heading": "Mature believers.",
+        "scripture": "1 John 2:13–14; 1 Corinthians 2:15–16",
+        "explanation": "The mature Christian grows in spiritual discernment and comes to know the Lord through a continuing relationship with Him, not merely knowledge about Him.",
+        "startSeconds": 4742
+      }
+    ],
+    "topics": [
+      "Spiritual growth",
+      "Assurance of salvation",
+      "New birth",
+      "Bible study",
+      "Christian maturity",
+      "Discipleship"
+    ]
+  },
+  {
+    "slug": "why-study-your-bible-illumination-november-29-2026",
+    "videoId": "ZG4JWHlx6BY",
+    "title": "Why Study Your Bible? The Bible Is Special Because of Its Illumination",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "1 Corinthians 2:11–16; 3:1–4",
+    "scriptureBook": "1 Corinthians",
+    "date": "2026-11-29",
+    "duration": "PT47M9S",
+    "sermonStart": 214,
+    "description": "In this Sunday school lesson on why Christians should study their Bibles, Pastor Anthony Aiken explains illumination: the Holy Spirit helps believers understand Scripture. He contrasts the natural man, the spiritual man, and the carnal man, encouraging Christians to grow in discernment.",
+    "points": [
+      {
+        "heading": "The natural man.",
+        "scripture": "1 Corinthians 2:11, 14",
+        "explanation": "Human senses and reasoning perceive the natural world, but the things of God are spiritually discerned. Spiritual understanding depends on the Holy Spirit.",
+        "startSeconds": 735
+      },
+      {
+        "heading": "The spiritual man.",
+        "scripture": "1 Corinthians 2:12–16",
+        "explanation": "The believer has the Holy Spirit and can grow in understanding God's Word. Spirituality is progress rather than perfection.",
+        "startSeconds": 1176
+      },
+      {
+        "heading": "The carnal man.",
+        "scripture": "1 Corinthians 3:1–4",
+        "explanation": "A believer can remain fleshly and spiritually immature. Envy, strife, and division reveal the need for growth in biblical discernment and obedience.",
+        "startSeconds": 1975
+      }
+    ],
+    "topics": [
+      "Bible study",
+      "Illumination",
+      "Holy Spirit",
+      "Spiritual discernment",
+      "Christian maturity",
+      "Sunday school"
+    ]
+  },
+  {
+    "slug": "three-cheers-for-thanksgiving-november-22-2026",
+    "videoId": "NVHmiwMKIQ0",
+    "title": "Three Cheers for Thanksgiving",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Pastor Emeritus",
+    "scripture": "Acts 27:18–44",
+    "scriptureBook": "Acts",
+    "date": "2026-11-22",
+    "duration": "PT1H28M36S",
+    "sermonStart": 1979,
+    "description": "Dr. Gary Jackson looks at Paul’s voyage to Rome in Acts 27, when a storm threatened everyone on board. Paul encouraged those around him three times. This Thanksgiving message shows how gratitude for life, truth, and God's provision can help believers overcome discouragement.",
+    "points": [
+      {
+        "heading": "Thankfulness for life will keep you from being discouraged.",
+        "scripture": "Acts 27:18–24",
+        "explanation": "Paul encouraged the passengers with God's promise that their lives would be spared. Remember that life itself is a gift from God.",
+        "startSeconds": 2862
+      },
+      {
+        "heading": "Thankfulness for truth will keep you from being discouraged.",
+        "scripture": "Acts 27:25",
+        "explanation": "Paul trusted God's promise even before he saw its fulfillment. Be thankful for the truth God has given us in His Word.",
+        "startSeconds": 3247
+      },
+      {
+        "heading": "Thankfulness for provision will keep you from being discouraged.",
+        "scripture": "Acts 27:33–36",
+        "explanation": "Paul thanked God for food and encouraged the passengers to eat. Gratitude for what God provides encourages contentment even in difficult circumstances.",
+        "startSeconds": 3632
+      }
+    ],
+    "topics": [
+      "Thanksgiving",
+      "Gratitude",
+      "Discouragement",
+      "Trusting God",
+      "God’s provision",
+      "Bible study"
+    ]
+  },
+  {
+    "slug": "thanks-for-nothing-november-18-2026",
+    "videoId": "cHhu8tGq0sc",
+    "title": "Thanks for Nothing",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Psalm 106:15; Psalm 103:10; 1 Kings 8:56; 1 Thessalonians 5:9; 2 Timothy 1:7",
+    "scriptureBook": "Psalms",
+    "date": "2026-11-18",
+    "duration": "PT59M49S",
+    "sermonStart": 1181,
+    "description": "Not every blessing is something we can see. In this topical Thanksgiving message, Pastor Anthony Aiken calls attention to five things God has not done, inviting believers to be thankful for His wisdom, mercy, faithfulness, deliverance, and peace.",
+    "points": [
+      {
+        "heading": "God has not answered every prayer.",
+        "scripture": "Psalm 106:15; 2 Corinthians 12:7–10",
+        "explanation": "God's wisdom sometimes leads Him to say no to a request. His grace may be a greater blessing than the removal of a difficulty.",
+        "startSeconds": 1269
+      },
+      {
+        "heading": "God has not dealt with us according to our sins.",
+        "scripture": "Psalm 103:10",
+        "explanation": "God has shown grace, mercy, patience, and forgiveness rather than giving us everything our sins deserve.",
+        "startSeconds": 1909
+      },
+      {
+        "heading": "God has not failed to keep His promises.",
+        "scripture": "1 Kings 8:56",
+        "explanation": "God remains faithful to every promise. Learn His promises in Scripture and trust them.",
+        "startSeconds": 2385
+      },
+      {
+        "heading": "God has not appointed us to wrath.",
+        "scripture": "1 Thessalonians 5:9; 4:16–17",
+        "explanation": "Believers can look with hope toward the deliverance promised through Jesus Christ rather than being overwhelmed by the condition of the world.",
+        "startSeconds": 2643
+      },
+      {
+        "heading": "God has not given us the spirit of fear.",
+        "scripture": "2 Timothy 1:7",
+        "explanation": "The Lord has given believers power, love, and a sound mind. When fear threatens, turn to Him rather than letting fear rule your life.",
+        "startSeconds": 2912
+      }
+    ],
+    "topics": [
+      "Thanksgiving",
+      "Gratitude",
+      "Prayer",
+      "Mercy",
+      "God’s promises",
+      "Hope",
+      "Fear"
+    ]
+  },
+  {
+    "slug": "give-me-that-old-time-religion-november-15-2026",
+    "videoId": "YCGeoi_1yzw",
+    "title": "Give Me That Old Time Religion",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Pastor Emeritus",
+    "scripture": "Colossians 2:11–12",
+    "scriptureBook": "Colossians",
+    "date": "2026-11-15",
+    "duration": "PT1H7M34S",
+    "sermonStart": 1875,
+    "description": "Preaching from Colossians 2:11–12, Pastor Emeritus Dr. Gary Jackson explains that true religion centers on Christ alone, rather than human rituals or works. He presents the spiritual change Christ brings, the believer's identification with His death and resurrection, and God's power to save.",
+    "points": [
+      {
+        "heading": "True religion is undergoing the circumcision of Christ.",
+        "scripture": "Colossians 2:11; Romans 2:29",
+        "explanation": "The change Christ brings is inward and spiritual, not a physical ritual. Through faith in Him, believers receive cleansing from sin.",
+        "startSeconds": 2337
+      },
+      {
+        "heading": "True religion is being baptized and raised with Christ.",
+        "scripture": "Colossians 2:12; Romans 6:3–5",
+        "explanation": "Through faith in Christ, believers identify with His death, burial, and resurrection and receive new life. The emphasis is on Christ rather than outward works.",
+        "startSeconds": 2643
+      },
+      {
+        "heading": "True religion is an operation of God alone.",
+        "scripture": "Colossians 2:12; Romans 3:23–24",
+        "explanation": "Only God can save and give new life through Jesus Christ. Salvation is by faith, not by our efforts to earn it.",
+        "startSeconds": 3002
+      }
+    ],
+    "topics": [
+      "Salvation",
+      "Faith",
+      "Jesus Christ",
+      "New life",
+      "Grace",
+      "Baptism"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
