@@ -1006,6 +1006,356 @@ export const sermonArchive: ArchivedSermon[] = [
       "Spiritual maturity"
     ]
   },
+  {
+    "slug": "what-does-the-bible-say-december-13-2026",
+    "videoId": "09ZwPgkvl5I",
+    "title": "What Does the Bible Say?",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "2 Peter 1:20–21; Psalm 119:18; 2 Timothy 3:16",
+    "scriptureBook": "2 Peter",
+    "date": "2026-12-13",
+    "sermonStart": 393,
+    "description": "In the Sunday school series on studying the Bible, Pastor Anthony Aiken introduces observation as the first practice of Bible study. Before interpreting or applying a passage, learn what it actually says by approaching Scripture with prayer, reading it in context, and establishing a consistent reading plan.",
+    "points": [
+      {
+        "heading": "Begin with prayer.",
+        "scripture": "Psalm 119:18",
+        "explanation": "Ask the Lord to open your understanding, remembering that the divine Author of Scripture can guide believers as they read.",
+        "startSeconds": 654
+      },
+      {
+        "heading": "Continue with reading.",
+        "scripture": "2 Timothy 3:16",
+        "explanation": "Read passages as a whole and repeatedly absorb the big picture before concentrating on individual words.",
+        "startSeconds": 822
+      },
+      {
+        "heading": "Have a Bible reading plan.",
+        "scripture": "2 Timothy 3:16",
+        "explanation": "Read all Scripture rather than only familiar passages; choose a sustainable plan that helps you understand the Bible's connected history and message.",
+        "startSeconds": 1386
+      }
+    ],
+    "topics": [
+      "Bible study",
+      "Observation",
+      "Reading Scripture",
+      "Prayer",
+      "Sunday school"
+    ]
+  },
+  {
+    "slug": "the-bible-is-special-because-of-its-transformation-december-6-2026",
+    "videoId": "68Z-KnAqoSo",
+    "title": "The Bible Is Special Because of Its Transformation",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Psalm 19:7–11; Hebrews 4:12",
+    "scriptureBook": "Psalms",
+    "date": "2026-12-06",
+    "sermonStart": 400,
+    "description": "From Psalm 19, Pastor Anthony Aiken concludes the Sunday school study of what makes the Bible special, showing how the living and effective Word of God transforms salvation, thought, emotion, understanding, devotion, conviction and satisfaction.",
+    "points": [
+      {
+        "heading": "The transformation of salvation.",
+        "scripture": "Psalm 19:7; Romans 10:17",
+        "explanation": "God uses His perfect Word to bring sinners to faith in Christ and transform their lives.",
+        "startSeconds": 703
+      },
+      {
+        "heading": "The transformation of cognition.",
+        "scripture": "Psalm 19:7",
+        "explanation": "The sure testimony of the Lord makes the simple wise, transforming the way believers think.",
+        "startSeconds": 1122
+      },
+      {
+        "heading": "The transformation of emotion.",
+        "scripture": "Psalm 19:8",
+        "explanation": "God’s righteous statutes inform our feelings and bring joy to the heart.",
+        "startSeconds": 1658
+      },
+      {
+        "heading": "The transformation of illumination.",
+        "scripture": "Psalm 19:8",
+        "explanation": "The pure commandments of God bring light to our understanding and guide our decisions.",
+        "startSeconds": 1937
+      },
+      {
+        "heading": "The transformation of devotion.",
+        "scripture": "Psalm 19:9",
+        "explanation": "God's enduring Word produces reverence, holiness and a deeper devotion to Him.",
+        "startSeconds": 2223
+      },
+      {
+        "heading": "The transformation of conviction.",
+        "scripture": "Psalm 19:9",
+        "explanation": "God's true and righteous judgments shape our convictions, even when the world is unjust.",
+        "startSeconds": 2690
+      },
+      {
+        "heading": "The transformation of satisfaction.",
+        "scripture": "Psalm 19:10–11",
+        "explanation": "The Word is more valuable than gold and sweeter than honey; believers find warning and reward in keeping it.",
+        "startSeconds": 2895
+      }
+    ],
+    "topics": [
+      "Bible study",
+      "Scripture",
+      "Salvation",
+      "Christian growth",
+      "Wisdom",
+      "Sunday school"
+    ]
+  },
+  {
+    "slug": "baptism-november-15-2026",
+    "videoId": "eq_3pOAWmfU",
+    "title": "Baptism",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Pastor Emeritus",
+    "scripture": "Matthew 28:19–20; Acts 2:41; Romans 6:3–4",
+    "scriptureBook": "Matthew",
+    "date": "2026-11-15",
+    "sermonStart": 374,
+    "description": "Pastor Emeritus Dr. Gary Jackson teaches a Sunday school doctrinal lesson on believer’s baptism. He explains its plan, motivation, purpose, recipients, pattern, timing and important distinctions: baptism is an act of obedience after salvation, not a means of obtaining salvation.",
+    "points": [
+      {
+        "heading": "The plan of baptism.",
+        "scripture": "Matthew 28:19–20; Acts 2:41",
+        "explanation": "Baptism follows faith in Christ and is one of the ordinances given to the local church.",
+        "startSeconds": 460
+      },
+      {
+        "heading": "The motivation for baptism.",
+        "scripture": "John 14:15",
+        "explanation": "Obedience to God and love for Christ motivate a believer to follow His command.",
+        "startSeconds": 703
+      },
+      {
+        "heading": "The purpose of baptism.",
+        "scripture": "Romans 6:3–4",
+        "explanation": "Baptism pictures Christ's death, burial and resurrection and identifies a believer with Him and the local church.",
+        "startSeconds": 831
+      },
+      {
+        "heading": "The people of baptism.",
+        "scripture": "Acts 2:41",
+        "explanation": "The New Testament pattern is to baptize those who have received Jesus Christ as Savior.",
+        "startSeconds": 902
+      },
+      {
+        "heading": "The pattern of baptism.",
+        "scripture": "John 3:23",
+        "explanation": "The biblical pattern is immersion, picturing burial and resurrection.",
+        "startSeconds": 1027
+      },
+      {
+        "heading": "The time of baptism.",
+        "scripture": "Acts 2:41",
+        "explanation": "A believer should follow the Lord in baptism at the first suitable opportunity following salvation.",
+        "startSeconds": 1482
+      },
+      {
+        "heading": "The precautions of baptism.",
+        "scripture": "Luke 23:39–43",
+        "explanation": "Baptism is an ordinance, not a sacrament that secures salvation; trust Christ rather than the act of baptism.",
+        "startSeconds": 1608
+      }
+    ],
+    "topics": [
+      "Baptism",
+      "Salvation",
+      "Baptist doctrine",
+      "Obedience",
+      "Sunday school"
+    ]
+  },
+  {
+    "slug": "the-joy-stealers-november-11-2026",
+    "videoId": "WBnkvVppFtQ",
+    "title": "The Joy Stealers",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Pastor Emeritus",
+    "scripture": "Nehemiah 8:10; Philippians 1:4",
+    "scriptureBook": "Philippians",
+    "date": "2026-11-11",
+    "duration": "PT1H8M52S",
+    "sermonStart": 1252,
+    "description": "Pastor Emeritus Dr. Gary Jackson examines four things that can rob Christians of joy: circumstances, people, things and worry. He concludes by showing how the mind of Christ, described in Philippians, helps the believer overcome these joy stealers.",
+    "points": [
+      {
+        "heading": "Circumstances.",
+        "scripture": "Philippians 4:11–12",
+        "explanation": "Learn to be content in Christ regardless of changing circumstances.",
+        "startSeconds": 1696
+      },
+      {
+        "heading": "People.",
+        "scripture": "Philippians 1:28; 3:17–18",
+        "explanation": "Do not let the conduct or opposition of others determine your joy.",
+        "startSeconds": 2102
+      },
+      {
+        "heading": "Things.",
+        "scripture": "Philippians 4:11–12",
+        "explanation": "Material possessions and desires cannot provide abiding joy; keep Christ first.",
+        "startSeconds": 2374
+      },
+      {
+        "heading": "Worry.",
+        "scripture": "Philippians 1:12–14",
+        "explanation": "Trust that God can use circumstances for the furtherance of the gospel rather than being ruled by anxiety.",
+        "startSeconds": 2743
+      },
+      {
+        "heading": "Overcome joy stealers with the mind of Christ.",
+        "scripture": "Philippians 2:5; 4:7",
+        "explanation": "Cultivate a single mind focused on Christ, a submissive mind serving others, a spiritual mind viewing life from God's perspective, and a secure mind resting in His peace.",
+        "startSeconds": 3296
+      }
+    ],
+    "topics": [
+      "Joy",
+      "Christian living",
+      "Contentment",
+      "Worry",
+      "Peace"
+    ]
+  },
+  {
+    "slug": "family-resemblances-november-8-2026",
+    "videoId": "o5jOOakIBWw",
+    "title": "Family Resemblances",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "1 John 2:3–11",
+    "scriptureBook": "1 John",
+    "date": "2026-11-08",
+    "duration": "PT1H25M43S",
+    "sermonStart": 2617,
+    "description": "On Veterans Sunday, Pastor Anthony Aiken continues the study of 1 John and explains the evidences of belonging to God's family. The sermon describes the likeness of Christ that appears in a believer's attitude, actions and affection—not works that earn salvation, but marks of knowing Him.",
+    "points": [
+      {
+        "heading": "His attitude.",
+        "scripture": "1 John 2:3–5",
+        "explanation": "Those who know Christ desire to obey God's commandments; obedience is an evidence of spiritual life, not its purchase.",
+        "startSeconds": 3192
+      },
+      {
+        "heading": "His actions.",
+        "scripture": "1 John 2:6",
+        "explanation": "A person who abides in Christ desires to walk as Jesus walked, demonstrating the resemblance of God's family in daily conduct.",
+        "startSeconds": 3766
+      },
+      {
+        "heading": "His affection.",
+        "scripture": "1 John 2:8–11",
+        "explanation": "Love for fellow believers is evidence of walking in the light, in contrast with hatred and darkness.",
+        "startSeconds": 4332
+      }
+    ],
+    "topics": [
+      "Assurance",
+      "Christian growth",
+      "Obedience",
+      "Love",
+      "Fellowship"
+    ]
+  },
+  {
+    "slug": "the-bible-is-special-because-of-its-preparation-november-8-2026",
+    "videoId": "Ezg0IHS8698",
+    "title": "The Bible Is Special Because of Its Preparation",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "2 Peter 1:21; John 16:13–14",
+    "scriptureBook": "2 Peter",
+    "date": "2026-11-08",
+    "sermonStart": 672,
+    "description": "In the Sunday school study of Scripture, Pastor Anthony Aiken explains the preparation of the Bible’s human writers. God is the divine Author who set apart and providentially prepared the human penmen, using their individual circumstances and voices while communicating His Word.",
+    "points": [
+      {
+        "heading": "The dual authorship of the Bible.",
+        "scripture": "2 Peter 1:21",
+        "explanation": "The Holy Spirit moved human writers to record the Word of God; Scripture is divine in origin while written through human penmen.",
+        "startSeconds": 899
+      },
+      {
+        "heading": "God prepared and called the human penmen.",
+        "scripture": "Acts 9:15; Isaiah 49:1; Galatians 1:15–16",
+        "explanation": "God's providential preparation and calling of His servants equipped them for the particular messages they were to give.",
+        "startSeconds": 1084
+      },
+      {
+        "heading": "The Holy Spirit prepared and guided the authors.",
+        "scripture": "John 16:13–14; 1 Peter 1:10–12",
+        "explanation": "Jesus promised the Spirit would guide His disciples into truth. God used each writer’s background and voice to communicate His message.",
+        "startSeconds": 1721
+      }
+    ],
+    "topics": [
+      "Bible study",
+      "Scripture",
+      "Inspiration",
+      "Holy Spirit",
+      "Sunday school"
+    ]
+  },
+  {
+    "slug": "the-greatest-of-ministries-missions-october-11-2026",
+    "videoId": "HRHi5BmUAuk",
+    "title": "The Greatest of Ministries: Missions",
+    "speaker": "James Dare",
+    "speakerRole": "Missionary",
+    "scripture": "Luke 10:25–37",
+    "scriptureBook": "Luke",
+    "date": "2026-10-11",
+    "duration": "PT1H20M41S",
+    "sermonStart": 2363,
+    "description": "During Liberty’s missions emphasis service, missionary James Dare preaches from the account of the Good Samaritan about the greatest ministry—missions. He challenges listeners to act with compassion, share the gospel, give sacrificially and recognize the urgency of reaching lost souls.",
+    "points": [
+      {
+        "heading": "A ministry of effectiveness.",
+        "scripture": "Luke 10:33–34",
+        "explanation": "The Samaritan acted rather than merely observing a need. When Christians serve and share the gospel, people can receive real help.",
+        "startSeconds": 2934
+      },
+      {
+        "heading": "A ministry of enjoyment.",
+        "scripture": "Luke 10:33–34",
+        "explanation": "The missionary describes the joy of serving others, praying with them, and seeing lives helped through gospel ministry.",
+        "startSeconds": 3199
+      },
+      {
+        "heading": "A ministry of expression.",
+        "scripture": "Luke 10:31–34",
+        "explanation": "Genuine concern for lost souls should be expressed in action rather than passing by their needs.",
+        "startSeconds": 3252
+      },
+      {
+        "heading": "A ministry of expense.",
+        "scripture": "Luke 10:34–35",
+        "explanation": "The Samaritan willingly spent resources to care for a stranger; missions involves sacrificial living and giving.",
+        "startSeconds": 3400
+      },
+      {
+        "heading": "A ministry of expediency.",
+        "scripture": "Luke 10:30; Matthew 9:38",
+        "explanation": "The man's urgent condition illustrates the need to reach people who are spiritually lost without delay.",
+        "startSeconds": 3552
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Evangelism",
+      "Compassion",
+      "Giving",
+      "Service",
+      "Gospel"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
