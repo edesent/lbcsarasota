@@ -8004,6 +8004,85 @@ export const sermonArchive: ArchivedSermon[] = [
     "speaker": "Dr. Gary Jackson",
     "speakerRole": "Founding Pastor"
   },
+  {
+    "videoId": "YXucGYc8TzM",
+    "title": "The New Jerusalem (Part I)",
+    "slug": "the-new-jerusalem-part-i-may-22-2024",
+    "date": "2024-05-22",
+    "scripture": "Revelation 21:9–11",
+    "scriptureBook": "Revelation",
+    "sermonStart": 1420,
+    "description": "Beginning his study of the New Jerusalem in Revelation 21, Dr. Gary Jackson describes the city as the bride, its descent from heaven and its radiance with the glory of God. He encourages believers to live in anticipation of their eternal home and to prepare for it by trusting Christ.",
+    "points": [
+      {
+        "heading": "The New Jerusalem is called a bride",
+        "scripture": "Revelation 21:9",
+        "explanation": "Jackson explains the designation of the holy city in relation to the bride of Christ and urges listeners to prepare for heaven.",
+        "startSeconds": 1728
+      },
+      {
+        "heading": "The New Jerusalem will descend from heaven",
+        "scripture": "Revelation 21:10; 2 Corinthians 12:2–4",
+        "explanation": "John's vision presents the holy city descending from God; Jackson distinguishes the New Jerusalem from the new heaven and new earth.",
+        "startSeconds": 2017
+      },
+      {
+        "heading": "The New Jerusalem will have the glory of God",
+        "scripture": "Revelation 21:11; Exodus 13:21; Psalm 104:2; Isaiah 4:5",
+        "explanation": "The precious, clear light of the city reflects God's glory; Jackson connects the imagery to other passages describing God's light.",
+        "startSeconds": 2730
+      }
+    ],
+    "topics": [
+      "Revelation",
+      "Heaven",
+      "New Jerusalem",
+      "Eternal Hope",
+      "Glory of God"
+    ],
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor"
+  },
+  {
+    "videoId": "tPRxwrI-lA0",
+    "title": "Kidnapped Converts",
+    "slug": "kidnapped-converts-may-19-2024",
+    "date": "2024-05-19",
+    "scripture": "Colossians 2:8",
+    "scriptureBook": "Colossians",
+    "scriptureQuote": "Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.",
+    "sermonStart": 1599,
+    "description": "From Colossians 2:8, Dr. Gary Jackson explains Paul's warning that false teaching can take believers captive and undermine their spiritual usefulness. He identifies three characteristics of worldly philosophy and urges Christians to know God's Word, evaluate teaching by Scripture and remain faithful to Christ.",
+    "points": [
+      {
+        "heading": "Worldly philosophy follows the traditions of men",
+        "scripture": "Colossians 2:8; Galatians 1:14",
+        "explanation": "Jackson distinguishes human customs from biblical truth and encourages believers to evaluate traditions by their source rather than mistake them for Scripture.",
+        "startSeconds": 2103
+      },
+      {
+        "heading": "Worldly philosophy follows the rudiments of the world",
+        "scripture": "Colossians 2:8; Deuteronomy 18:10–12",
+        "explanation": "Paul's warning is applied to astrology and occult practices; Jackson calls believers to avoid them and stay grounded in God's Word.",
+        "startSeconds": 2521
+      },
+      {
+        "heading": "Worldly philosophy is not after Christ",
+        "scripture": "Colossians 2:8; Romans 16:17",
+        "explanation": "The decisive test is whether a teaching contradicts Christ and Scripture. Jackson urges listeners to recognize error and remain faithful to the Lord.",
+        "startSeconds": 2795
+      }
+    ],
+    "topics": [
+      "Colossians",
+      "Discernment",
+      "False Teaching",
+      "Scripture",
+      "Faithfulness"
+    ],
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor"
+  }
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
