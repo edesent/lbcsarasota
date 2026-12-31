@@ -7884,6 +7884,126 @@ export const sermonArchive: ArchivedSermon[] = [
     "speaker": "Dr. Gary Jackson",
     "speakerRole": "Founding Pastor"
   },
+  {
+    "videoId": "bLV4f2ooWQ4",
+    "title": "The Book: James",
+    "slug": "the-book-james-june-2-2024",
+    "date": "2024-06-02",
+    "scripture": "James 1:18–25; 2 Timothy 3:16–17; Romans 10:17",
+    "scriptureBook": "James",
+    "scriptureQuote": "But be ye doers of the word, and not hearers only, deceiving your own selves.",
+    "sermonStart": 665,
+    "description": "Opening a series on stepping through the Scriptures, Dr. Gary Jackson explains what James teaches about the Bible: its names, its work in the believer, and how Christians should respond. He urges his listeners to receive God's Word by faith, study it, hear it attentively and obey what it teaches.",
+    "points": [
+      {
+        "heading": "James gives us some names of the Bible",
+        "scripture": "James 1:18, 25; 2 Timothy 3:16–17; 2 Peter 1:20–21",
+        "explanation": "The Word of truth points to God's authorship; the perfect law of liberty describes the freedom of following Christ in love.",
+        "startSeconds": 950
+      },
+      {
+        "heading": "James gives us the operation of the Bible",
+        "scripture": "James 1:18, 21; Romans 10:17; John 1:12; 2 Corinthians 5:17",
+        "explanation": "The Word brings the message of new birth through faith in Christ, and the implanted Word helps believers grow and change.",
+        "startSeconds": 1216
+      },
+      {
+        "heading": "James teaches us our attitude toward the Bible",
+        "scripture": "James 1:22–25; 2 Timothy 2:15; Hebrews 10:25",
+        "explanation": "Examine, hear and do the Word. Studying and listening are meant to lead to obedient living, not merely knowledge.",
+        "startSeconds": 1630
+      }
+    ],
+    "topics": [
+      "Bible Study",
+      "Scripture",
+      "Salvation",
+      "Christian Living",
+      "James"
+    ],
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor"
+  },
+  {
+    "videoId": "fAY9cgdn1DM",
+    "title": "Believers Are No Longer in Dominion to Sin",
+    "slug": "believers-no-longer-in-dominion-to-sin-june-2-2024",
+    "date": "2024-06-02",
+    "scripture": "Romans 6:14–20",
+    "scriptureBook": "Romans",
+    "scriptureQuote": "For sin shall not have dominion over you: for ye are not under the law, but under grace.",
+    "sermonStart": 1966,
+    "description": "Continuing his exposition of Romans 6, Dr. Gary Jackson teaches that believers are no longer under sin's dominion. God's grace enables Christians to serve Christ as their master, choose righteousness from the heart and yield themselves to holy living.",
+    "points": [
+      {
+        "heading": "Believers can have one Master",
+        "scripture": "Romans 6:16; John 8:44",
+        "explanation": "Paul contrasts serving sin with obedience unto righteousness. Jackson calls believers to honor Christ as their Master.",
+        "startSeconds": 2334
+      },
+      {
+        "heading": "Believers can choose righteousness",
+        "scripture": "Romans 6:17–18; Matthew 22:37",
+        "explanation": "Those freed from sin can choose to obey the Lord from the heart and give Him their wholehearted devotion.",
+        "startSeconds": 2909
+      },
+      {
+        "heading": "Believers can live holy lives",
+        "scripture": "Romans 6:19–20; Ephesians 1:4",
+        "explanation": "Yielding to righteousness rather than former sinful patterns leads to holy living. Jackson encourages believers to live for the Lord out of love for Him.",
+        "startSeconds": 3458
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Grace",
+      "Righteousness",
+      "Holiness",
+      "Christian Living"
+    ],
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor"
+  },
+  {
+    "videoId": "gerxwxoSeeo",
+    "title": "The New Jerusalem (Part II)",
+    "slug": "the-new-jerusalem-part-ii-may-29-2024",
+    "date": "2024-05-29",
+    "scripture": "Revelation 21:12–21",
+    "scriptureBook": "Revelation",
+    "scriptureQuote": "And the wall of the city had twelve foundations, and in them the names of the twelve apostles of the Lamb.",
+    "sermonStart": 1776,
+    "description": "In the second message on the New Jerusalem, Dr. Gary Jackson continues his study of Revelation 21, focusing on the city's great wall, twelve gates and precious foundations. He emphasizes the glory of God and the believer's hope of an eternal home, and invites listeners to trust Christ and be ready for His coming.",
+    "points": [
+      {
+        "heading": "The New Jerusalem will have a wall",
+        "scripture": "Revelation 21:12, 17–18",
+        "explanation": "Jackson describes the great wall of jasper and reflects on God's glory and the eternal nature of the heavenly city.",
+        "startSeconds": 2200
+      },
+      {
+        "heading": "The New Jerusalem will have gates",
+        "scripture": "Revelation 21:12–13, 21",
+        "explanation": "Its twelve pearl gates, angels and the names of the tribes of Israel illustrate the city described by John.",
+        "startSeconds": 2564
+      },
+      {
+        "heading": "The New Jerusalem will have foundations",
+        "scripture": "Revelation 21:14, 19–20; Hebrews 11:10",
+        "explanation": "The twelve foundations bear the names of the apostles and are adorned with precious stones. Jackson connects Abraham's hope for a city with foundations to the believer's eternal hope.",
+        "startSeconds": 3098
+      }
+    ],
+    "topics": [
+      "Revelation",
+      "New Jerusalem",
+      "Heaven",
+      "Prophecy",
+      "Eternal Life"
+    ],
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor"
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
