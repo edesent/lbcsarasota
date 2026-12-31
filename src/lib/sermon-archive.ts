@@ -3354,6 +3354,440 @@ export const sermonArchive: ArchivedSermon[] = [
       "Faith"
     ]
   },
+  {
+    "slug": "the-final-prophecies-of-daniel-may-13-2026",
+    "videoId": "RcItGytt1c0",
+    "title": "The Final Prophecies of Daniel",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 12:10–13",
+    "scriptureBook": "Daniel",
+    "date": "2026-05-13",
+    "sermonStart": 1535,
+    "description": "The concluding lesson in Daniel considers three final prophecies and the assurance that God will fulfill His promises.",
+    "points": [
+      {
+        "heading": "The final prophecy of purification",
+        "scripture": "Daniel 12:10",
+        "explanation": "The passage contrasts purification and understanding with wickedness and spiritual blindness.",
+        "startSeconds": 2020
+      },
+      {
+        "heading": "The final prophecy of a period of time",
+        "scripture": "Daniel 12:11–12",
+        "explanation": "The speaker examines the two periods of days in Daniel's closing vision.",
+        "startSeconds": 2586
+      },
+      {
+        "heading": "The final prophecy of a promise",
+        "scripture": "Daniel 12:13",
+        "explanation": "Daniel is assured of rest and a future inheritance; believers can trust God's promises.",
+        "startSeconds": 3198
+      }
+    ],
+    "topics": [
+      "Prophecy",
+      "Daniel",
+      "End Times",
+      "Faith"
+    ]
+  },
+  {
+    "slug": "daniels-final-thoughts-about-the-end-times-may-6-2026",
+    "videoId": "H-E_u1Elpng",
+    "title": "Daniel’s Final Thoughts About the End Times",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 12:4–9",
+    "scriptureBook": "Daniel",
+    "date": "2026-05-06",
+    "sermonStart": 1643,
+    "description": "This penultimate lesson in the Daniel series examines the closing vision, its timing and the importance of being ready for Christ’s return.",
+    "points": [
+      {
+        "heading": "The command concerning the vision",
+        "scripture": "Daniel 12:4",
+        "explanation": "Daniel is instructed to preserve the prophecy for the appointed time.",
+        "startSeconds": 2098
+      },
+      {
+        "heading": "The clarification concerning the vision",
+        "scripture": "Daniel 12:4",
+        "explanation": "The lesson explores increasing knowledge and the need to understand prophecy.",
+        "startSeconds": 2407
+      },
+      {
+        "heading": "The concluding question concerning the vision",
+        "scripture": "Daniel 12:5–7",
+        "explanation": "The question of how long the events will last is answered in the vision.",
+        "startSeconds": 2974
+      },
+      {
+        "heading": "The confusion concerning the vision",
+        "scripture": "Daniel 12:8–9",
+        "explanation": "Daniel does not understand everything, yet is told to go his way and trust what God has revealed.",
+        "startSeconds": 3502
+      }
+    ],
+    "topics": [
+      "Prophecy",
+      "Daniel",
+      "End Times"
+    ]
+  },
+  {
+    "slug": "becoming-spiritually-mature-may-3-2026",
+    "videoId": "omZ4yf-4iyU",
+    "title": "Becoming Spiritually Mature",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Hebrews 5:11–14",
+    "scriptureBook": "Hebrews",
+    "date": "2026-05-03",
+    "sermonStart": 2374,
+    "description": "In this passage, spiritual maturity is presented as a practical way to remain faithful until Christ returns.",
+    "points": [
+      {
+        "heading": "Explore the characteristics of spiritual immaturity",
+        "scripture": "Hebrews 5:11–12",
+        "explanation": "Dull hearing and a continued need for basic teaching reveal a lack of growth.",
+        "startSeconds": 3100
+      },
+      {
+        "heading": "Examine the causes of spiritual immaturity",
+        "scripture": "Hebrews 5:12–13",
+        "explanation": "An unskilled relationship to Scripture leaves believers dependent on spiritual milk.",
+        "startSeconds": 3581
+      },
+      {
+        "heading": "Employ the cure for spiritual immaturity",
+        "scripture": "Hebrews 5:14",
+        "explanation": "Maturity develops as believers exercise the truth of God's Word and learn discernment.",
+        "startSeconds": 4253
+      }
+    ],
+    "topics": [
+      "Spiritual Growth",
+      "Bible Study",
+      "Faithfulness"
+    ]
+  },
+  {
+    "slug": "little-is-much-when-god-is-in-it-april-29-2026",
+    "videoId": "zAXIyTesxnE",
+    "title": "Little Is Much When God Is in It",
+    "speaker": "Pastor Jeremy Coppock",
+    "speakerRole": "Guest Pastor",
+    "scripture": "John 12:1–9",
+    "scriptureBook": "John",
+    "date": "2026-04-29",
+    "sermonStart": 1638,
+    "description": "From Mary's act of devotion to Christ, Pastor Coppock teaches that God can use seemingly small people for meaningful ministry.",
+    "points": [
+      {
+        "heading": "Give expensively",
+        "scripture": "John 12:3–5",
+        "explanation": "Mary's costly gift illustrates devotion willing to sacrifice.",
+        "startSeconds": 1946
+      },
+      {
+        "heading": "Give individually",
+        "scripture": "John 12:3",
+        "explanation": "Serve as the person God made you to be rather than trying to imitate someone else.",
+        "startSeconds": 2453
+      },
+      {
+        "heading": "Give comprehensively",
+        "scripture": "John 12:3",
+        "explanation": "Mary's gift filled the house with fragrance, illustrating service that affects others.",
+        "startSeconds": 2774
+      }
+    ],
+    "topics": [
+      "Serving God",
+      "Sacrifice",
+      "Christian Living"
+    ]
+  },
+  {
+    "slug": "it-is-time-to-sound-the-alarm-april-26-2026",
+    "videoId": "MwBMeEW2dY4",
+    "title": "It Is Time to Sound the Alarm",
+    "speaker": "Lou Rossi",
+    "speakerRole": "Guest Evangelist",
+    "scripture": "Joel 2:1–2",
+    "scriptureBook": "Joel",
+    "date": "2026-04-26",
+    "sermonStart": 3494,
+    "description": "An appeal to Christians to respond to the urgency of the gospel with faithful witness rather than retreat.",
+    "points": [
+      {
+        "heading": "Sound the fire alarm",
+        "scripture": "Joel 2:1–2; Revelation 20:15",
+        "explanation": "Warn people of judgment and point them toward salvation in Christ.",
+        "startSeconds": 4353
+      },
+      {
+        "heading": "Sound the flesh alarm",
+        "scripture": "2 Timothy 3:1–5",
+        "explanation": "Recognize self-centeredness and the need for faithful testimony.",
+        "startSeconds": 4442
+      },
+      {
+        "heading": "Sound the family alarm",
+        "scripture": "Joel 2:1",
+        "explanation": "The message urges believers to take the spiritual responsibilities of family life seriously.",
+        "startSeconds": 4664
+      },
+      {
+        "heading": "Sound the faith alarm",
+        "scripture": "1 Timothy 4:1; Luke 18:8",
+        "explanation": "A brief warning against departing from the faith and a call to remain faithful.",
+        "startSeconds": 4937
+      },
+      {
+        "heading": "Sound the future alarm",
+        "scripture": "Joel 2",
+        "explanation": "Joel's prophetic message points ahead to the day of the Lord and the hope of salvation.",
+        "startSeconds": 4989
+      }
+    ],
+    "topics": [
+      "Evangelism",
+      "Faithfulness",
+      "Prophecy",
+      "Christian Living"
+    ]
+  },
+  {
+    "slug": "bring-them-to-jesus-april-22-2026",
+    "videoId": "6zy5_KKKTwU",
+    "title": "Bring Them to Jesus",
+    "speaker": "George Zarris",
+    "speakerRole": "Missionary",
+    "scripture": "John 1:35–42; 6:1–9; 12:20–22",
+    "scriptureBook": "John",
+    "date": "2026-04-22",
+    "sermonStart": 1912,
+    "description": "Using Andrew's example in the Gospel of John, missionary George Zarris encourages Christians to share Christ with those around them.",
+    "points": [
+      {
+        "heading": "Bring your family to Jesus",
+        "scripture": "John 1:40–42",
+        "explanation": "Andrew's first response to meeting Christ was to tell his brother Simon Peter.",
+        "startSeconds": 2524
+      },
+      {
+        "heading": "Bring your friends to Jesus",
+        "scripture": "John 6:1–9",
+        "explanation": "Andrew brings the boy with the loaves and fish, illustrating the value of bringing others to Christ.",
+        "startSeconds": 2780
+      },
+      {
+        "heading": "Bring those who want to see Jesus",
+        "scripture": "John 12:20–22",
+        "explanation": "Philip and Andrew help those who are seeking the Lord; believers can do the same.",
+        "startSeconds": 3512
+      }
+    ],
+    "topics": [
+      "Evangelism",
+      "Soulwinning",
+      "Missions"
+    ]
+  },
+  {
+    "slug": "the-calling-of-the-apostles-april-15-2026",
+    "videoId": "zrZ0mOvNMZE",
+    "title": "The Calling of the Apostles",
+    "speaker": "George Zarris",
+    "speakerRole": "Missionary",
+    "scripture": "John 1:35–51",
+    "scriptureBook": "John",
+    "date": "2026-04-15",
+    "sermonStart": 1817,
+    "description": "This study follows the early disciples' encounters with Jesus and encourages believers to respond to His call and introduce others to Him.",
+    "points": [
+      {
+        "heading": "Follow the Lamb of God",
+        "scripture": "John 1:35–40",
+        "explanation": "John directs his disciples toward Christ, and they follow Him.",
+        "startSeconds": 2066
+      },
+      {
+        "heading": "Bring others to Jesus",
+        "scripture": "John 1:40–42",
+        "explanation": "Andrew tells Simon Peter about the Messiah and brings him to Christ.",
+        "startSeconds": 2469
+      },
+      {
+        "heading": "Respond to Christ’s call",
+        "scripture": "John 1:43–51",
+        "explanation": "Philip follows Jesus and invites Nathanael to come and see.",
+        "startSeconds": 2781
+      }
+    ],
+    "topics": [
+      "Discipleship",
+      "Evangelism",
+      "Jesus Christ"
+    ]
+  },
+  {
+    "slug": "oh-how-love-i-thy-law-april-12-2026",
+    "videoId": "mlC5za75N1Y",
+    "title": "Oh, How Love I Thy Law",
+    "speaker": "Dr. Don Strange",
+    "speakerRole": "Guest Evangelist",
+    "scripture": "Psalm 119:97–104",
+    "scriptureBook": "Psalms",
+    "date": "2026-04-12",
+    "sermonStart": 2460,
+    "description": "Dr. Strange urges listeners to rediscover their love and awe for Scripture, exploring how biblical truth shapes wisdom, conduct and delight in the Lord.",
+    "points": [
+      {
+        "heading": "Love and meditate on God's Word",
+        "scripture": "Psalm 119:97",
+        "explanation": "The message encourages daily meditation and prayerful understanding of Scripture.",
+        "startSeconds": 3478
+      },
+      {
+        "heading": "Receive wisdom from the Word",
+        "scripture": "Psalm 119:98–100",
+        "explanation": "Scripture gives wisdom and understanding beyond human knowledge alone.",
+        "startSeconds": 4111
+      },
+      {
+        "heading": "Let Scripture shape your walk",
+        "scripture": "Psalm 119:101–104",
+        "explanation": "God's Word directs conduct, cultivates delight in truth and helps believers reject false ways.",
+        "startSeconds": 4545
+      }
+    ],
+    "topics": [
+      "Word of God",
+      "Bible Study",
+      "Spiritual Growth"
+    ]
+  },
+  {
+    "slug": "daniel-faithful-in-a-foreign-land-april-8-2026",
+    "videoId": "7RJjF4wsY5Y",
+    "title": "Daniel: Faithful in a Foreign Land",
+    "speaker": "George Zarris",
+    "speakerRole": "Missionary",
+    "scripture": "Daniel 1:1–21",
+    "scriptureBook": "Daniel",
+    "date": "2026-04-08",
+    "sermonStart": 1474,
+    "description": "A verse-by-verse study of Daniel's early life in Babylon shows how he maintained conviction, treated authorities graciously and served God faithfully.",
+    "points": [
+      {
+        "heading": "Daniel faces a new culture",
+        "scripture": "Daniel 1:1–7",
+        "explanation": "Captivity brought new training, names and customs, but Daniel retained his identity before God.",
+        "startSeconds": 1638
+      },
+      {
+        "heading": "Daniel purposes in his heart",
+        "scripture": "Daniel 1:8–9",
+        "explanation": "Daniel resolves not to defile himself and makes a respectful request.",
+        "startSeconds": 2092
+      },
+      {
+        "heading": "Daniel responds graciously to authority",
+        "scripture": "Daniel 1:10–16",
+        "explanation": "His conduct shows how conviction and graciousness can coexist.",
+        "startSeconds": 2396
+      },
+      {
+        "heading": "God gives wisdom and understanding",
+        "scripture": "Daniel 1:17–21",
+        "explanation": "God equips the four young men for service and Daniel continues faithfully.",
+        "startSeconds": 2968
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Faithfulness",
+      "Character"
+    ]
+  },
+  {
+    "slug": "we-are-on-the-winning-side-april-1-2026",
+    "videoId": "XYMcL5gp7gc",
+    "title": "We Are on the Winning Side",
+    "speaker": "George Zarris",
+    "speakerRole": "Missionary",
+    "scripture": "Psalm 2:1–12",
+    "scriptureBook": "Psalms",
+    "date": "2026-04-01",
+    "sermonStart": 1531,
+    "description": "Psalm 2 offers encouragement amid troubling world news by declaring Christ's sovereign rule and the blessing of trusting Him.",
+    "points": [
+      {
+        "heading": "The nations rebel",
+        "scripture": "Psalm 2:1–3",
+        "explanation": "Human powers oppose God, but their rebellion cannot overturn His rule.",
+        "startSeconds": 1924
+      },
+      {
+        "heading": "The Lord reigns",
+        "scripture": "Psalm 2:4–9",
+        "explanation": "God establishes His King, whose authority is greater than any earthly power.",
+        "startSeconds": 2346
+      },
+      {
+        "heading": "Serve and trust the Lord",
+        "scripture": "Psalm 2:10–12",
+        "explanation": "The psalm calls rulers and individuals to wisdom, reverence and faith in the Son.",
+        "startSeconds": 2577
+      }
+    ],
+    "topics": [
+      "Hope",
+      "Jesus Christ",
+      "Faith"
+    ]
+  },
+  {
+    "slug": "three-palms-at-gethsemane-march-29-2026",
+    "videoId": "urqhpc8uWJQ",
+    "title": "Three Palms at Gethsemane",
+    "speaker": "Dave Smith",
+    "speakerRole": "Guest Evangelist",
+    "scripture": "Matthew 21:7–11; 26:36–50",
+    "scriptureBook": "Matthew",
+    "date": "2026-03-29",
+    "sermonStart": 2393,
+    "description": "This Palm Sunday message uses three symbolic palms to contrast the Savior's victory through sacrifice, the disciples' response and Judas's betrayal.",
+    "points": [
+      {
+        "heading": "The palm of the Savior",
+        "scripture": "Matthew 26:36–46",
+        "explanation": "Christ's sorrow in Gethsemane and sacrifice at Calvary lead to victory through His resurrection.",
+        "startSeconds": 3231
+      },
+      {
+        "heading": "The palm of the servants",
+        "scripture": "Matthew 26:36–46",
+        "explanation": "The disciples who sat and slept illustrate the danger of spiritual inattention.",
+        "startSeconds": 4398
+      },
+      {
+        "heading": "The palm of Judas",
+        "scripture": "Matthew 26:47–50",
+        "explanation": "Judas's outward association with Jesus contrasts with genuine faith and devotion.",
+        "startSeconds": 4897
+      }
+    ],
+    "topics": [
+      "Palm Sunday",
+      "Gethsemane",
+      "Easter",
+      "Jesus Christ"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
