@@ -2052,6 +2052,347 @@ export const sermonArchive: ArchivedSermon[] = [
       "Gospel"
     ]
   },
+  {
+    "slug": "the-destructive-power-of-the-tongue-august-26-2026",
+    "videoId": "h9jrNLgE8bo",
+    "title": "The Destructive Power of the Tongue",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "James 3:5–8",
+    "scriptureBook": "James",
+    "date": "2026-08-26",
+    "sermonStart": 1631,
+    "description": "Pastor Anthony Aiken explains how words can destroy far more quickly than they build. James compares the tongue to fire, untamed animals and deadly poison, showing why believers need God's help to govern their speech.",
+    "points": [
+      {
+        "heading": "The power of fire.",
+        "scripture": "James 3:5–6",
+        "explanation": "A careless word can spread harm far beyond its original setting; use speech with the respect and caution fire demands.",
+        "startSeconds": 1876
+      },
+      {
+        "heading": "The passion of brute beasts.",
+        "scripture": "James 3:7–8",
+        "explanation": "Human beings can train powerful animals but cannot master the tongue by human effort alone.",
+        "startSeconds": 2304
+      },
+      {
+        "heading": "The poison of the tongue.",
+        "scripture": "James 3:8",
+        "explanation": "Words may cause lasting spiritual and relational damage; consider what you say and why.",
+        "startSeconds": 3054
+      }
+    ],
+    "topics": [
+      "Speech",
+      "Wisdom",
+      "Christian living"
+    ]
+  },
+  {
+    "slug": "how-to-live-debt-free-august-23-2026",
+    "videoId": "NW5HeIKnpDQ",
+    "title": "How to Live Debt Free",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Matthew 6:12, 14–15",
+    "scriptureBook": "Matthew",
+    "date": "2026-08-23",
+    "sermonStart": 2217,
+    "description": "Using the Lord's Prayer, Pastor Anthony Aiken distinguishes financial debt from the spiritual and relational debts that burden people. He urges believers to see their own need of forgiveness and extend the grace they receive to others.",
+    "points": [
+      {
+        "heading": "Evaluate your great problem.",
+        "scripture": "Matthew 6:12; Romans 3:23",
+        "explanation": "Before focusing on the wrongs others have committed, recognize your own sin and indebtedness to God.",
+        "startSeconds": 2685
+      },
+      {
+        "heading": "Seek God's pardon.",
+        "scripture": "Matthew 6:12",
+        "explanation": "Christ provides forgiveness for sin; turn to Him rather than trying to pay the debt yourself.",
+        "startSeconds": 3165
+      },
+      {
+        "heading": "Extend grace to people.",
+        "scripture": "Matthew 6:12, 14–15",
+        "explanation": "Forgive those who have wronged you rather than remaining in bondage to resentment.",
+        "startSeconds": 3910
+      }
+    ],
+    "topics": [
+      "Forgiveness",
+      "Prayer",
+      "Grace",
+      "Relationships"
+    ]
+  },
+  {
+    "slug": "using-what-youve-got-august-23-2026",
+    "videoId": "klhgCbBeCK4",
+    "title": "Using What You've Got",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Judges 3:7–31",
+    "scriptureBook": "Judges",
+    "date": "2026-08-23",
+    "sermonStart": 241,
+    "description": "In this Bible study, Pastor Anthony Aiken examines Othniel, Ehud and Shamgar to challenge Christians to serve with the resources and abilities God has given them instead of offering excuses.",
+    "points": [
+      {
+        "heading": "A man with the ultimate might.",
+        "scripture": "Judges 3:7–11",
+        "explanation": "Othniel illustrates that the decisive resource for God's work is the Lord's enabling power.",
+        "startSeconds": 542
+      },
+      {
+        "heading": "A man with a unique method.",
+        "scripture": "Judges 3:12–30",
+        "explanation": "Ehud's distinctive abilities remind believers that God can use the particular gifts each person brings.",
+        "startSeconds": 1393
+      },
+      {
+        "heading": "A man with an unusual material.",
+        "scripture": "Judges 3:31",
+        "explanation": "Shamgar used what was available to him, demonstrating that ordinary resources can be useful in God's service.",
+        "startSeconds": 2092
+      }
+    ],
+    "topics": [
+      "Service",
+      "Spiritual gifts",
+      "Judges",
+      "Sunday school"
+    ]
+  },
+  {
+    "slug": "a-warning-label-for-the-tongue-august-19-2026",
+    "videoId": "vELj4RwRo-w",
+    "title": "A Warning Label for the Tongue",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "James 3:1–4",
+    "scriptureBook": "James",
+    "date": "2026-08-19",
+    "sermonStart": 2138,
+    "description": "Continuing the study of James, Pastor Anthony Aiken considers the responsibilities attached to teaching and speaking. From the examples of a bit and a ship's rudder, he shows how small words can exert great influence.",
+    "points": [
+      {
+        "heading": "A warning about position.",
+        "scripture": "James 3:1",
+        "explanation": "Those who teach or influence others must take the responsibility of their words seriously.",
+        "startSeconds": 2323
+      },
+      {
+        "heading": "A warning about passion.",
+        "scripture": "James 3:2–3",
+        "explanation": "Control emotional reactions rather than letting the tongue direct the rest of one's conduct.",
+        "startSeconds": 2992
+      },
+      {
+        "heading": "A warning about pressure.",
+        "scripture": "James 3:4",
+        "explanation": "Even in difficult circumstances, words can steer people toward or away from godly responses.",
+        "startSeconds": 3620
+      }
+    ],
+    "topics": [
+      "Speech",
+      "Wisdom",
+      "Leadership",
+      "James"
+    ]
+  },
+  {
+    "slug": "first-samuel-saul-and-the-early-life-of-david-august-16-2026",
+    "videoId": "e0rhtVJtaMs",
+    "title": "First Samuel: Saul and the Early Life of David",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Pastor Emeritus",
+    "scripture": "1 Samuel 8–31",
+    "scriptureBook": "1 Samuel",
+    "date": "2026-08-16",
+    "sermonStart": 301,
+    "description": "In the second installment of his First Samuel survey, Dr. Gary Jackson traces Israel's first king, Saul, and the rise of David, contrasting disobedience and jealousy with a willingness to be used by God.",
+    "points": [
+      {
+        "heading": "Saul is chosen as Israel's first king.",
+        "scripture": "1 Samuel 8–10",
+        "explanation": "Israel demands a king and Saul is selected and anointed.",
+        "startSeconds": 447
+      },
+      {
+        "heading": "Saul's disobedience and downfall.",
+        "scripture": "1 Samuel 13; 15; 18–19",
+        "explanation": "Saul's early promise gives way to disobedience, rejection and jealousy of David.",
+        "startSeconds": 1053
+      },
+      {
+        "heading": "The early life of David.",
+        "scripture": "1 Samuel 16–31",
+        "explanation": "God raises David up amid opposition; his early years show the importance of a heart yielded to God.",
+        "startSeconds": 1631
+      }
+    ],
+    "topics": [
+      "Sunday school",
+      "Bible survey",
+      "David",
+      "Obedience"
+    ]
+  },
+  {
+    "slug": "christians-can-overcome-bitterness-august-12-2026",
+    "videoId": "_kMpgw3oc_Y",
+    "title": "Christians Can Overcome Bitterness",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Pastor Emeritus",
+    "scripture": "Hebrews 12:15–17",
+    "scriptureBook": "Hebrews",
+    "date": "2026-08-12",
+    "sermonStart": 1896,
+    "description": "Dr. Gary Jackson teaches that bitterness can take root unnoticed and harm both the individual and others. Hebrews 12 provides a warning and a biblical remedy through repentance and forgiveness.",
+    "points": [
+      {
+        "heading": "The root of bitterness.",
+        "scripture": "Hebrews 12:15",
+        "explanation": "Recognize and address bitterness before it grows and affects the people around you.",
+        "startSeconds": 2222
+      },
+      {
+        "heading": "The result of bitterness.",
+        "scripture": "Hebrews 12:15–16",
+        "explanation": "Bitterness defiles others and can cause choices that sacrifice spiritual blessings.",
+        "startSeconds": 2769
+      },
+      {
+        "heading": "The remedy for bitterness.",
+        "scripture": "Hebrews 12:17; Matthew 6:15",
+        "explanation": "Repent and forgive rather than allowing resentment to harden into a destructive pattern.",
+        "startSeconds": 3090
+      }
+    ],
+    "topics": [
+      "Forgiveness",
+      "Bitterness",
+      "Christian living",
+      "Relationships"
+    ]
+  },
+  {
+    "slug": "first-samuel-the-life-and-ministry-of-samuel-august-9-2026",
+    "videoId": "G8s_bI9d_do",
+    "title": "First Samuel: The Life and Ministry of Samuel",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Pastor Emeritus",
+    "scripture": "1 Samuel 1–7",
+    "scriptureBook": "1 Samuel",
+    "date": "2026-08-09",
+    "sermonStart": 433,
+    "description": "Beginning a survey of First Samuel, Dr. Gary Jackson examines Samuel's early life, service in the tabernacle and ministry of leading Israel to return to the Lord.",
+    "points": [
+      {
+        "heading": "Samuel was prayed for by his mother.",
+        "scripture": "1 Samuel 1",
+        "explanation": "Hannah's faith and prayer are foundational to Samuel's dedication to God.",
+        "startSeconds": 806
+      },
+      {
+        "heading": "Samuel was raised up in the tabernacle.",
+        "scripture": "1 Samuel 2–4",
+        "explanation": "Samuel learns to serve and hear God's voice even as Israel faces spiritual failure.",
+        "startSeconds": 1067
+      },
+      {
+        "heading": "Samuel brings revival to Israel.",
+        "scripture": "1 Samuel 7:3–13",
+        "explanation": "Samuel calls Israel to put away idols and return to wholehearted worship of the Lord.",
+        "startSeconds": 1714
+      }
+    ],
+    "topics": [
+      "Bible survey",
+      "Sunday school",
+      "Prayer",
+      "Revival"
+    ]
+  },
+  {
+    "slug": "no-spare-parts-august-5-2026",
+    "videoId": "dobLfpyNCF0",
+    "title": "No Spare Parts",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "1 Corinthians 12:4–27",
+    "scriptureBook": "1 Corinthians",
+    "date": "2026-08-05",
+    "sermonStart": 2134,
+    "description": "Pastor Anthony Aiken explains that every believer has a meaningful place in the church. Through Paul's illustration of the body of Christ, he challenges members to submit to the Lord, cooperate and appreciate one another.",
+    "points": [
+      {
+        "heading": "A body of unity.",
+        "scripture": "1 Corinthians 12:4–13; Colossians 1:18",
+        "explanation": "Different members belong to one body under Christ and must submit to His leadership.",
+        "startSeconds": 2464
+      },
+      {
+        "heading": "A body of diversity.",
+        "scripture": "1 Corinthians 12:4–12",
+        "explanation": "Different gifts and abilities are intended to work together rather than compete.",
+        "startSeconds": 3345
+      },
+      {
+        "heading": "A body of necessity.",
+        "scripture": "1 Corinthians 12:14–27",
+        "explanation": "Every member matters and needs the other members; appreciate those who serve differently.",
+        "startSeconds": 3988
+      }
+    ],
+    "topics": [
+      "Church",
+      "Spiritual gifts",
+      "Unity",
+      "Service"
+    ]
+  },
+  {
+    "slug": "having-your-strength-renewed-august-2-2026",
+    "videoId": "u7c1V-16Un4",
+    "title": "Having Your Strength Renewed",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Isaiah 40:28–31",
+    "scriptureBook": "Isaiah",
+    "date": "2026-08-02",
+    "sermonStart": 2390,
+    "description": "Pastor Anthony Aiken offers biblical help for feeling overwhelmed by stress, circumstances and responsibilities. Isaiah 40 points believers to God's inexhaustible strength and teaches them to depend on His provision while waiting on Him.",
+    "points": [
+      {
+        "heading": "Remember His strength.",
+        "scripture": "Isaiah 40:28",
+        "explanation": "Recall God's limitless power and wisdom when your own circumstances feel overwhelming.",
+        "startSeconds": 2618
+      },
+      {
+        "heading": "Receive His supply.",
+        "scripture": "Isaiah 40:29–30; 2 Corinthians 12:9",
+        "explanation": "God gives strength to the weak; surrender self-reliance and trust Him to supply what is needed.",
+        "startSeconds": 3617
+      },
+      {
+        "heading": "Wait upon the Lord.",
+        "scripture": "Isaiah 40:31",
+        "explanation": "Waiting is active dependence on God, attentively following His leadership and serving as He directs.",
+        "startSeconds": 4433
+      }
+    ],
+    "topics": [
+      "Faith",
+      "Strength",
+      "Encouragement",
+      "Stress"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
