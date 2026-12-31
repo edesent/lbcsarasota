@@ -189,6 +189,48 @@ export const sermonArchive: ArchivedSermon[] = [
       "Salvation"
     ]
   },
+  {
+    "slug": "its-the-thought-that-counts-december-2-2026",
+    "videoId": "2ajOgqamgGY",
+    "title": "It’s the Thought That Counts",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Matthew 1:19–20; Matthew 2:3–4; Luke 1:29; 2:19",
+    "scriptureBook": "Matthew",
+    "date": "2026-12-02",
+    "duration": "PT1H7S",
+    "sermonStart": 1349,
+    "description": "What occupies your thoughts at Christmas? Pastor Anthony Aiken compares Joseph, Herod and Mary in the Christmas account. He encourages believers to surrender their plans to God, acknowledge Christ as King and take time to meditate on the familiar truths of Scripture.",
+    "points": [
+      {
+        "heading": "The preoccupied mind of Joseph.",
+        "scripture": "Matthew 1:19–20",
+        "explanation": "Joseph had plans for the situation before him, but God had a greater plan. In the busyness of Christmas, surrender your own plans to the Lord rather than letting them consume your thoughts.",
+        "startSeconds": 1535
+      },
+      {
+        "heading": "The perturbed mind of Herod.",
+        "scripture": "Matthew 2:3–4",
+        "explanation": "Herod was troubled by the news of a new King because he feared losing his own authority. Instead of resisting Christ’s rule, acknowledge Him as Lord and King of every part of life.",
+        "startSeconds": 2182
+      },
+      {
+        "heading": "The pondering mind of Mary.",
+        "scripture": "Luke 1:29; Luke 2:19",
+        "explanation": "Mary kept and considered what God was doing. Make room to reflect on God's Word during Christmas, allowing familiar truths to become new in your heart through meditation and application.",
+        "startSeconds": 2699
+      }
+    ],
+    "topics": [
+      "Christmas",
+      "Joseph",
+      "Herod",
+      "Mary",
+      "Surrender",
+      "Biblical meditation",
+      "Christian living"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
