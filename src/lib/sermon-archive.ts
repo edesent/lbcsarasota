@@ -6814,6 +6814,281 @@ export const sermonArchive: ArchivedSermon[] = [
       "Encouragement"
     ]
   },
+  {
+    "slug": "if-christ-be-in-you-the-holy-spirit-is-at-work-in-you-august-18-2024",
+    "videoId": "yf64nj1bSN0",
+    "title": "If Christ Be in You, the Holy Spirit Is at Work in You",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 8:9–11",
+    "scriptureBook": "Romans",
+    "date": "2024-08-18",
+    "sermonStart": 2598,
+    "description": "Dr. Gary Jackson explains how the Holy Spirit works in every Christian. From Romans 8 he teaches the Spirit's indwelling presence, the gift of eternal life, and the promise of resurrection for those in Christ.",
+    "points": [
+      {
+        "heading": "The Holy Spirit dwells in you",
+        "scripture": "Romans 8:9",
+        "explanation": "The indwelling Spirit identifies those who belong to Christ; His presence begins at salvation.",
+        "startSeconds": 3065
+      },
+      {
+        "heading": "The Holy Spirit gives eternal life to you",
+        "scripture": "Romans 8:10",
+        "explanation": "Although the body is subject to death because of sin, spiritual life and righteousness are found in Christ.",
+        "startSeconds": 3450
+      },
+      {
+        "heading": "The Holy Spirit will raise you",
+        "scripture": "Romans 8:11",
+        "explanation": "The same Spirit who raised Jesus from the dead will raise believers and bring life to their mortal bodies.",
+        "startSeconds": 4669
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Holy Spirit",
+      "Eternal Life",
+      "Resurrection",
+      "Assurance"
+    ]
+  },
+  {
+    "slug": "the-last-messages-of-the-bible-part-iv-the-promises-august-14-2024",
+    "videoId": "oOBp_G1ZQ_o",
+    "title": "The Last Messages of the Bible (Part IV): The Promises",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Revelation 22:14–16",
+    "scriptureBook": "Revelation",
+    "date": "2024-08-14",
+    "sermonStart": 1878,
+    "description": "In the fourth message on Revelation's closing words, Dr. Gary Jackson explains God's promises of blessing, judgment, and the authenticity of His Word. He emphasizes the certainty of Christ's testimony and the importance of being ready for His return.",
+    "points": [
+      {
+        "heading": "The promise of blessing",
+        "scripture": "Revelation 22:14",
+        "explanation": "The right to the tree of life and entrance into the New Jerusalem are blessings promised to believers; obey God's Word.",
+        "startSeconds": 2067
+      },
+      {
+        "heading": "The promise of judgment",
+        "scripture": "Revelation 22:15",
+        "explanation": "Those without Christ face judgment, making the need to respond to His message urgent.",
+        "startSeconds": 2715
+      },
+      {
+        "heading": "The promise of authenticity",
+        "scripture": "Revelation 22:16",
+        "explanation": "Jesus attests the truth of Revelation and declares Himself the Root and Offspring of David and the bright Morning Star.",
+        "startSeconds": 3226
+      }
+    ],
+    "topics": [
+      "Revelation",
+      "Promises",
+      "Judgment",
+      "Scripture",
+      "Return of Christ"
+    ]
+  },
+  {
+    "slug": "the-kingdom-united-august-11-2024",
+    "videoId": "9lMyuILLTNI",
+    "title": "The Kingdom United",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "1 Samuel 9:1–2; 13:14; 2 Samuel 5; 1 Kings 1; 11",
+    "scriptureBook": "1 Samuel",
+    "date": "2024-08-11",
+    "sermonStart": 1166,
+    "description": "Dr. Gary Jackson surveys Israel's united kingdom in the Stepping Through the Scriptures series. The lives of Saul, David and Solomon reveal how even gifted leaders can fail when they yield to temptation, and how sin can affect families and an entire nation.",
+    "points": [
+      {
+        "heading": "Saul: the rejected king",
+        "scripture": "1 Samuel 9:1–2; 15:22",
+        "explanation": "Israel chose a king, but Saul's disobedience cost him the Lord's approval of his kingship.",
+        "startSeconds": 1593
+      },
+      {
+        "heading": "David: the valiant king",
+        "scripture": "1 Samuel 13:14; 2 Samuel 5; 11",
+        "explanation": "Though David was a man after God's heart and a courageous leader, his personal sin brought consequences to his family and nation.",
+        "startSeconds": 2224
+      },
+      {
+        "heading": "Solomon: the wise king",
+        "scripture": "1 Kings 1; 3; 11",
+        "explanation": "Solomon received wisdom and great prosperity, but his heart turned away when he did not guard his relationship with God.",
+        "startSeconds": 2971
+      }
+    ],
+    "topics": [
+      "Old Testament Survey",
+      "Israel",
+      "Saul",
+      "David",
+      "Solomon",
+      "Temptation"
+    ]
+  },
+  {
+    "slug": "the-holy-spirit-will-give-you-a-spiritual-mind-august-11-2024",
+    "videoId": "DMsq5yIqw8A",
+    "title": "The Holy Spirit Will Give You a Spiritual Mind",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 8:5–8",
+    "scriptureBook": "Romans",
+    "date": "2024-08-11",
+    "sermonStart": 2546,
+    "description": "Dr. Gary Jackson contrasts a fleshly mind with the spiritual mind God gives believers. He explains that a spiritual mind focuses on spiritual things, brings peace, and pleases God, encouraging Christians to seek the Spirit's direction in how they think and live.",
+    "points": [
+      {
+        "heading": "A spiritual mind focuses on spiritual things",
+        "scripture": "Romans 8:5",
+        "explanation": "Focus on spiritual character and fruit, Christ's mission, knowing God, becoming like Christ and bringing thoughts into obedience to Him.",
+        "startSeconds": 2919
+      },
+      {
+        "heading": "A spiritual mind brings peace",
+        "scripture": "Romans 8:6",
+        "explanation": "The Spirit's influence leads to life and peace, in contrast to a mind dominated by worldly priorities.",
+        "startSeconds": 3628
+      },
+      {
+        "heading": "A spiritual mind pleases God",
+        "scripture": "Romans 8:7–8",
+        "explanation": "A fleshly mind resists God, but a mind yielded to the Spirit can please Him.",
+        "startSeconds": 4314
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Holy Spirit",
+      "Spiritual Growth",
+      "Peace",
+      "Christian Life"
+    ]
+  },
+  {
+    "slug": "the-last-messages-of-the-bible-part-iii-the-warning-july-31-2024",
+    "videoId": "Ndbm48Rd_vg",
+    "title": "The Last Messages of the Bible (Part III): The Warning",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Revelation 22:12–13",
+    "scriptureBook": "Revelation",
+    "date": "2024-07-31",
+    "sermonStart": 1508,
+    "description": "In Revelation 22, Dr. Gary Jackson teaches the final warning of Scripture: Christ will return, believers will be rewarded according to their works, and God will keep His promise. Christians are urged to be prepared and faithful in their service.",
+    "points": [
+      {
+        "heading": "Christ is coming",
+        "scripture": "Revelation 22:12",
+        "explanation": "Jesus Himself promises to come quickly; believers should live ready for His return.",
+        "startSeconds": 1736
+      },
+      {
+        "heading": "Believers will be rewarded when Christ returns",
+        "scripture": "Revelation 22:12",
+        "explanation": "Christ promises to reward according to each person's work, motivating believers to remain busy serving Him.",
+        "startSeconds": 2077
+      },
+      {
+        "heading": "God will keep His promise",
+        "scripture": "Revelation 22:13",
+        "explanation": "The eternal Alpha and Omega is trustworthy; His promised return is certain even though the timing is unknown.",
+        "startSeconds": 2702
+      }
+    ],
+    "topics": [
+      "Revelation",
+      "Return of Christ",
+      "Rewards",
+      "Faithfulness",
+      "Promises"
+    ]
+  },
+  {
+    "slug": "the-rule-of-the-judges-july-28-2024",
+    "videoId": "Pyk2yjLKij4",
+    "title": "The Rule of the Judges",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Judges 21:25; 2:8, 16",
+    "scriptureBook": "Judges",
+    "date": "2024-07-28",
+    "sermonStart": 805,
+    "description": "Dr. Gary Jackson continues the Stepping Through the Scriptures survey by tracing Israel's repeated cycle of sin, judgment, repentance and deliverance under the judges. He applies the historical account to the need for godly leadership and willing submission to biblical authority.",
+    "points": [
+      {
+        "heading": "The historical context",
+        "scripture": "Judges 2:8, 16; 21:25",
+        "explanation": "After Joshua's death, God raised up judges to deliver Israel repeatedly, yet the people returned to sin when leadership was absent.",
+        "startSeconds": 1083
+      },
+      {
+        "heading": "The place of leadership",
+        "scripture": "Romans 13:1–7; Ephesians 5:22–29; 6:1–9; Hebrews 13:7, 17",
+        "explanation": "God ordains leadership in the home, church and government; leaders should shepherd and serve rather than act as dictators.",
+        "startSeconds": 3053
+      },
+      {
+        "heading": "The place of submission",
+        "scripture": "Judges 21:25; 1 Samuel 3:13",
+        "explanation": "The absence of willing followers and failure to exercise godly responsibility lead to disorder, as illustrated by Eli's household.",
+        "startSeconds": 3359
+      }
+    ],
+    "topics": [
+      "Judges",
+      "Old Testament Survey",
+      "Leadership",
+      "Submission",
+      "Repentance"
+    ]
+  },
+  {
+    "slug": "the-believer-has-freedom-from-sin-july-28-2024",
+    "videoId": "Lnp6M5OPJfw",
+    "title": "The Believer Has Freedom from Sin",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 8:1–4",
+    "scriptureBook": "Romans",
+    "date": "2024-07-28",
+    "sermonStart": 2001,
+    "description": "Dr. Gary Jackson explains the freedom from sin available to every believer in Jesus Christ. Romans 8 reveals freedom from condemnation, control and continuance of sin through Christ's atoning work and the indwelling Holy Spirit.",
+    "points": [
+      {
+        "heading": "The believer is freed from the condemnation of sin",
+        "scripture": "Romans 8:1",
+        "explanation": "Those who are in Christ are no longer condemned; their salvation rests on His atonement and preserving grace.",
+        "startSeconds": 2289
+      },
+      {
+        "heading": "The believer is freed from the control of sin",
+        "scripture": "Romans 8:2",
+        "explanation": "The law of the Spirit of life in Christ frees the believer from sin's controlling power.",
+        "startSeconds": 2811
+      },
+      {
+        "heading": "The believer is freed from the continuance of sin",
+        "scripture": "Romans 8:3–4",
+        "explanation": "The law reveals sin but cannot save. Christ accomplished salvation, and the Holy Spirit enables righteous living.",
+        "startSeconds": 3431
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Sin",
+      "Salvation",
+      "Assurance",
+      "Holy Spirit",
+      "Christian Life"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
