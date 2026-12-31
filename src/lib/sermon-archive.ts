@@ -2836,6 +2836,524 @@ export const sermonArchive: ArchivedSermon[] = [
       "Sermon on the Mount"
     ]
   },
+  {
+    "slug": "the-believer-who-stays-focused-on-his-purpose-will-be-rewarded-part-2-june-28-2026",
+    "videoId": "qlBSH56SjMQ",
+    "title": "The Believer Who Stays Focused on His Purpose Will Be Rewarded (Part 2)",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Hebrews 6:9–12, 18–20",
+    "scriptureBook": "Hebrews",
+    "date": "2026-06-28",
+    "sermonStart": 2395,
+    "description": "Dr. Gary Jackson continues his Hebrews series with three ways believers can remain focused on God's purpose and persevere until Christ returns: doing God's will, trusting His promises and making Christ their anchor.",
+    "points": [
+      {
+        "heading": "Doing God's will.",
+        "scripture": "Hebrews 6:12",
+        "explanation": "Be diligent rather than slothful, following the example of those who inherit God's promises through faith and patience.",
+        "startSeconds": 3165
+      },
+      {
+        "heading": "Continuing in God's promises.",
+        "scripture": "Hebrews 6:18",
+        "explanation": "God cannot lie; His promises give believers encouragement and refuge as they continue serving Him.",
+        "startSeconds": 3632
+      },
+      {
+        "heading": "Making Christ their anchor.",
+        "scripture": "Hebrews 6:19–20",
+        "explanation": "Christ, our high priest, is the sure and steadfast anchor that enables us to remain faithful.",
+        "startSeconds": 4160
+      }
+    ],
+    "topics": [
+      "Faithfulness",
+      "Purpose",
+      "Hope",
+      "Hebrews"
+    ]
+  },
+  {
+    "slug": "the-book-of-joshua-crossing-conquering-and-dividing-the-land-june-28-2026",
+    "videoId": "UCEdluV6Qpc",
+    "title": "The Book of Joshua: Crossing, Conquering and Dividing the Land",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Joshua 1–24",
+    "scriptureBook": "Joshua",
+    "date": "2026-06-28",
+    "sermonStart": 582,
+    "description": "This Bible survey traces Joshua's leadership of Israel from crossing the Jordan through the conquest and division of Canaan, underscoring God's faithfulness and the call to obey Him.",
+    "points": [
+      {
+        "heading": "The crossing of the Jordan River.",
+        "scripture": "Joshua 1–5",
+        "explanation": "God commissions Joshua, leads Israel across the Jordan and calls His people to trust and obey Him.",
+        "startSeconds": 981
+      },
+      {
+        "heading": "The conquering of the land.",
+        "scripture": "Joshua 6–12",
+        "explanation": "Jericho, the sin at Ai and subsequent battles demonstrate the importance of following God's instructions.",
+        "startSeconds": 1969
+      },
+      {
+        "heading": "The dividing of the land.",
+        "scripture": "Joshua 13–24",
+        "explanation": "Israel receives its inheritance and Joshua calls the people to serve the Lord faithfully.",
+        "startSeconds": 2328
+      }
+    ],
+    "topics": [
+      "Bible survey",
+      "Sunday school",
+      "Joshua",
+      "Obedience"
+    ]
+  },
+  {
+    "slug": "your-bad-days-can-be-good-days-june-24-2026",
+    "videoId": "wvhLS0di-BM",
+    "title": "Your Bad Days Can Be Good Days",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "1 Peter 3:10–12",
+    "scriptureBook": "1 Peter",
+    "date": "2026-06-24",
+    "sermonStart": 1464,
+    "description": "Dr. Gary Jackson explains four practical biblical responses that help a Christian face difficult days without surrendering to negativity, harmful speech or quarrels.",
+    "points": [
+      {
+        "heading": "Be positive.",
+        "scripture": "1 Peter 3:10",
+        "explanation": "Love life and seek what is good even when circumstances are difficult.",
+        "startSeconds": 1709
+      },
+      {
+        "heading": "Be quiet.",
+        "scripture": "1 Peter 3:10",
+        "explanation": "Refrain from evil speech and resist the urge to complain or speak deceitfully.",
+        "startSeconds": 1940
+      },
+      {
+        "heading": "Be good.",
+        "scripture": "1 Peter 3:11",
+        "explanation": "Turn from evil and do good rather than imitating the wrongdoing around you.",
+        "startSeconds": 2141
+      },
+      {
+        "heading": "Be peaceful.",
+        "scripture": "1 Peter 3:11–12; Matthew 5:9",
+        "explanation": "Pursue peace actively, taking the initiative to reconcile where possible.",
+        "startSeconds": 2479
+      }
+    ],
+    "topics": [
+      "Encouragement",
+      "Speech",
+      "Peace",
+      "Christian living"
+    ]
+  },
+  {
+    "slug": "fathers-should-be-honored-june-21-2026",
+    "videoId": "jbhavt35VZA",
+    "title": "Fathers Should Be Honored",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Genesis 46:28–30",
+    "scriptureBook": "Genesis",
+    "date": "2026-06-21",
+    "sermonStart": 2267,
+    "description": "In this Father's Day sermon, Dr. Gary Jackson shows from Joseph's reunion with Jacob how to honor fathers through genuine courtesy, practical care and affection.",
+    "points": [
+      {
+        "heading": "Courtesy.",
+        "scripture": "Genesis 46:29",
+        "explanation": "Joseph personally went to meet his father, showing him respect despite his high position in Egypt.",
+        "startSeconds": 3150
+      },
+      {
+        "heading": "Care.",
+        "scripture": "Genesis 46:29; Proverbs 23:22",
+        "explanation": "Joseph prepared a place for his father and family, illustrating practical care for parents.",
+        "startSeconds": 3444
+      },
+      {
+        "heading": "Caress.",
+        "scripture": "Genesis 46:29",
+        "explanation": "Joseph embraced and wept with his father; expressing affection is another way to honor those we love.",
+        "startSeconds": 4096
+      }
+    ],
+    "topics": [
+      "Father's Day",
+      "Family",
+      "Honor",
+      "Joseph"
+    ]
+  },
+  {
+    "slug": "how-to-cope-with-stress-june-17-2026",
+    "videoId": "BebQ46HiE4w",
+    "title": "How to Cope with Stress",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Psalm 46:1–11",
+    "scriptureBook": "Psalms",
+    "date": "2026-06-17",
+    "sermonStart": 1327,
+    "description": "Dr. Gary Jackson teaches from Psalm 46 that believers can face stress by remembering God's sovereignty, refusing to be ruled by fear and resting in His presence.",
+    "points": [
+      {
+        "heading": "Know that God is in control.",
+        "scripture": "Psalm 46:1",
+        "explanation": "God is our refuge and strength and knows the circumstances we face.",
+        "startSeconds": 1641
+      },
+      {
+        "heading": "Don't fear.",
+        "scripture": "Psalm 46:2–3, 7",
+        "explanation": "Remember the Lord is with His people even when circumstances are unstable.",
+        "startSeconds": 1847
+      },
+      {
+        "heading": "Relax: be still and know.",
+        "scripture": "Psalm 46:10",
+        "explanation": "Be still before the Lord and trust Him rather than trying to control everything yourself.",
+        "startSeconds": 2168
+      }
+    ],
+    "topics": [
+      "Stress",
+      "Faith",
+      "Peace",
+      "Encouragement"
+    ]
+  },
+  {
+    "slug": "the-book-of-deuteronomy-moses-final-addresses-june-14-2026",
+    "videoId": "_FbpD2-Nlb4",
+    "title": "The Book of Deuteronomy: Moses' Final Addresses",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Deuteronomy 1–34",
+    "scriptureBook": "Deuteronomy",
+    "date": "2026-06-14",
+    "sermonStart": 462,
+    "description": "Dr. Gary Jackson's Bible survey explains Moses' review of Israel's past, God's commandments and covenant, and the final transition of leadership before Israel enters the promised land.",
+    "points": [
+      {
+        "heading": "The review of the past.",
+        "scripture": "Deuteronomy 1–4",
+        "explanation": "Moses recalls the wilderness years and teaches the importance of retaining God's Word and learning from Israel's failures.",
+        "startSeconds": 727
+      },
+      {
+        "heading": "The commandments for the present.",
+        "scripture": "Deuteronomy 5–26",
+        "explanation": "Moses restates God's statutes and calls Israel to learn, keep and do them.",
+        "startSeconds": 1315
+      },
+      {
+        "heading": "The appeal to accept God's covenant.",
+        "scripture": "Deuteronomy 27–30",
+        "explanation": "Moses explains the blessings of obedience and consequences of disobedience and calls Israel to choose faithfulness.",
+        "startSeconds": 1884
+      },
+      {
+        "heading": "The death of Moses.",
+        "scripture": "Deuteronomy 31–34",
+        "explanation": "Moses gives his final instructions, prepares Joshua to lead and remains faithful to the end of his service.",
+        "startSeconds": 2272
+      }
+    ],
+    "topics": [
+      "Bible survey",
+      "Sunday school",
+      "Deuteronomy",
+      "Obedience"
+    ]
+  },
+  {
+    "slug": "the-crossroads-of-doubt-june-10-2026",
+    "videoId": "dgaExryyXrY",
+    "title": "The Crossroads of Doubt",
+    "speaker": "Titus Moore",
+    "speakerRole": "Ministry Intern",
+    "scripture": "Luke 7:18–35",
+    "scriptureBook": "Luke",
+    "date": "2026-06-10",
+    "sermonStart": 1591,
+    "description": "Ministry intern Titus Moore contrasts John the Baptist's honest questions with the Pharisees' rejection of the truth, encouraging believers to bring their doubts to Jesus rather than allowing unbelief to harden their hearts.",
+    "points": [
+      {
+        "heading": "John's request.",
+        "scripture": "Luke 7:18–20",
+        "explanation": "John brings his questions to Christ instead of letting uncertainty develop into unbelief.",
+        "startSeconds": 2018
+      },
+      {
+        "heading": "Jesus' response.",
+        "scripture": "Luke 7:21–28",
+        "explanation": "Jesus points John to His works and words, and affirms John's calling rather than condemning his honest request.",
+        "startSeconds": 2364
+      },
+      {
+        "heading": "The Pharisees' rejection.",
+        "scripture": "Luke 7:29–35",
+        "explanation": "The Pharisees refuse God's counsel; the contrast shows the importance of how we respond when confronted by truth.",
+        "startSeconds": 2989
+      }
+    ],
+    "topics": [
+      "Doubt",
+      "Faith",
+      "John the Baptist",
+      "Jesus"
+    ]
+  },
+  {
+    "slug": "faith-in-action-june-3-2026",
+    "videoId": "DNjwJQCky4U",
+    "title": "Faith in Action",
+    "speaker": "Titus Moore",
+    "speakerRole": "Ministry Intern",
+    "scripture": "1 Samuel 17:25–51",
+    "scriptureBook": "1 Samuel",
+    "date": "2026-06-03",
+    "sermonStart": 1612,
+    "description": "Ministry intern Titus Moore examines how David's faith produced action in the face of opposition and uncertainty, emphasizing God's reputation, perseverance and wholehearted pursuit of His will.",
+    "points": [
+      {
+        "heading": "Protects God's reputation.",
+        "scripture": "1 Samuel 17:25–27, 36",
+        "explanation": "David's concern for God's honor motivates him to respond to the challenge.",
+        "startSeconds": 2043
+      },
+      {
+        "heading": "Perseveres in spite of opposition.",
+        "scripture": "1 Samuel 17:28–37",
+        "explanation": "David keeps trusting the Lord despite criticism and remembers how God has helped him before.",
+        "startSeconds": 2417
+      },
+      {
+        "heading": "Passionately pursues God's will.",
+        "scripture": "1 Samuel 17:38–51",
+        "explanation": "David trusts God's ability, accepts what God has provided and acts on his faith even without knowing every outcome.",
+        "startSeconds": 3009
+      }
+    ],
+    "topics": [
+      "Faith",
+      "David",
+      "Courage",
+      "Obedience"
+    ]
+  },
+  {
+    "slug": "the-book-of-leviticus-offerings-priesthood-and-atonement-may-31-2026",
+    "videoId": "JE7sY0NRrKY",
+    "title": "The Book of Leviticus: Offerings, Priesthood and Atonement",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Leviticus 1–27",
+    "scriptureBook": "Leviticus",
+    "date": "2026-05-31",
+    "sermonStart": 299,
+    "description": "Dr. Gary Jackson surveys the offerings, priesthood, clean and unclean distinctions and atonement in Leviticus, explaining how these Old Testament instructions point forward to Christ and His sacrifice.",
+    "points": [
+      {
+        "heading": "The offerings.",
+        "scripture": "Leviticus 1–7",
+        "explanation": "The different sacrifices illustrate worship, gratitude, reconciliation and the need for forgiveness.",
+        "startSeconds": 742
+      },
+      {
+        "heading": "The priesthood.",
+        "scripture": "Leviticus 8–10",
+        "explanation": "The consecration and service of the priests illustrate the holiness required in serving God.",
+        "startSeconds": 1634
+      },
+      {
+        "heading": "The clean and the unclean.",
+        "scripture": "Leviticus 11–15",
+        "explanation": "The purification laws teach separation and the need to approach God with a clean heart.",
+        "startSeconds": 1958
+      },
+      {
+        "heading": "The atonement.",
+        "scripture": "Leviticus 16:1–34",
+        "explanation": "The Day of Atonement and scapegoat illustrate the removal of sin, pointing forward to Christ's completed sacrifice.",
+        "startSeconds": 2193
+      }
+    ],
+    "topics": [
+      "Bible survey",
+      "Sunday school",
+      "Leviticus",
+      "Atonement"
+    ]
+  },
+  {
+    "slug": "you-can-win-over-worry-may-27-2026",
+    "videoId": "kMx5Q6pvk2E",
+    "title": "You Can Win Over Worry",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Isaiah 26:3",
+    "scriptureBook": "Isaiah",
+    "date": "2026-05-27",
+    "sermonStart": 1230,
+    "description": "Dr. Gary Jackson shares four biblical principles for responding to worry, encouraging Christians to trust God's care, pray about burdens and focus their thoughts on what is true and praiseworthy.",
+    "points": [
+      {
+        "heading": "Recognize worry as sin.",
+        "scripture": "Psalm 37:1, 7–8",
+        "explanation": "Recognize the temptation to fret and turn to God for help rather than allowing worry to dominate your thoughts.",
+        "startSeconds": 1483
+      },
+      {
+        "heading": "Remember that God really cares.",
+        "scripture": "Matthew 6:25–34",
+        "explanation": "Remember the Father's gracious care and seek His kingdom rather than becoming consumed by tomorrow.",
+        "startSeconds": 1836
+      },
+      {
+        "heading": "Refuse to carry burdens God has offered to bear.",
+        "scripture": "Philippians 4:6–7; 1 Peter 5:7",
+        "explanation": "Bring concerns to the Lord in prayer, trusting Him rather than trying to bear every burden alone.",
+        "startSeconds": 2256
+      },
+      {
+        "heading": "Replace worry with positive thoughts and praise.",
+        "scripture": "Philippians 4:8",
+        "explanation": "Direct your thoughts toward truth, virtue and gratitude to God.",
+        "startSeconds": 2755
+      }
+    ],
+    "topics": [
+      "Worry",
+      "Peace",
+      "Prayer",
+      "Faith"
+    ]
+  },
+  {
+    "slug": "memorial-day-is-a-day-of-remembering-may-24-2026",
+    "videoId": "gPIv1FeBiYc",
+    "title": "Memorial Day Is a Day of Remembering",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Exodus 12:14",
+    "scriptureBook": "Exodus",
+    "date": "2026-05-24",
+    "sermonStart": 2432,
+    "description": "In this Memorial Day sermon, Dr. Gary Jackson reflects on the significance of remembering sacrifice, supporting those left behind and appreciating the freedoms for which others gave their lives. He also points to the Lord Jesus Christ and the gift of eternal life.",
+    "points": [
+      {
+        "heading": "Remember the soldiers who died fighting for our country.",
+        "scripture": "2 Samuel 1:19",
+        "explanation": "Remember those who gave their lives and reflect on the cost of freedom.",
+        "startSeconds": 3054
+      },
+      {
+        "heading": "Remember the families of the soldiers.",
+        "scripture": "John 19:25–27",
+        "explanation": "Remember and care for families who bear the loss of their loved ones.",
+        "startSeconds": 3603
+      },
+      {
+        "heading": "Remember what the soldiers died fighting for.",
+        "scripture": "Psalm 33:12; 2 Chronicles 7:14",
+        "explanation": "Give thanks for freedom and seek to live responsibly and faithfully before God.",
+        "startSeconds": 4087
+      }
+    ],
+    "topics": [
+      "Memorial Day",
+      "Gratitude",
+      "Sacrifice",
+      "Freedom"
+    ]
+  },
+  {
+    "slug": "the-teenager-who-obeyed-god-may-22-2026",
+    "videoId": "WUN1qVGq780",
+    "title": "The Teenager Who Obeyed God",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 1:8",
+    "scriptureBook": "Daniel",
+    "date": "2026-05-22",
+    "sermonStart": 3115,
+    "description": "In a distinct chapel message following a school graduation program, Dr. Gary Jackson encourages young people and adults to follow Daniel's example of obedience: keeping their lives pure, sharing God's truth and remaining faithful in prayer.",
+    "points": [
+      {
+        "heading": "Daniel's obedience kept him pure.",
+        "scripture": "Daniel 1:8",
+        "explanation": "Daniel determined in his heart not to defile himself, even when pressured to conform.",
+        "startSeconds": 3417
+      },
+      {
+        "heading": "Daniel's obedience kept him preaching.",
+        "scripture": "Daniel 2:19–23",
+        "explanation": "God entrusted Daniel with truth to share; faithfulness prepares people to serve and speak for Him.",
+        "startSeconds": 3856
+      },
+      {
+        "heading": "Daniel's obedience kept him praying.",
+        "scripture": "Daniel 6:10",
+        "explanation": "Daniel continued praying faithfully even under pressure, demonstrating his devotion to God.",
+        "startSeconds": 3979
+      }
+    ],
+    "topics": [
+      "Obedience",
+      "Daniel",
+      "Prayer",
+      "Christian living"
+    ]
+  },
+  {
+    "slug": "the-god-of-the-valleys-may-20-2026",
+    "videoId": "OAdgsG9zZ6s",
+    "title": "The God of the Valleys",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "1 Samuel 17:2–3; Ezekiel 3:22–23",
+    "scriptureBook": "1 Samuel",
+    "date": "2026-05-20",
+    "sermonStart": 1408,
+    "description": "Dr. Gary Jackson encourages believers that God remains present in life's low points, using biblical valleys to show how He can reveal His will, refresh His people and revive them.",
+    "points": [
+      {
+        "heading": "God can reveal His will.",
+        "scripture": "Ezekiel 3:22–24; Acts 9:1–9",
+        "explanation": "Ask God not only for deliverance from difficulty but also for what He wants you to learn and do.",
+        "startSeconds": 1821
+      },
+      {
+        "heading": "God can refresh us.",
+        "scripture": "Genesis 26:19; 2 Corinthians 1:3–4",
+        "explanation": "Like Isaac finding water in the valley, believers can receive God's comfort and renewed strength.",
+        "startSeconds": 2443
+      },
+      {
+        "heading": "God can revive us.",
+        "scripture": "Ezekiel 37:1–14",
+        "explanation": "The vision of dry bones illustrates God's power to bring renewal even where hope seems lost.",
+        "startSeconds": 3093
+      }
+    ],
+    "topics": [
+      "Encouragement",
+      "Revival",
+      "Trials",
+      "Faith"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
