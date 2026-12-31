@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 194 detailed candidates tracked; 157 archived, 34 caption export/incomplete-source gaps, two speaker attribution gaps, one memorial service excluded, and 693 other unclassified candidates.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 200 detailed candidates tracked; 162 archived, 35 caption export/incomplete-source gaps, two speaker attribution gaps, one memorial service excluded, and 687 other unclassified candidates.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -2768,6 +2768,94 @@
       "source": "Official public @LBCSarasota Live tab roster; owner and exact date verified",
       "verifiedStreamedDate": "2024-09-05",
       "captionStatus": "Memorial service rather than regular sermon recording; excluded from public sermon directory and metadata rewrite unless user specifically requests. No personal memorial transcript details republished."
+    },
+    {
+      "videoId": "cxx2kROrQbc",
+      "titleClue": "The Groans Will Be Turned to Glory",
+      "source": "Official public @LBCSarasota Live tab roster; church owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-09-01",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-09-01",
+      "captionStatus": "English captions reviewed; preached outline and closing invitation verified; archive published",
+      "archiveSlug": "the-groans-will-be-turned-to-glory-september-1-2024",
+      "sermonStartSeconds": 2174,
+      "pointStartSeconds": [
+        2828,
+        3495,
+        4060
+      ],
+      "sourceVerification": "Actual title and outline in captions; Romans, Daniel, Stepping Through the Scriptures or final Revelation series continuity and pastoral self-reference; confirmed founding pastor during this period."
+    },
+    {
+      "videoId": "ZC4WmucZZJU",
+      "titleClue": "God Is in Control",
+      "source": "Official public @LBCSarasota Live tab roster; church owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-08-28",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-08-28",
+      "captionStatus": "English captions reviewed; preached outline and closing invitation verified; archive published",
+      "archiveSlug": "god-is-in-control-august-28-2024",
+      "sermonStartSeconds": 1142,
+      "pointStartSeconds": [
+        2094,
+        2577,
+        3130
+      ],
+      "sourceVerification": "Actual title and outline in captions; Romans, Daniel, Stepping Through the Scriptures or final Revelation series continuity and pastoral self-reference; confirmed founding pastor during this period."
+    },
+    {
+      "videoId": "0NKy7Ov4Bmg",
+      "titleClue": "The Captivity",
+      "source": "Official public @LBCSarasota Live tab roster; church owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-08-25",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-08-25",
+      "captionStatus": "English captions reviewed; preached outline and closing invitation verified; archive published",
+      "archiveSlug": "the-captivity-august-25-2024",
+      "sermonStartSeconds": 1442,
+      "pointStartSeconds": [
+        2012,
+        3123,
+        3740
+      ],
+      "sourceVerification": "Actual title and outline in captions; Romans, Daniel, Stepping Through the Scriptures or final Revelation series continuity and pastoral self-reference; confirmed founding pastor during this period."
+    },
+    {
+      "videoId": "JCpTL860Ojc",
+      "titleClue": "It's Not Enough to Have the Spirit; the Spirit Must Have Us",
+      "source": "Official public @LBCSarasota Live tab roster; church owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-08-25",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-08-25",
+      "captionStatus": "English captions reviewed; preached outline and closing invitation verified; archive published",
+      "archiveSlug": "its-not-enough-to-have-the-spirit-the-spirit-must-have-us-august-25-2024",
+      "sermonStartSeconds": 1738,
+      "pointStartSeconds": [
+        2173,
+        2655,
+        3012,
+        3698
+      ],
+      "sourceVerification": "Actual title and outline in captions; Romans, Daniel, Stepping Through the Scriptures or final Revelation series continuity and pastoral self-reference; confirmed founding pastor during this period."
+    },
+    {
+      "videoId": "0XgePTMJ2Ao",
+      "titleClue": "The Last Messages of the Bible (Part V): The Encouragement",
+      "source": "Official public @LBCSarasota Live tab roster; church owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-08-21",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-08-21",
+      "captionStatus": "English captions reviewed; preached outline and closing invitation verified; archive published",
+      "archiveSlug": "the-last-messages-of-the-bible-part-v-the-encouragement-august-21-2024",
+      "sermonStartSeconds": 1705,
+      "pointStartSeconds": [
+        1910,
+        2628,
+        3131
+      ],
+      "sourceVerification": "Actual title and outline in captions; Romans, Daniel, Stepping Through the Scriptures or final Revelation series continuity and pastoral self-reference; confirmed founding pastor during this period."
+    },
+    {
+      "videoId": "7kICC8BqpNY",
+      "titleClue": "The Kingdom Divided",
+      "source": "Official public @LBCSarasota owner and expanded replay date",
+      "verifiedStreamedDate": "2024-08-18",
+      "captionStatus": "No English transcript available; held for source evidence; no invented metadata or outline."
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
