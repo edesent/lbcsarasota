@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "First 90 public livestream candidates observed newest-first; original 30 verified in Studio, next 60 from public church Live grid. 29 first-page recordings archived and one caption-export blocker. The approximate 902 Studio rows are not automatically sermons. New candidates' dates/speakers/eligibility require individual verification.",
+  "coverage": "887 unique public livestream recording IDs verified in editorial/public-livestream-ids.json. First 90 detailed candidates tracked here; 45 archived, two caption export blockers, 840 other candidates not yet classified. Recordings are not necessarily distinct sermons.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -425,90 +425,261 @@
     {
       "videoId": "pik-lGX_-JY",
       "titleClue": "10/11/26 Missionary James Dare S.S.",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-10-11",
+      "dateEvidence": "Public replay expanded metadata confirms streamed date; full actual English captions reviewed for sermon content.",
+      "captionStatus": "Full public English auto-caption export verified Dec 30, 2026; speaker, Scripture, sermon outline and timestamps reviewed.",
+      "archiveSlug": "grace-giving-faith-promise-giving-october-11-2026",
+      "sermonStartSeconds": 316,
+      "pointStartSeconds": [
+        653,
+        1004,
+        1383,
+        1861
+      ]
     },
     {
       "videoId": "DjzX0hnFEV4",
       "titleClue": "10/07/26 Missionary John Gardner",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-10-07",
+      "dateEvidence": "Public replay expanded metadata confirms streamed date; full actual English captions reviewed for sermon content.",
+      "captionStatus": "Full public English auto-caption export verified Dec 30, 2026; speaker, Scripture, sermon outline and timestamps reviewed.",
+      "archiveSlug": "why-must-people-be-saved-today-october-7-2026",
+      "sermonStartSeconds": 2085,
+      "pointStartSeconds": [
+        2692,
+        2829,
+        2917,
+        3115,
+        3376
+      ]
     },
     {
       "videoId": "VuMGbMdFm68",
       "titleClue": "10/04/26 Evangelist Mike Pelletier",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-10-04",
+      "captionStatus": "Public caption export timed out; no sermon details inferred. Await a distinct legitimate source."
     },
     {
       "videoId": "yltvCLJKVu8",
       "titleClue": "10/03/26 Dawn Alday Homegoing Service",
       "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
-      "eligibility": "Special service or event; assess for a distinct public sermon before adding; avoid memorial personal details."
+      "eligibility": "Public gospel sermon; private memorial details omitted.",
+      "verifiedStreamedDate": "2026-10-03",
+      "dateEvidence": "Public replay expanded metadata confirms streamed date; full actual English captions reviewed for sermon content.",
+      "captionStatus": "Full public English auto-caption export verified Dec 30, 2026; speaker, Scripture, sermon outline and timestamps reviewed.",
+      "archiveSlug": "heaven-a-prepared-place-for-a-prepared-people-october-3-2026",
+      "sermonStartSeconds": 2355,
+      "pointStartSeconds": [
+        2593,
+        2857,
+        3124
+      ]
     },
     {
       "videoId": "9LiIZBayiOc",
       "titleClue": "09/30/26 Missionary Mark Riechard",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-09-30",
+      "dateEvidence": "Public replay expanded metadata confirms streamed date; full actual English captions reviewed for sermon content.",
+      "captionStatus": "Full public English auto-caption export verified Dec 30, 2026; speaker, Scripture, sermon outline and timestamps reviewed.",
+      "archiveSlug": "the-proportion-of-faith-september-30-2026",
+      "sermonStartSeconds": 2637,
+      "pointStartSeconds": [
+        2747,
+        2806,
+        3427
+      ]
     },
     {
       "videoId": "bchxYq-nQfI",
       "titleClue": "09/27/26 New Testament Giving",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-09-27",
+      "dateEvidence": "Public replay expanded metadata confirms streamed date; full actual English captions reviewed for sermon content.",
+      "captionStatus": "Full public English auto-caption export verified Dec 30, 2026; speaker, Scripture, sermon outline and timestamps reviewed.",
+      "archiveSlug": "new-testament-giving-september-27-2026",
+      "sermonStartSeconds": 2720,
+      "pointStartSeconds": [
+        2962,
+        3679,
+        4000,
+        4362,
+        5302
+      ]
     },
     {
       "videoId": "Zw4AqyUhfoo",
       "titleClue": "09/27/26 Faith Promise S.S.",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-09-27",
+      "dateEvidence": "Public replay expanded metadata confirms streamed date; full actual English captions reviewed for sermon content.",
+      "captionStatus": "Full public English auto-caption export verified Dec 30, 2026; speaker, Scripture, sermon outline and timestamps reviewed.",
+      "archiveSlug": "faith-promise-giving-september-27-2026",
+      "sermonStartSeconds": 132,
+      "pointStartSeconds": [
+        1528,
+        2315,
+        2694
+      ]
     },
     {
       "videoId": "0BD8QcurGXc",
       "titleClue": "09/23/26 The Joy of Thinking of Others",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-09-23",
+      "dateEvidence": "Public replay expanded metadata confirms streamed date; full actual English captions reviewed for sermon content.",
+      "captionStatus": "Full public English auto-caption export verified Dec 30, 2026; speaker, Scripture, sermon outline and timestamps reviewed.",
+      "archiveSlug": "the-joy-of-thinking-of-others-september-23-2026",
+      "sermonStartSeconds": 1990,
+      "pointStartSeconds": [
+        2418,
+        3295,
+        3903
+      ]
     },
     {
       "videoId": "Cn5fe1OS8sw",
       "titleClue": "09/20/26 Making a Difference",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-09-20",
+      "dateEvidence": "Public replay expanded metadata confirms streamed date; full actual English captions reviewed for sermon content.",
+      "captionStatus": "Full public English auto-caption export verified Dec 30, 2026; speaker, Scripture, sermon outline and timestamps reviewed.",
+      "archiveSlug": "making-a-difference-september-20-2026",
+      "sermonStartSeconds": 2861,
+      "pointStartSeconds": [
+        3087,
+        4055,
+        4730
+      ]
     },
     {
       "videoId": "DZbT5eoe8k0",
       "titleClue": "09/20/26 What is Biblical Worship (Part 2)",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-09-20",
+      "dateEvidence": "Public replay expanded metadata confirms streamed date; full actual English captions reviewed for sermon content.",
+      "captionStatus": "Full public English auto-caption export verified Dec 30, 2026; speaker, Scripture, sermon outline and timestamps reviewed.",
+      "archiveSlug": "what-is-biblical-worship-part-two-september-20-2026",
+      "sermonStartSeconds": 182,
+      "pointStartSeconds": [
+        688,
+        1110,
+        1476,
+        2614
+      ]
     },
     {
       "videoId": "EoK29IkRy0o",
       "titleClue": "09/16/26 The Stucture of a Joyful Church",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-09-16",
+      "dateEvidence": "Public replay expanded metadata confirms streamed date; full actual English captions reviewed for sermon content.",
+      "captionStatus": "Full public English auto-caption export verified Dec 30, 2026; speaker, Scripture, sermon outline and timestamps reviewed.",
+      "archiveSlug": "the-structure-of-a-joyful-church-september-16-2026",
+      "sermonStartSeconds": 1571,
+      "pointStartSeconds": [
+        1952,
+        2782,
+        3451
+      ]
     },
     {
       "videoId": "If5fzkqq-fk",
       "titleClue": "09/13/26 Dr. Gary R. Jackson Retirement Celebration | Jeremy Rowland | 48th Anniversary Sunday",
       "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
-      "eligibility": "Special service or event; assess for a distinct public sermon before adding; avoid memorial personal details."
+      "eligibility": "Special service or event; assess for a distinct public sermon before adding; avoid memorial personal details.",
+      "verifiedStreamedDate": "2026-09-13",
+      "dateEvidence": "Public replay expanded metadata confirms streamed date; full actual English captions reviewed for sermon content.",
+      "captionStatus": "Full public English auto-caption export verified Dec 30, 2026; speaker, Scripture, sermon outline and timestamps reviewed.",
+      "archiveSlug": "redeeming-the-time-september-13-2026",
+      "sermonStartSeconds": 5366,
+      "pointStartSeconds": [
+        6245,
+        6690,
+        7133
+      ]
     },
     {
       "videoId": "Xsf3qlqgWBA",
       "titleClue": "09/13/26 Dr. Gary R. Jackson Retirement Celebration | Dr. Don Strange",
       "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
-      "eligibility": "Special service or event; assess for a distinct public sermon before adding; avoid memorial personal details."
+      "eligibility": "Two genuine messages in one recording; one combined archive page with both speakers.",
+      "verifiedStreamedDate": "2026-09-13",
+      "dateEvidence": "Public replay expanded metadata confirms streamed date; full actual English captions reviewed for sermon content.",
+      "captionStatus": "Full public English auto-caption export verified Dec 30, 2026; speaker, Scripture, sermon outline and timestamps reviewed.",
+      "archiveSlug": "a-voice-for-jesus-and-faithfulness-in-ministry-september-13-2026",
+      "sermonStartSeconds": 1018,
+      "pointStartSeconds": [
+        1273,
+        1324,
+        1399,
+        1577
+      ]
     },
     {
       "videoId": "Vcgss196fZ4",
       "titleClue": "09/09/26 Founding of the Church at Philippi",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-09-09",
+      "dateEvidence": "Public replay expanded metadata confirms streamed date; full actual English captions reviewed for sermon content.",
+      "captionStatus": "Full public English auto-caption export verified Dec 30, 2026; speaker, Scripture, sermon outline and timestamps reviewed.",
+      "archiveSlug": "founding-of-the-church-at-philippi-september-9-2026",
+      "sermonStartSeconds": 1726,
+      "pointStartSeconds": [
+        2065,
+        2522,
+        2698,
+        3161
+      ]
     },
     {
       "videoId": "kwemORKgEDE",
       "titleClue": "09/06/26 Finishing By Faith",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-09-06",
+      "dateEvidence": "Public replay expanded metadata confirms streamed date; full actual English captions reviewed for sermon content.",
+      "captionStatus": "Full public English auto-caption export verified Dec 30, 2026; speaker, Scripture, sermon outline and timestamps reviewed.",
+      "archiveSlug": "finishing-by-faith-september-6-2026",
+      "sermonStartSeconds": 2146,
+      "pointStartSeconds": [
+        2744,
+        3195,
+        3662
+      ]
     },
     {
       "videoId": "wJjGwU4pZGU",
       "titleClue": "09/06/26 What is Biblical Worship",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-09-06",
+      "dateEvidence": "Public replay expanded metadata confirms streamed date; full actual English captions reviewed for sermon content.",
+      "captionStatus": "Full public English auto-caption export verified Dec 30, 2026; speaker, Scripture, sermon outline and timestamps reviewed.",
+      "archiveSlug": "what-is-biblical-worship-part-one-september-6-2026",
+      "sermonStartSeconds": 249,
+      "pointStartSeconds": [
+        608,
+        1158,
+        1503,
+        2138
+      ]
     },
     {
       "videoId": "8lbOtVoZY2U",
       "titleClue": "09/02/26 Positive Power of the Tongue",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-09-02",
+      "dateEvidence": "Public replay expanded metadata confirms streamed date; full actual English captions reviewed for sermon content.",
+      "captionStatus": "Full public English auto-caption export verified Dec 30, 2026; speaker, Scripture, sermon outline and timestamps reviewed.",
+      "archiveSlug": "positive-power-of-the-tongue-september-2-2026",
+      "sermonStartSeconds": 959,
+      "pointStartSeconds": [
+        1216,
+        1575,
+        2114
+      ]
     },
     {
       "videoId": "h9jrNLgE8bo",
