@@ -7554,6 +7554,174 @@ export const sermonArchive: ArchivedSermon[] = [
       "Gospel"
     ]
   },
+  {
+    "videoId": "LO4m2duZ1Xw",
+    "title": "Jesus Has a Question for You",
+    "slug": "jesus-has-a-question-for-you-june-23-2024",
+    "speaker": "Evangelist Rob Watkins",
+    "speakerRole": "Guest Evangelist",
+    "date": "2024-06-23",
+    "scripture": "Luke 6:46–49; Galatians 2:20; James 1:21–22; Psalm 1:1–2",
+    "scriptureBook": "Luke",
+    "sermonStart": 2613,
+    "description": "Evangelist Rob Watkins examines Jesus’ question in Luke 6:46 and explains how genuine discipleship goes beyond outward profession. He shows that coming to Christ, hearing His words and doing them builds a life able to stand when trials come.",
+    "points": [
+      {
+        "heading": "Keep coming to Christ",
+        "scripture": "Luke 6:47; Galatians 2:20",
+        "explanation": "The preacher distinguishes the once-for-all act of trusting Christ for salvation from daily dependence on Him for growth, strength and guidance.",
+        "startSeconds": 3085
+      },
+      {
+        "heading": "Hear His words attentively",
+        "scripture": "Luke 6:47; James 1:21; Psalm 1:1–2",
+        "explanation": "Receive God's Word with a humble and attentive heart, reflecting upon it rather than merely listening to sound.",
+        "startSeconds": 3204
+      },
+      {
+        "heading": "Do what He says",
+        "scripture": "Luke 6:47; James 1:22",
+        "explanation": "Watkins urges listeners to apply Scripture instead of developing a habit of hearing preaching without responding.",
+        "startSeconds": 3639
+      },
+      {
+        "heading": "The foundation is revealed by the storm",
+        "scripture": "Luke 6:48–49",
+        "explanation": "Jesus contrasts the durable house of someone who hears and obeys with one that falls when the flood comes.",
+        "startSeconds": 3876
+      }
+    ],
+    "topics": [
+      "Discipleship",
+      "Obedience",
+      "Faith",
+      "Christian Life",
+      "Luke"
+    ]
+  },
+  {
+    "videoId": "9LwnBrREwR0",
+    "title": "Believe!",
+    "slug": "believe-june-23-2024",
+    "speaker": "Evangelist Rob Watkins",
+    "speakerRole": "Guest Evangelist",
+    "date": "2024-06-23",
+    "scripture": "John 3:1–16, 36; Acts 8:26–39; Acts 16:25–34",
+    "scriptureBook": "John",
+    "sermonStart": 2477,
+    "description": "Evangelist Rob Watkins compares three biblical encounters: Nicodemus, the Ethiopian eunuch, and the Philippian jailer. Each arrives with a different question, but the sermon emphasizes one answer: personal faith in the Lord Jesus Christ.",
+    "points": [
+      {
+        "heading": "A righteous man with an unasked question",
+        "scripture": "John 3:1–16, 36",
+        "explanation": "Despite Nicodemus' religious standing, Jesus directs him to the need for the new birth and faith in the Son of God.",
+        "startSeconds": 2535
+      },
+      {
+        "heading": "A religious man with an unusual question",
+        "scripture": "Acts 8:26–39",
+        "explanation": "Philip explains Christ to the Ethiopian eunuch, emphasizing belief before baptism.",
+        "startSeconds": 3547
+      },
+      {
+        "heading": "A wretched man with an unfiltered question",
+        "scripture": "Acts 16:25–34",
+        "explanation": "The jailer asks what he must do to be saved; Paul and Silas answer with faith in Jesus Christ.",
+        "startSeconds": 4004
+      }
+    ],
+    "topics": [
+      "Salvation",
+      "Gospel",
+      "Faith",
+      "New Birth",
+      "John"
+    ]
+  },
+  {
+    "videoId": "6uAf_J6UTDE",
+    "title": "God's Lost and Found",
+    "slug": "gods-lost-and-found-june-23-2024",
+    "speaker": "Evangelist Rob Watkins",
+    "speakerRole": "Guest Evangelist",
+    "date": "2024-06-23",
+    "scripture": "John 1:29–49",
+    "scriptureBook": "John",
+    "sermonStart": 1597,
+    "description": "Drawing from Andrew and Philip in John 1, Evangelist Rob Watkins gives four practical steps for sharing Christ with others: think of a specific person, take the initiative, keep the invitation simple and give that person a chance to hear about Jesus.",
+    "points": [
+      {
+        "heading": "Have somebody specific in mind",
+        "scripture": "John 1:40–42, 45",
+        "explanation": "Andrew thought of his brother, and Philip sought Nathanael. Watkins urges believers to pray for and reach specific people.",
+        "startSeconds": 1804
+      },
+      {
+        "heading": "Take the initiative",
+        "scripture": "John 1:41, 45",
+        "explanation": "Rather than waiting for someone else to raise spiritual matters, take the first step toward sharing Christ.",
+        "startSeconds": 1913
+      },
+      {
+        "heading": "Use a simple approach",
+        "scripture": "John 1:39, 46",
+        "explanation": "An invitation to come and see can open the door without a complicated debate.",
+        "startSeconds": 1963
+      },
+      {
+        "heading": "Take them to hear about Jesus",
+        "scripture": "John 1:42, 46–49",
+        "explanation": "The sermon encourages personal invitations and the use of church events to give others an opportunity to hear the Gospel.",
+        "startSeconds": 2400
+      }
+    ],
+    "topics": [
+      "Evangelism",
+      "Soulwinning",
+      "Gospel",
+      "Witnessing",
+      "John"
+    ]
+  },
+  {
+    "videoId": "vaOTVDGhrIM",
+    "title": "The New Jerusalem (Part V)",
+    "slug": "the-new-jerusalem-part-v-june-19-2024",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2024-06-19",
+    "scripture": "Revelation 22:1–3; John 4:13–14; Genesis 2:9; 3:17–24",
+    "scriptureBook": "Revelation",
+    "sermonStart": 1351,
+    "description": "Continuing his Revelation series, Dr. Gary Jackson reviews earlier features of the New Jerusalem before explaining the pure river of life, the tree of life and the promise that there will be no more curse. He connects these passages to the believer’s hope of eternal life and restoration.",
+    "points": [
+      {
+        "heading": "The New Jerusalem will have a pure river",
+        "scripture": "Revelation 22:1; John 4:13–14; John 7:38",
+        "explanation": "Jackson considers the river flowing from the throne of God and the Lamb, connecting the water of life to eternal life through Christ.",
+        "startSeconds": 1893
+      },
+      {
+        "heading": "The New Jerusalem will have a tree of life",
+        "scripture": "Revelation 22:2; Genesis 2:9; Revelation 2:7",
+        "explanation": "He compares the tree of life with Eden, considering its fruit and leaves and the blessing of eternal life.",
+        "startSeconds": 2318
+      },
+      {
+        "heading": "There will be no more curse",
+        "scripture": "Revelation 22:3; Genesis 3:17–24",
+        "explanation": "The preacher contrasts the consequences of sin with the future restoration described in Revelation, encouraging believers to look forward to God's presence.",
+        "startSeconds": 3129
+      }
+    ],
+    "topics": [
+      "Revelation",
+      "Heaven",
+      "New Jerusalem",
+      "Eternal Life",
+      "Bible Prophecy"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
