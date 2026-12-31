@@ -691,6 +691,321 @@ export const sermonArchive: ArchivedSermon[] = [
       "Missions"
     ]
   },
+  {
+    "slug": "the-products-of-passion-october-28-2026",
+    "videoId": "IB3TgkbQw8k",
+    "title": "The Products of Passion",
+    "speaker": "Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Philippians 1:9–11",
+    "scriptureBook": "Philippians",
+    "date": "2026-10-28",
+    "duration": "PT1H7M2S",
+    "sermonStart": 1369,
+    "description": "In the Joyful Church series, Pastor Anthony Aiken explains the results of Paul's prayer that the Philippians' love would abound. A growing love for Jesus transforms a believer's choices, character and conduct, producing fruit that glorifies God.",
+    "points": [
+      {
+        "heading": "Passion for the Lord will change your choices.",
+        "scripture": "Philippians 1:10",
+        "explanation": "Love for Christ gives believers discernment to approve excellent things, rather than settling for what is merely good enough.",
+        "startSeconds": 2203
+      },
+      {
+        "heading": "Passion for the Lord will change your character.",
+        "scripture": "Philippians 1:10",
+        "explanation": "Sincerity and integrity grow as love for the Lord leads a Christian to reject what is offensive.",
+        "startSeconds": 2761
+      },
+      {
+        "heading": "Passion for the Lord will change your conduct.",
+        "scripture": "Philippians 1:11; Galatians 5:22–23",
+        "explanation": "The fruit of righteousness is not manufactured through human effort; it is produced by Jesus Christ through the Holy Spirit.",
+        "startSeconds": 3294
+      }
+    ],
+    "topics": [
+      "Christian growth",
+      "Joy",
+      "Love for God",
+      "Discernment",
+      "Character",
+      "Fruit of the Spirit"
+    ]
+  },
+  {
+    "slug": "who-turned-out-the-lights-october-25-2026",
+    "videoId": "f6N50GMgYww",
+    "title": "Who Turned Out the Lights?",
+    "speaker": "Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "1 John 1:5–2:2",
+    "scriptureBook": "1 John",
+    "date": "2026-10-25",
+    "duration": "PT1H20M56S",
+    "sermonStart": 1938,
+    "description": "From his study of 1 John, Pastor Anthony Aiken addresses the guilt and loss of joy that can accompany broken fellowship with God. He explains God's unchanging light, the conflict between light and darkness, confession of sin, and cleansing through Jesus Christ.",
+    "points": [
+      {
+        "heading": "The constancy of light.",
+        "scripture": "1 John 1:5",
+        "explanation": "God is light without darkness; His character remains constant even when our fellowship with Him changes.",
+        "startSeconds": 2208
+      },
+      {
+        "heading": "The conflict of darkness.",
+        "scripture": "1 John 1:6–7; 2 Corinthians 6:14",
+        "explanation": "Walking in darkness contradicts fellowship with God; walking in His light restores harmony with Him and with other believers.",
+        "startSeconds": 3334
+      },
+      {
+        "heading": "The confession of sin.",
+        "scripture": "1 John 1:8–10",
+        "explanation": "Rather than deny sin, admit it and trust God's faithfulness to forgive and cleanse.",
+        "startSeconds": 3916
+      },
+      {
+        "heading": "The cleansing of Jesus.",
+        "scripture": "1 John 2:1–2",
+        "explanation": "Christ is the righteous Advocate and propitiation for sin. His work offers hope and calls believers away from continued sin.",
+        "startSeconds": 4171
+      }
+    ],
+    "topics": [
+      "Fellowship",
+      "Confession",
+      "Forgiveness",
+      "Assurance",
+      "Joy",
+      "Jesus Christ"
+    ]
+  },
+  {
+    "slug": "whats-so-special-about-the-bible-revelation-october-25-2026",
+    "videoId": "otaoC72EnGw",
+    "title": "What’s So Special About the Bible? Revelation",
+    "speaker": "Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Hebrews 1:1–3",
+    "scriptureBook": "Hebrews",
+    "date": "2026-10-25",
+    "sermonStart": 149,
+    "description": "In the opening Sunday school lesson on studying the Bible, Pastor Anthony Aiken explains the doctrine of revelation and why Scripture is uniquely significant. The lesson distinguishes God's general revelation through the world from His specific revelation through Christ and His Word, which teaches the way of salvation.",
+    "points": [
+      {
+        "heading": "The significance of Scripture.",
+        "scripture": "Hebrews 1:1–3",
+        "explanation": "God has made Himself known; the study of Scripture should inspire respect for its authority and a desire to understand it.",
+        "startSeconds": 549
+      },
+      {
+        "heading": "General revelation.",
+        "scripture": "Psalm 19:1–3; Romans 1:19–20; Romans 2:14–15",
+        "explanation": "History, creation and conscience point to God's existence and character but do not themselves reveal the full message of salvation.",
+        "startSeconds": 1166
+      },
+      {
+        "heading": "Specific revelation.",
+        "scripture": "2 Timothy 3:15; Romans 10:14–15; 2 Peter 1:19–21",
+        "explanation": "Through His Word God makes people wise unto salvation through faith in Jesus Christ; Scripture supplies what general revelation cannot.",
+        "startSeconds": 2246
+      }
+    ],
+    "topics": [
+      "Bible study",
+      "Revelation",
+      "Scripture",
+      "Salvation",
+      "Sunday school"
+    ]
+  },
+  {
+    "slug": "the-gospel-october-21-2026",
+    "videoId": "1nab5munNWU",
+    "title": "The Gospel",
+    "speaker": "Ethan Green",
+    "speakerRole": "Evangelist",
+    "scripture": "1 Corinthians 15:1–11",
+    "scriptureBook": "1 Corinthians",
+    "date": "2026-10-21",
+    "duration": "PT1H4M43S",
+    "sermonStart": 1510,
+    "description": "Evangelist Ethan Green preaches from 1 Corinthians 15 about the heart of the gospel: the death, burial and resurrection of Jesus Christ. He explains its proclamation, precise message, eyewitness proof, personal application and transforming power.",
+    "points": [
+      {
+        "heading": "The gospel’s proclamation.",
+        "scripture": "1 Corinthians 15:1–2",
+        "explanation": "The good news of Christ is to be declared and received by faith, not kept to ourselves.",
+        "startSeconds": 1794
+      },
+      {
+        "heading": "The gospel’s precision.",
+        "scripture": "1 Corinthians 15:3–4",
+        "explanation": "Christ died for our sins, was buried, and rose again on the third day according to Scripture.",
+        "startSeconds": 2088
+      },
+      {
+        "heading": "The gospel’s proof.",
+        "scripture": "1 Corinthians 15:5–7",
+        "explanation": "Paul points to eyewitnesses of the risen Christ as testimony to the resurrection.",
+        "startSeconds": 2384
+      },
+      {
+        "heading": "The gospel personalized.",
+        "scripture": "1 Corinthians 15:8–9",
+        "explanation": "Paul's own encounter with Christ demonstrates that the gospel calls individuals personally to faith.",
+        "startSeconds": 2670
+      },
+      {
+        "heading": "The gospel’s power.",
+        "scripture": "1 Corinthians 15:10–11",
+        "explanation": "God's grace transforms believers and empowers them to labor in His service.",
+        "startSeconds": 2788
+      }
+    ],
+    "topics": [
+      "Gospel",
+      "Salvation",
+      "Resurrection",
+      "Grace",
+      "Evangelism",
+      "Jesus Christ"
+    ]
+  },
+  {
+    "slug": "can-you-believe-it-october-18-2026",
+    "videoId": "uQ5PMIFJceY",
+    "title": "Can You Believe It?",
+    "speaker": "Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "1 John 1:1–4",
+    "scriptureBook": "1 John",
+    "date": "2026-10-18",
+    "duration": "PT1H20M36S",
+    "sermonStart": 1815,
+    "description": "Beginning a study of 1 John, Pastor Anthony Aiken addresses the confidence Christians can have in God's truth and assurance of salvation. He considers the certainty of the past, of the person of Jesus Christ, and of His promise of eternal life.",
+    "points": [
+      {
+        "heading": "The certainty of the past.",
+        "scripture": "1 John 1:1; Genesis 1:1; John 1:1",
+        "explanation": "John begins with the reality of God's existence and work from the beginning, inviting believers to trust the foundation of His Word.",
+        "startSeconds": 2116
+      },
+      {
+        "heading": "The certainty of a person.",
+        "scripture": "1 John 1:1–2",
+        "explanation": "John's testimony is grounded in his personal experience of Jesus Christ, the Word of life who was manifested to the apostles.",
+        "startSeconds": 2577
+      },
+      {
+        "heading": "The certainty of a promise.",
+        "scripture": "1 John 1:2; John 20:30–31; 1 John 5:13",
+        "explanation": "Christ promises eternal life; God's Word provides a basis for believing in Him and knowing that we have life through faith.",
+        "startSeconds": 3089
+      }
+    ],
+    "topics": [
+      "Assurance",
+      "Faith",
+      "Salvation",
+      "Eternal life",
+      "Jesus Christ",
+      "Scripture"
+    ]
+  },
+  {
+    "slug": "what-is-biblical-worship-the-sacrifice-of-praise-october-18-2026",
+    "videoId": "xGAuRaFISfI",
+    "title": "What Is Biblical Worship? The Sacrifice of Praise",
+    "speaker": "Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Hebrews 13:15",
+    "scriptureBook": "Hebrews",
+    "date": "2026-10-18",
+    "sermonStart": 75,
+    "description": "In the final Sunday school lesson on biblical worship and the believer's spiritual sacrifices, Pastor Anthony Aiken explains why praise is far broader than music. Reviewing prayer, personal service and possessions, he describes thanksgiving and active, heartfelt expressions of praise as worship to God.",
+    "points": [
+      {
+        "heading": "The four spiritual sacrifices of the believer.",
+        "scripture": "Genesis 22:5; Romans 12:1; Philippians 4:17–19; Hebrews 13:15",
+        "explanation": "Worship encompasses prayer, offering ourselves in spiritual service, giving possessions for God's work, and offering praise.",
+        "startSeconds": 103
+      },
+      {
+        "heading": "Praise is the fruit of grateful lips.",
+        "scripture": "Hebrews 13:15; James 1:17",
+        "explanation": "A believer's gratitude begins with recognizing God as the source of every good gift, then expressing thanksgiving to Him.",
+        "startSeconds": 1566
+      },
+      {
+        "heading": "Praise is active and expressive.",
+        "scripture": "Psalm 47:1; Psalm 95:6; 1 Chronicles 16:9; Psalm 145:4",
+        "explanation": "The lesson surveys biblical expressions of praise, including spoken thanksgiving, singing, kneeling and joyful acknowledgment of God's works.",
+        "startSeconds": 1806
+      },
+      {
+        "heading": "Worship God with heart and mind.",
+        "scripture": "Hebrews 13:15; Romans 12:1",
+        "explanation": "Participate intentionally in worship rather than reciting familiar words without reflection or gratitude.",
+        "startSeconds": 2465
+      }
+    ],
+    "topics": [
+      "Worship",
+      "Praise",
+      "Thanksgiving",
+      "Prayer",
+      "Service",
+      "Giving",
+      "Sunday school"
+    ]
+  },
+  {
+    "slug": "praying-for-a-larger-love-october-14-2026",
+    "videoId": "h1Yt3qw9PfQ",
+    "title": "Praying for a Larger Love",
+    "speaker": "Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Philippians 1:9",
+    "scriptureBook": "Philippians",
+    "date": "2026-10-14",
+    "duration": "PT1H12M19S",
+    "sermonStart": 1748,
+    "description": "In the Joyful Church series, Pastor Anthony Aiken examines Paul's prayer in Philippians 1:9. He encourages believers to ask God for a love that is abundant and continually growing, deepening their personal knowledge of Christ and discernment.",
+    "points": [
+      {
+        "heading": "The priority of love.",
+        "scripture": "Philippians 1:9; Mark 12:29–31",
+        "explanation": "Paul puts love first in his prayer; loving God is central to faithful Christian living and our relationships with others.",
+        "startSeconds": 2239
+      },
+      {
+        "heading": "A love that abounds more and more.",
+        "scripture": "Philippians 1:9; Colossians 3:12–14",
+        "explanation": "Christian love should overflow rather than merely meet minimum requirements, growing deeper with each passing year.",
+        "startSeconds": 2844
+      },
+      {
+        "heading": "A love that abounds in knowledge.",
+        "scripture": "Philippians 1:9",
+        "explanation": "As love for Jesus grows, believers should desire to know Him personally and more intimately instead of being content with superficial knowledge.",
+        "startSeconds": 3112
+      },
+      {
+        "heading": "A love that abounds in discernment.",
+        "scripture": "Philippians 1:9; 1 John 4:6; 1 Corinthians 2:14–3:3",
+        "explanation": "A growing love for Christ should produce spiritual wisdom and the ability to distinguish truth and error.",
+        "startSeconds": 3674
+      }
+    ],
+    "topics": [
+      "Love for God",
+      "Prayer",
+      "Joy",
+      "Discernment",
+      "Christian growth",
+      "Spiritual maturity"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
