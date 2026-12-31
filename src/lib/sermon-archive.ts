@@ -587,6 +587,110 @@ export const sermonArchive: ArchivedSermon[] = [
       "Baptism"
     ]
   },
+  {
+    "slug": "reaching-out-when-things-fall-out-november-4-2026",
+    "videoId": "8vzh21y61JE",
+    "title": "Reaching Out When Things Fall Out",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Philippians 1:12–18",
+    "scriptureBook": "Philippians",
+    "date": "2026-11-04",
+    "duration": "PT1H10M54S",
+    "sermonStart": 1453,
+    "description": "In the Joyful Church series, Pastor Anthony Aiken examines the apostle Paul's response to imprisonment in Philippians 1. What appears to be an obstacle can become an opportunity for the gospel. Paul found joy by considering those who were chained to him, challenged by him, and those who challenged him.",
+    "points": [
+      {
+        "heading": "Those who are chained to you.",
+        "scripture": "Philippians 1:12–13",
+        "explanation": "Paul's imprisonment brought him into contact with people he would not otherwise have met. Look for those the Lord has placed around you and opportunities to share Christ even when your circumstances are difficult.",
+        "startSeconds": 2218
+      },
+      {
+        "heading": "Those who are challenged by you.",
+        "scripture": "Philippians 1:14–17",
+        "explanation": "Paul's courage inspired fellow believers to speak the Word with greater confidence. Your faithfulness can encourage others to stand for Jesus Christ.",
+        "startSeconds": 2922
+      },
+      {
+        "heading": "Those who challenge you.",
+        "scripture": "Philippians 1:15–18",
+        "explanation": "Even when others acted from envy or contention, Paul rejoiced that Christ was being preached. Focus on the gospel and its fruit rather than on personal conflict.",
+        "startSeconds": 3364
+      }
+    ],
+    "topics": [
+      "Joyful Church",
+      "Joy",
+      "Evangelism",
+      "Trials",
+      "Faithfulness",
+      "Gospel",
+      "Christian living"
+    ]
+  },
+  {
+    "slug": "of-god-november-1-2026",
+    "videoId": "4gAxjy1RdQE",
+    "title": "Of God",
+    "speaker": "Missionary Robbie Mullinax",
+    "speakerRole": "Missionary",
+    "scripture": "Romans 1–16",
+    "scriptureBook": "Romans",
+    "date": "2026-11-01",
+    "duration": "PT1H18M36S",
+    "sermonStart": 2739,
+    "description": "Missionary Robbie Mullinax takes listeners through the book of Romans, following fifty descriptions and phrases about God. The message surveys God's gospel, righteousness, love, grace, calling, mercy, and peace and concludes with an appeal to believe the gospel. The sections below group the verse-by-verse message in its preached order.",
+    "points": [
+      {
+        "heading": "Romans 1: The gospel, power, righteousness, and judgment of God.",
+        "scripture": "Romans 1:1, 4, 7, 10, 16–19, 25, 30, 32",
+        "explanation": "Paul introduces the good news of Jesus Christ and God's power to save, alongside the reality of His righteousness, truth, wrath, and judgment.",
+        "startSeconds": 2978
+      },
+      {
+        "heading": "Romans 2–5: The goodness, promises, love, and grace of God.",
+        "scripture": "Romans 2:4, 17, 24; 3:2–3, 18, 23, 25; 4:20; 5:5, 15",
+        "explanation": "These passages reveal God's goodness, faithfulness, glory, forbearance, promises, love for sinners, and abundant grace.",
+        "startSeconds": 3244
+      },
+      {
+        "heading": "Romans 6–8: The gift and Spirit of God.",
+        "scripture": "Romans 6:23; 7:22; 8:9, 14, 16–17, 34",
+        "explanation": "Eternal life is God's gift through Christ. The Holy Spirit lives within believers, who are children and heirs of God, and Christ makes intercession for them.",
+        "startSeconds": 3392
+      },
+      {
+        "heading": "Romans 9–11: The Word, calling, wisdom, and knowledge of God.",
+        "scripture": "Romans 9:4, 6, 11; 10:2–3; 11:4, 22, 29, 33",
+        "explanation": "Paul points to God's service, Word, purpose, answers, calling, wisdom, and knowledge. His ways are greater than our own.",
+        "startSeconds": 3507
+      },
+      {
+        "heading": "Romans 12–14: The mercies, kingdom, and work of God.",
+        "scripture": "Romans 12:1; 13:1–2, 4; 14:17, 20",
+        "explanation": "Consider God's mercy and the work to which He calls believers. We are saved by grace, not by works, but there is work for every Christian to do.",
+        "startSeconds": 3592
+      },
+      {
+        "heading": "Romans 15–16: The God of patience, hope, peace, and the everlasting commandment.",
+        "scripture": "Romans 15:5, 13, 33; 16:25–26",
+        "explanation": "God is patient, offers hope and peace, and makes the gospel known. The message closes by asking whether listeners have believed that gospel.",
+        "startSeconds": 3802
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Attributes of God",
+      "Gospel",
+      "Salvation",
+      "Grace",
+      "Holy Spirit",
+      "Hope",
+      "Peace",
+      "Missions"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
