@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "First 30 rows, all verified Public in Studio; headline text and Studio streamed date are clues only, especially where they conflict. Audit actual sermon title/speaker/text/service date using recording and notes.",
+  "coverage": "First 30 public source rows reconciled: 29 actual verified archive records and one caption-export timeout. Studio's approximately 902 livestream rows are not yet a count of eligible sermons. Dates were verified by recording chronology/explicit service clues where original titles contain stale date prefixes.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -73,7 +73,16 @@
     {
       "videoId": "09ZwPgkvl5I",
       "titleClue": "12/9/26 What Does the Bible Say?",
-      "studioStreamedDate": "2026-12-13"
+      "studioStreamedDate": "2026-12-13",
+      "captionStatus": "Full auto-generated English captions exported Dec 30; actual content, speaker and outline verified from replay.",
+      "dateEvidence": "Studio streamed Dec 13; replay explicitly describes Sunday school and says preceding week's lesson was Transformation (Dec 6 verified sequence), so stale title's Dec 9 Wednesday date is inconsistent.",
+      "archiveSlug": "what-does-the-bible-say-december-13-2026",
+      "sermonStartSeconds": 393,
+      "pointStartSeconds": [
+        654,
+        822,
+        1386
+      ]
     },
     {
       "videoId": "WNbP6i_kApA",
@@ -106,7 +115,20 @@
     {
       "videoId": "68Z-KnAqoSo",
       "titleClue": "12/2/26 The Bible is Special Because of its Transformation",
-      "studioStreamedDate": "2026-12-06"
+      "studioStreamedDate": "2026-12-06",
+      "captionStatus": "Full auto-generated English captions exported Dec 30; actual content, speaker and outline verified from replay.",
+      "dateEvidence": "Studio streamed Dec 6; replay explicitly identifies Sunday, follows previous week's Illumination (Nov 29) in the series and precedes Dec 13 Observation lesson; title's Dec 2 Wednesday is stale.",
+      "archiveSlug": "the-bible-is-special-because-of-its-transformation-december-6-2026",
+      "sermonStartSeconds": 400,
+      "pointStartSeconds": [
+        703,
+        1122,
+        1658,
+        1937,
+        2223,
+        2690,
+        2895
+      ]
     },
     {
       "videoId": "2ajOgqamgGY",
@@ -192,22 +214,64 @@
     {
       "videoId": "eq_3pOAWmfU",
       "titleClue": "11/4/26 Baptism",
-      "studioStreamedDate": "2026-11-15"
+      "studioStreamedDate": "2026-11-15",
+      "captionStatus": "Full auto-generated English captions exported Dec 30; actual content, speaker and outline verified from replay.",
+      "dateEvidence": "Studio streamed Nov 15; teacher identifies himself as Pastor Jackson via recounting first-person baptism testimony; Sunday morning lesson and previous Wednesday preaching, Pastor Aiken absent on California trip; stale Nov 4 Wednesday header not service date.",
+      "archiveSlug": "baptism-november-15-2026",
+      "sermonStartSeconds": 374,
+      "pointStartSeconds": [
+        460,
+        703,
+        831,
+        902,
+        1027,
+        1482,
+        1608
+      ]
     },
     {
       "videoId": "WBnkvVppFtQ",
       "titleClue": "11/4/26 The Joy Stealers",
-      "studioStreamedDate": "2026-11-11"
+      "studioStreamedDate": "2026-11-11",
+      "captionStatus": "Full auto-generated English captions exported Dec 30; actual content, speaker and outline verified from replay.",
+      "dateEvidence": "Studio streamed Nov 11; replay Wednesday evening, refers to election the previous week and next week's monthly November meeting; Nov 8 Veterans Sunday recording announced Dr. Jackson preaching coming Wednesday; stale Nov 4 header.",
+      "archiveSlug": "the-joy-stealers-november-11-2026",
+      "sermonStartSeconds": 1252,
+      "pointStartSeconds": [
+        1696,
+        2102,
+        2374,
+        2743,
+        3296
+      ]
     },
     {
       "videoId": "o5jOOakIBWw",
       "titleClue": "11/4/26 Family Resemblances",
-      "studioStreamedDate": "2026-11-08"
+      "studioStreamedDate": "2026-11-08",
+      "captionStatus": "Full auto-generated English captions exported Dec 30; actual content, speaker and outline verified from replay.",
+      "dateEvidence": "Studio streamed Nov 8; replay explicitly Veterans Sunday with Nov 10 upcoming meeting and Nov 18/22 announcements, confirming Sunday Nov 8 rather than Wednesday Nov 4 header.",
+      "archiveSlug": "family-resemblances-november-8-2026",
+      "sermonStartSeconds": 2617,
+      "pointStartSeconds": [
+        3192,
+        3766,
+        4332
+      ]
     },
     {
       "videoId": "Ezg0IHS8698",
       "titleClue": "11/4/26 Bible Is Special Because of it's Preparation",
-      "studioStreamedDate": "2026-11-08"
+      "studioStreamedDate": "2026-11-08",
+      "captionStatus": "Full auto-generated English captions exported Dec 30; actual content, speaker and outline verified from replay.",
+      "dateEvidence": "Studio streamed Nov 8; Sunday school recording follows prior week's Inspiration lesson and precedes subsequent preservation/illumination series; stale Nov 4 Wednesday header conflicts with Sunday lesson.",
+      "archiveSlug": "the-bible-is-special-because-of-its-preparation-november-8-2026",
+      "sermonStartSeconds": 672,
+      "pointStartSeconds": [
+        899,
+        1084,
+        1721
+      ]
     },
     {
       "videoId": "8vzh21y61JE",
@@ -242,7 +306,7 @@
       "videoId": "x4W6X_RBe2c",
       "titleClue": "11/1/26 Why Study the Bible?",
       "studioStreamedDate": "2026-11-01",
-      "captionStatus": "First public caption export timed out on Dec 30; retry documented export on a later run."
+      "captionStatus": "Two legitimate documented transcript export attempts timed out Dec 30; no further automated retry. Seek authorized matching manuscript/recording with confirmed points and timing before publishing."
     },
     {
       "videoId": "IB3TgkbQw8k",
@@ -345,7 +409,18 @@
     {
       "videoId": "HRHi5BmUAuk",
       "titleClue": "10/11/26 Missionary James Dare S.S.",
-      "studioStreamedDate": "2026-10-11"
+      "studioStreamedDate": "2026-10-11",
+      "captionStatus": "Full auto-generated English captions exported Dec 30; actual content, speaker and outline verified from replay.",
+      "dateEvidence": "Studio and replay title date Oct 11 match. Transcript shows morning worship service featuring James Dare after Sunday school, not a Sunday school lecture; actual title stated greatest of ministries (missions).",
+      "archiveSlug": "the-greatest-of-ministries-missions-october-11-2026",
+      "sermonStartSeconds": 2363,
+      "pointStartSeconds": [
+        2934,
+        3199,
+        3252,
+        3400,
+        3552
+      ]
     }
   ]
 }
