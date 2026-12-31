@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 207 detailed candidates tracked; 169 archived, 35 caption export/incomplete-source gaps, two speaker attribution gaps, one memorial service excluded, and 680 other unclassified candidates.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 214 detailed candidates tracked; 176 archived, 35 caption export/incomplete-source gaps, two speaker attribution gaps, one memorial service excluded, and 673 other unclassified candidates.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -2966,6 +2966,121 @@
         2289,
         2811,
         3431
+      ],
+      "sourceVerification": "Actual sermon title or topic, passage and outline in captions; continuity of Dr. Jackson's Romans, Stepping Through the Scriptures and final Revelation series, pastoral self-reference and confirmed historical ministry."
+    },
+    {
+      "videoId": "XuOMnDuuZy0",
+      "titleClue": "The Last Messages of the Bible...The Sayings (Part II)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-07-24",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jul 24, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "the-last-messages-of-the-bible-the-sayings-part-ii-july-24-2024",
+      "sermonStartSeconds": 1451,
+      "pointStartSeconds": [
+        1637,
+        2013,
+        2402
+      ],
+      "sourceVerification": "Actual sermon title or topic, passage and outline in captions; continuity of Dr. Jackson's Romans, Stepping Through the Scriptures and final Revelation series, pastoral self-reference and confirmed historical ministry."
+    },
+    {
+      "videoId": "1yMjEmqvBc4",
+      "titleClue": "Conquering The Land",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-07-21",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jul 21, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "conquering-the-land-july-21-2024",
+      "sermonStartSeconds": 1001,
+      "pointStartSeconds": [
+        1300,
+        2480
+      ],
+      "sourceVerification": "Actual sermon title or topic, passage and outline in captions; continuity of Dr. Jackson's Romans, Stepping Through the Scriptures and final Revelation series, pastoral self-reference and confirmed historical ministry."
+    },
+    {
+      "videoId": "pr9_KiCtHmQ",
+      "titleClue": "The Struggle to Live for the Lord",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-07-21",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jul 21, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "the-struggle-to-live-for-the-lord-july-21-2024",
+      "sermonStartSeconds": 1951,
+      "pointStartSeconds": [
+        2430,
+        2747,
+        3884
+      ],
+      "sourceVerification": "Actual sermon title or topic, passage and outline in captions; continuity of Dr. Jackson's Romans, Stepping Through the Scriptures and final Revelation series, pastoral self-reference and confirmed historical ministry."
+    },
+    {
+      "videoId": "ZjutIvVyyTo",
+      "titleClue": "The Last Message of the Bible...The Sayings.",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-07-17",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jul 17, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "the-last-messages-of-the-bible-the-sayings-part-i-july-17-2024",
+      "sermonStartSeconds": 1679,
+      "pointStartSeconds": [
+        2052,
+        2677,
+        3028
+      ],
+      "sourceVerification": "Actual sermon title or topic, passage and outline in captions; continuity of Dr. Jackson's Romans, Stepping Through the Scriptures and final Revelation series, pastoral self-reference and confirmed historical ministry."
+    },
+    {
+      "videoId": "pa4zTFpbZQA",
+      "titleClue": "The Exodus",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-07-14",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jul 14, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "the-exodus-july-14-2024",
+      "sermonStartSeconds": 1009,
+      "pointStartSeconds": [
+        1196,
+        1925,
+        2236,
+        2482,
+        2597
+      ],
+      "sourceVerification": "Actual sermon title or topic, passage and outline in captions; continuity of Dr. Jackson's Romans, Stepping Through the Scriptures and final Revelation series, pastoral self-reference and confirmed historical ministry."
+    },
+    {
+      "videoId": "jc_z6eKfJHY",
+      "titleClue": "The Purpose of the Law",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-07-14",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jul 14, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "the-purpose-of-the-law-july-14-2024",
+      "sermonStartSeconds": 1890,
+      "pointStartSeconds": [
+        2300,
+        2734,
+        3141,
+        3574
+      ],
+      "sourceVerification": "Actual sermon title or topic, passage and outline in captions; continuity of Dr. Jackson's Romans, Stepping Through the Scriptures and final Revelation series, pastoral self-reference and confirmed historical ministry."
+    },
+    {
+      "videoId": "DCq_NmKKfiI",
+      "titleClue": "The Heavenly Inhabitants",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-07-10",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jul 10, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "the-heavenly-inhabitants-july-10-2024",
+      "sermonStartSeconds": 1421,
+      "pointStartSeconds": [
+        1652,
+        2050,
+        2357,
+        2689
       ],
       "sourceVerification": "Actual sermon title or topic, passage and outline in captions; continuity of Dr. Jackson's Romans, Stepping Through the Scriptures and final Revelation series, pastoral self-reference and confirmed historical ministry."
     }
