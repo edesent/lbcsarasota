@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 200 detailed candidates tracked; 162 archived, 35 caption export/incomplete-source gaps, two speaker attribution gaps, one memorial service excluded, and 687 other unclassified candidates.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 207 detailed candidates tracked; 169 archived, 35 caption export/incomplete-source gaps, two speaker attribution gaps, one memorial service excluded, and 680 other unclassified candidates.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -2856,6 +2856,118 @@
       "source": "Official public @LBCSarasota owner and expanded replay date",
       "verifiedStreamedDate": "2024-08-18",
       "captionStatus": "No English transcript available; held for source evidence; no invented metadata or outline."
+    },
+    {
+      "videoId": "yf64nj1bSN0",
+      "titleClue": "If Christ Be in You, the Holy Spirit Is at Work in You",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on replay.",
+      "verifiedStreamedDate": "2024-08-18",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Aug 18, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "if-christ-be-in-you-the-holy-spirit-is-at-work-in-you-august-18-2024",
+      "sermonStartSeconds": 2598,
+      "pointStartSeconds": [
+        3065,
+        3450,
+        4669
+      ],
+      "sourceVerification": "Actual sermon title or topic, passage and outline in captions; continuity of Dr. Jackson's Romans, Stepping Through the Scriptures and final Revelation series, pastoral self-reference and confirmed historical ministry."
+    },
+    {
+      "videoId": "oOBp_G1ZQ_o",
+      "titleClue": "The Last Messages of the Bible (Part IV): The Promises",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on replay.",
+      "verifiedStreamedDate": "2024-08-14",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Aug 14, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "the-last-messages-of-the-bible-part-iv-the-promises-august-14-2024",
+      "sermonStartSeconds": 1878,
+      "pointStartSeconds": [
+        2067,
+        2715,
+        3226
+      ],
+      "sourceVerification": "Actual sermon title or topic, passage and outline in captions; continuity of Dr. Jackson's Romans, Stepping Through the Scriptures and final Revelation series, pastoral self-reference and confirmed historical ministry."
+    },
+    {
+      "videoId": "9lMyuILLTNI",
+      "titleClue": "The Kingdom United",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on replay.",
+      "verifiedStreamedDate": "2024-08-11",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Aug 11, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "the-kingdom-united-august-11-2024",
+      "sermonStartSeconds": 1166,
+      "pointStartSeconds": [
+        1593,
+        2224,
+        2971
+      ],
+      "sourceVerification": "Actual sermon title or topic, passage and outline in captions; continuity of Dr. Jackson's Romans, Stepping Through the Scriptures and final Revelation series, pastoral self-reference and confirmed historical ministry."
+    },
+    {
+      "videoId": "DMsq5yIqw8A",
+      "titleClue": "The Holy Spirit Will Give You a Spiritual Mind",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on replay.",
+      "verifiedStreamedDate": "2024-08-11",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Aug 11, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "the-holy-spirit-will-give-you-a-spiritual-mind-august-11-2024",
+      "sermonStartSeconds": 2546,
+      "pointStartSeconds": [
+        2919,
+        3628,
+        4314
+      ],
+      "sourceVerification": "Actual sermon title or topic, passage and outline in captions; continuity of Dr. Jackson's Romans, Stepping Through the Scriptures and final Revelation series, pastoral self-reference and confirmed historical ministry."
+    },
+    {
+      "videoId": "Ndbm48Rd_vg",
+      "titleClue": "The Last Messages of the Bible (Part III): The Warning",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on replay.",
+      "verifiedStreamedDate": "2024-07-31",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jul 31, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "the-last-messages-of-the-bible-part-iii-the-warning-july-31-2024",
+      "sermonStartSeconds": 1508,
+      "pointStartSeconds": [
+        1736,
+        2077,
+        2702
+      ],
+      "sourceVerification": "Actual sermon title or topic, passage and outline in captions; continuity of Dr. Jackson's Romans, Stepping Through the Scriptures and final Revelation series, pastoral self-reference and confirmed historical ministry."
+    },
+    {
+      "videoId": "Pyk2yjLKij4",
+      "titleClue": "The Rule of the Judges",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on replay.",
+      "verifiedStreamedDate": "2024-07-28",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jul 28, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "the-rule-of-the-judges-july-28-2024",
+      "sermonStartSeconds": 805,
+      "pointStartSeconds": [
+        1083,
+        3053,
+        3359
+      ],
+      "sourceVerification": "Actual sermon title or topic, passage and outline in captions; continuity of Dr. Jackson's Romans, Stepping Through the Scriptures and final Revelation series, pastoral self-reference and confirmed historical ministry."
+    },
+    {
+      "videoId": "Lnp6M5OPJfw",
+      "titleClue": "The Believer Has Freedom from Sin",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on replay.",
+      "verifiedStreamedDate": "2024-07-28",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jul 28, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "the-believer-has-freedom-from-sin-july-28-2024",
+      "sermonStartSeconds": 2001,
+      "pointStartSeconds": [
+        2289,
+        2811,
+        3431
+      ],
+      "sourceVerification": "Actual sermon title or topic, passage and outline in captions; continuity of Dr. Jackson's Romans, Stepping Through the Scriptures and final Revelation series, pastoral self-reference and confirmed historical ministry."
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
