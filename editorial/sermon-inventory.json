@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 143 detailed candidates tracked; 107 archived, 23 caption export/incomplete-source gaps, two speaker attribution gaps and 755 other unclassified candidates (11 captions ready).",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 158 detailed candidates tracked; 130 archived, 26 caption export/incomplete-source gaps, two speaker attribution gaps and 729 other unclassified candidates.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -2039,7 +2039,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2025-10-08",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-10-08",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete sermon verified from original English captions; published searchable archive entry.",
+      "archiveSlug": "living-by-faith-for-the-cause-of-christ-october-8-2025",
+      "sermonStartSeconds": 3775,
+      "pointStartSeconds": [
+        3777,
+        3831,
+        4112
+      ],
+      "sourceVerification": "Actual owner captions 36:51–39:29 Jeremy introduction, church planting and North Port history; BCPM official profile https://www.bcpm.org/jeremy-rowland.html. Scripture at 62:55 and application to faith promise at 77:40. Descriptive title."
     },
     {
       "videoId": "fio71yWIVLo",
@@ -2047,7 +2055,16 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2025-10-05",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-10-05",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete sermon verified from original English captions; published searchable archive entry.",
+      "archiveSlug": "a-vision-of-god-that-leads-to-missions-october-5-2025",
+      "sermonStartSeconds": 2956,
+      "pointStartSeconds": [
+        3669,
+        4186,
+        4312,
+        4689
+      ],
+      "sourceVerification": "Actual 42:56 introduction as Lou Rossi, Jehovah-Jireh; https://jehovahjirehfoundation.org/leadership/. Scripture at 49:16; actual outline. Descriptive title."
     },
     {
       "videoId": "iA8_4eh5ynE",
@@ -2055,7 +2072,16 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2025-10-01",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-10-01",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete sermon verified from original English captions; published searchable archive entry.",
+      "archiveSlug": "saved-and-called-to-serve-october-1-2025",
+      "sermonStartSeconds": 2853,
+      "pointStartSeconds": [
+        3025,
+        3123,
+        3446,
+        3734
+      ],
+      "sourceVerification": "Actual 39:36 self-identification Jim and Michelle Telman, Uganda; agency profile https://www.globalfaith.net/stories-from-the-field/ordinary-faithfulness. Scripture at 47:33 and actual conclusion before ministry response. Descriptive title."
     },
     {
       "videoId": "UFaZvof1QlQ",
@@ -2063,7 +2089,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2025-09-28",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-09-28",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete sermon verified from original English captions; published searchable archive entry.",
+      "archiveSlug": "christs-ministry-was-for-all-mankind-september-28-2025",
+      "sermonStartSeconds": 2798,
+      "pointStartSeconds": [
+        3612,
+        4089,
+        4872
+      ],
+      "sourceVerification": "Actual captions 46:38 Romans 15; 48:03 exact title; consistent founding pastor Romans series and outline."
     },
     {
       "videoId": "hM6GeyMTxY4",
@@ -2071,7 +2105,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2025-09-24",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-09-24",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete sermon verified from original English captions; published searchable archive entry.",
+      "archiveSlug": "understanding-daniels-seventy-weeks-september-24-2025",
+      "sermonStartSeconds": 1823,
+      "pointStartSeconds": [
+        2051,
+        2908,
+        3275
+      ],
+      "sourceVerification": "Actual 30:23–30:50 Daniel 9:24, 34:11/48:28/54:35 points; 47:44 founder self-reference. Descriptive title."
     },
     {
       "videoId": "LsPzSDk3UOc",
@@ -2087,7 +2129,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2025-09-17",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-09-17",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete sermon verified from original English captions; published searchable archive entry.",
+      "archiveSlug": "how-daniel-received-the-prophecy-of-the-seventy-weeks-september-17-2025",
+      "sermonStartSeconds": 1378,
+      "pointStartSeconds": [
+        1833,
+        2183,
+        2671
+      ],
+      "sourceVerification": "Actual captions 22:58 Daniel 9:20–23, 30:33/36:23/44:31 explicit outline; series continuity. Descriptive title."
     },
     {
       "videoId": "ymj7c2gtcrU",
@@ -2095,7 +2145,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2025-09-14",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-09-14",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete sermon verified from original English captions; published searchable archive entry.",
+      "archiveSlug": "god-is-able-to-give-you-more-than-you-expect-september-14-2025",
+      "sermonStartSeconds": 3849,
+      "pointStartSeconds": [
+        3879,
+        4179,
+        4602
+      ],
+      "sourceVerification": "Actual 15:57 self-identification Stephen Wilson program director and 60:09 introduction; 64:09 Scripture; actual 64–82 minute sermon only. Omit earlier children's personal testimonies."
     },
     {
       "videoId": "fs4r2vv6mEM",
@@ -2111,7 +2169,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2025-09-03",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-09-03",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete sermon verified from original English captions; published searchable archive entry.",
+      "archiveSlug": "daniels-prayer-of-confession-teaches-us-how-to-pray-for-deliverance-september-3-2025",
+      "sermonStartSeconds": 1030,
+      "pointStartSeconds": [
+        1493,
+        2018,
+        2647
+      ],
+      "sourceVerification": "Actual captions 17:10 Daniel 9:15–17; 18:39 exact title and 24:53/33:38/44:07 outline; series continuity."
     },
     {
       "videoId": "kEoQeofQdD0",
@@ -2127,7 +2193,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2025-07-06",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-07-06",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete sermon verified from original English captions; published searchable archive entry.",
+      "archiveSlug": "what-made-america-great-july-6-2025",
+      "sermonStartSeconds": 2215,
+      "pointStartSeconds": [
+        2604,
+        2961,
+        3179
+      ],
+      "sourceVerification": "Expanded date July 6 2025; generic original upload title contradicted by actual Psalm 33:12 and 43:15 exact message question, 43:24/49:21/52:59 points."
     },
     {
       "videoId": "JZOe2mUoIIM",
@@ -2135,7 +2209,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2025-06-25",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-06-25",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete sermon verified from original English captions; published searchable archive entry.",
+      "archiveSlug": "ministrys-most-important-ingredient-june-25-2025",
+      "sermonStartSeconds": 2148,
+      "pointStartSeconds": [
+        2316,
+        2824,
+        3239
+      ],
+      "sourceVerification": "Actual 30:11 introduction Anthony at Bible Baptist Fort Pierce, 32:49 exact title, 36:07 theme, 38:36/47:04/53:59 outline. Not the generic upload title."
     },
     {
       "videoId": "EYIwOwAhjG0",
@@ -2143,7 +2225,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2025-05-18",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-05-18",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete sermon verified from original English captions; published searchable archive entry.",
+      "archiveSlug": "god-has-opened-the-door-of-salvation-to-the-whole-world-may-18-2025",
+      "sermonStartSeconds": 2209,
+      "pointStartSeconds": [
+        2576,
+        3214,
+        3589
+      ],
+      "sourceVerification": "Actual 36:49 Romans 11, 42:17 exact title, 42:56/53:34/59:49 explicit points; generic title accurate only for this recording."
     },
     {
       "videoId": "sQKYLkAkjdQ",
@@ -2151,7 +2241,18 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2025-04-02",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-04-02",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete sermon verified from original English captions; published searchable archive entry.",
+      "archiveSlug": "god-is-omnipotent-april-2-2025",
+      "sermonStartSeconds": 877,
+      "pointStartSeconds": [
+        1162,
+        1776,
+        1970,
+        1996,
+        2034,
+        2082
+      ],
+      "sourceVerification": "Actual captions 14:37 Daniel 6:25–28; 15:59 exact title; 19:22/29:36/32:50/33:16/33:54 points and 38:22 pastor self-reference."
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
