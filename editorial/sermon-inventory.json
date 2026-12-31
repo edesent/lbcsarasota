@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 227 detailed candidates tracked; 188 archived, 36 caption export/incomplete-source gaps, two speaker attribution gaps, one memorial excluded, 660 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 234 detailed candidates tracked; 193 archived, 38 caption export/incomplete-source gaps, two speaker attribution gaps, one memorial excluded, 653 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -3344,6 +3344,46 @@
       "source": "Official public @LBCSarasota Live tab roster; exact owner checked on replay.",
       "verifiedStreamedDate": "2024-06-05",
       "dateEvidence": "Expanded YouTube replay, Streamed live on Jun 5, 2024",
+      "captionStatus": "caption export timeout; no page or metadata draft without verified actual speaker, scripture and outline"
+    },
+    {
+      "videoId": "YXucGYc8TzM",
+      "titleClue": "The New Jerusalem (Part I)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-05-22",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on May 22, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "the-new-jerusalem-part-i-may-22-2024",
+      "sermonStartSeconds": 1420,
+      "pointStartSeconds": [
+        1728,
+        2017,
+        2730
+      ],
+      "sourceVerification": "Actual sermon message, scripture and outline in English captions; speaker self-identifies as Pastor Jackson at 50:09."
+    },
+    {
+      "videoId": "tPRxwrI-lA0",
+      "titleClue": "Kidnaped Converts",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-05-19",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on May 19, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "kidnapped-converts-may-19-2024",
+      "sermonStartSeconds": 1599,
+      "pointStartSeconds": [
+        2103,
+        2521,
+        2795
+      ],
+      "sourceVerification": "Actual sermon title, outline and Scripture in English captions; preacher's account of growing up in Michigan and attending Temple Seminary corroborated by his biographical testimony at Liberty's 48th anniversary (If5fzkqq-fk, 36:13, 51:34)."
+    },
+    {
+      "videoId": "wDCKQL29uZw",
+      "titleClue": "Memorial Day is a Day of Remembering",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on replay.",
+      "verifiedStreamedDate": "2024-05-26",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on May 26, 2024",
       "captionStatus": "caption export timeout; no page or metadata draft without verified actual speaker, scripture and outline"
     }
   ],
