@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream recording IDs verified in editorial/public-livestream-ids.json. First 128 detailed candidates tracked here; 98 archived, 18 caption export/incomplete-source gaps, two speaker attribution gaps, 769 other unclassified candidates (10 captions ready).",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 128 detailed candidates tracked; 107 archived, 19 caption export/incomplete-source gaps, two speaker attribution gaps and 759 other unclassified candidates.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -1634,7 +1634,16 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2026-02-01",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-02-01",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete original English captions reviewed; scripture, message title, speaker and actual point timestamps verified.",
+      "archiveSlug": "discerning-gods-will-february-1-2026",
+      "sermonStartSeconds": 615,
+      "pointStartSeconds": [
+        960,
+        1277,
+        1561,
+        1941,
+        2338
+      ]
     },
     {
       "videoId": "qQfHkRrPjXA",
@@ -1642,7 +1651,7 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2026-01-28",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-01-28",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Incomplete captions: Brent Gellos introduction at 23:33, James 1 sermon begins 26:00; export ends abruptly at 39:19 in First Peter scripture reading before conclusion. Hold until complete sermon source found."
     },
     {
       "videoId": "st_Rdgq5MNw",
@@ -1658,7 +1667,14 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2026-01-21",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-01-21",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete original English captions reviewed; scripture, message title, speaker and actual point timestamps verified.",
+      "archiveSlug": "prophecy-of-antiochus-epiphanes-part-2-january-21-2026",
+      "sermonStartSeconds": 1726,
+      "pointStartSeconds": [
+        2413,
+        2982,
+        3673
+      ]
     },
     {
       "videoId": "6nb3bzcMhQ8",
@@ -1666,7 +1682,14 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2026-01-18",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-01-18",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete original English captions reviewed; scripture, message title, speaker and actual point timestamps verified.",
+      "archiveSlug": "avoid-spiritual-drifting-january-18-2026",
+      "sermonStartSeconds": 2048,
+      "pointStartSeconds": [
+        2610,
+        3541,
+        4285
+      ]
     },
     {
       "videoId": "uXic42VQLP0",
@@ -1682,7 +1705,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2026-01-11",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-01-11",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete original English captions reviewed; scripture, message title, speaker and actual point timestamps verified.",
+      "archiveSlug": "jesus-is-superior-to-angels-january-11-2026",
+      "sermonStartSeconds": 2537,
+      "pointStartSeconds": [
+        3249,
+        3686,
+        4199,
+        4591
+      ]
     },
     {
       "videoId": "YBDSfj4UJ14",
@@ -1690,7 +1721,14 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2026-01-07",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-01-07",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete original English captions reviewed; scripture, message title, speaker and actual point timestamps verified.",
+      "archiveSlug": "prophecy-of-antiochus-epiphanes-part-1-january-7-2026",
+      "sermonStartSeconds": 1230,
+      "pointStartSeconds": [
+        1896,
+        2142,
+        2750
+      ]
     },
     {
       "videoId": "qgti_qVIVw4",
@@ -1698,7 +1736,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2025-12-28",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-12-28",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete original English captions reviewed; scripture, message title, speaker and actual point timestamps verified.",
+      "archiveSlug": "god-can-use-you-december-28-2025",
+      "sermonStartSeconds": 1942,
+      "pointStartSeconds": [
+        3234,
+        3495,
+        3798,
+        4202
+      ]
     },
     {
       "videoId": "tgpxyZD_B-A",
@@ -1722,7 +1768,18 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2025-12-17",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-12-17",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete original English captions reviewed; scripture, message title, speaker and actual point timestamps verified.",
+      "archiveSlug": "god-will-fulfill-his-word-december-17-2025",
+      "sermonStartSeconds": 1290,
+      "pointStartSeconds": [
+        2390,
+        2438,
+        2489,
+        2519,
+        2638,
+        2715,
+        2800
+      ]
     },
     {
       "videoId": "V0eQ1j2Rm5Y",
@@ -1738,7 +1795,18 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2025-12-14",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-12-14",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete original English captions reviewed; scripture, message title, speaker and actual point timestamps verified.",
+      "archiveSlug": "how-to-think-like-a-christian-december-14-2025",
+      "sermonStartSeconds": 476,
+      "pointStartSeconds": [
+        1177,
+        1483,
+        1623,
+        1971,
+        2192,
+        2440,
+        2668
+      ]
     },
     {
       "videoId": "hJ4SxlFUnhs",
@@ -1746,7 +1814,14 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2025-12-10",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-12-10",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Complete original English captions reviewed; scripture, message title, speaker and actual point timestamps verified.",
+      "archiveSlug": "the-powers-that-be-are-ordained-of-god-december-10-2025",
+      "sermonStartSeconds": 1434,
+      "pointStartSeconds": [
+        2289,
+        2756,
+        3227
+      ]
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
