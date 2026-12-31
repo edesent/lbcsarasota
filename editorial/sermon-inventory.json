@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 182 detailed candidates tracked; 149 archived, 31 caption export/incomplete-source gaps, two speaker attribution gaps and 705 other unclassified candidates.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 194 detailed candidates tracked; 157 archived, 34 caption export/incomplete-source gaps, two speaker attribution gaps, one memorial service excluded, and 693 other unclassified candidates.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -2610,6 +2610,164 @@
         5119
       ],
       "sourceVerification": "Introduced in service at 20:29 as evangelist Dave Smith, consistent archive speaker naming; actual sermon. Exact public replay and actual preached outline."
+    },
+    {
+      "videoId": "lcvBPiy1SMM",
+      "titleClue": "God Answers the Prayers of Those Who Seek Him",
+      "source": "Official public @LBCSarasota Live tab roster; church owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-10-02",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-10-02",
+      "captionStatus": "English captions reviewed; complete sermon outline and closing invitation present; archive published",
+      "archiveSlug": "god-answers-the-prayers-of-those-who-seek-him-october-2-2024",
+      "sermonStartSeconds": 1728,
+      "pointStartSeconds": [
+        2297,
+        2732,
+        3284
+      ],
+      "sourceVerification": "Series continuity (Daniel, Rubies from Romans, or Stepping Through the Scriptures), actual pastoral self-reference and verified church founding pastor during this period; actual preached outline."
+    },
+    {
+      "videoId": "ATvqD-LLNYI",
+      "titleClue": "The Epistles (Part 1)",
+      "source": "Official public @LBCSarasota Live tab roster; church owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-09-29",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-09-29",
+      "captionStatus": "English captions reviewed; complete sermon outline and closing invitation present; archive published",
+      "archiveSlug": "the-epistles-part-1-september-29-2024",
+      "sermonStartSeconds": 1259,
+      "pointStartSeconds": [
+        1570,
+        2409
+      ],
+      "sourceVerification": "Series continuity (Daniel, Rubies from Romans, or Stepping Through the Scriptures), actual pastoral self-reference and verified church founding pastor during this period; actual preached outline."
+    },
+    {
+      "videoId": "TDqJ2U65ny4",
+      "titleClue": "God Is for Us",
+      "source": "Official public @LBCSarasota Live tab roster; church owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-09-29",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-09-29",
+      "captionStatus": "English captions reviewed; complete sermon outline and closing invitation present; archive published",
+      "archiveSlug": "god-is-for-us-september-29-2024",
+      "sermonStartSeconds": 2471,
+      "pointStartSeconds": [
+        3019,
+        3484,
+        4195
+      ],
+      "sourceVerification": "Series continuity (Daniel, Rubies from Romans, or Stepping Through the Scriptures), actual pastoral self-reference and verified church founding pastor during this period; actual preached outline."
+    },
+    {
+      "videoId": "0OcZGdRgr8I",
+      "titleClue": "The Gospel",
+      "source": "Official public @LBCSarasota Live tab roster; church owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-09-22",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-09-22",
+      "captionStatus": "English captions reviewed; complete sermon outline and closing invitation present; archive published",
+      "archiveSlug": "the-gospel-september-22-2024",
+      "sermonStartSeconds": 1417,
+      "pointStartSeconds": [
+        1792,
+        2456,
+        2931,
+        3305
+      ],
+      "sourceVerification": "Series continuity (Daniel, Rubies from Romans, or Stepping Through the Scriptures), actual pastoral self-reference and verified church founding pastor during this period; actual preached outline."
+    },
+    {
+      "videoId": "DMHnnFInIpE",
+      "titleClue": "We Have the Perfect Word of God to Guide Us",
+      "source": "Official public @LBCSarasota Live tab roster; church owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-09-18",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-09-18",
+      "captionStatus": "English captions reviewed; complete sermon outline and closing invitation present; archive published",
+      "archiveSlug": "we-have-the-perfect-word-of-god-to-guide-us-september-18-2024",
+      "sermonStartSeconds": 1814,
+      "pointStartSeconds": [
+        2137,
+        2980,
+        3843
+      ],
+      "sourceVerification": "Series continuity (Daniel, Rubies from Romans, or Stepping Through the Scriptures), actual pastoral self-reference and verified church founding pastor during this period; actual preached outline."
+    },
+    {
+      "videoId": "LceRyNPzdho",
+      "titleClue": "God Blesses Faithfulness",
+      "source": "Official public @LBCSarasota Live tab roster; church owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-09-11",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-09-11",
+      "captionStatus": "English captions reviewed; complete sermon outline and closing invitation present; archive published",
+      "archiveSlug": "god-blesses-faithfulness-september-11-2024",
+      "sermonStartSeconds": 1364,
+      "pointStartSeconds": [
+        1635,
+        2255,
+        2839
+      ],
+      "sourceVerification": "Series continuity (Daniel, Rubies from Romans, or Stepping Through the Scriptures), actual pastoral self-reference and verified church founding pastor during this period; actual preached outline."
+    },
+    {
+      "videoId": "z8BZkVMgkSA",
+      "titleClue": "The Most Glorious Promise in Scripture: All Things Work Together for Good",
+      "source": "Official public @LBCSarasota Live tab roster; church owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-09-08",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-09-08",
+      "captionStatus": "English captions reviewed; complete sermon outline and closing invitation present; archive published",
+      "archiveSlug": "the-most-glorious-promise-in-scripture-all-things-work-together-for-good-september-8-2024",
+      "sermonStartSeconds": 1874,
+      "pointStartSeconds": [
+        2311,
+        2675,
+        3604,
+        3950
+      ],
+      "sourceVerification": "Series continuity (Daniel, Rubies from Romans, or Stepping Through the Scriptures), actual pastoral self-reference and verified church founding pastor during this period; actual preached outline."
+    },
+    {
+      "videoId": "aa5BUiFLWyI",
+      "titleClue": "Good Character Will Bring God's Blessing",
+      "source": "Official public @LBCSarasota Live tab roster; church owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-09-04",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-09-04",
+      "captionStatus": "English captions reviewed; complete sermon outline and closing invitation present; archive published",
+      "archiveSlug": "good-character-will-bring-gods-blessing-september-4-2024",
+      "sermonStartSeconds": 1764,
+      "pointStartSeconds": [
+        2026,
+        2524,
+        2837,
+        3224
+      ],
+      "sourceVerification": "Series continuity (Daniel, Rubies from Romans, or Stepping Through the Scriptures), actual pastoral self-reference and verified church founding pastor during this period; actual preached outline."
+    },
+    {
+      "videoId": "dBbE2LeIpzM",
+      "titleClue": "God's Plan is For Believers to Be Like Jesus",
+      "source": "Official public @LBCSarasota Live tab roster; owner and exact date verified",
+      "verifiedStreamedDate": "2024-09-22",
+      "captionStatus": "Caption export timed out; held for source evidence; no invented title, speaker, Scripture or outline."
+    },
+    {
+      "videoId": "F81QvbkcNKI",
+      "titleClue": "Matt Higgins...director Hope Childrens Home",
+      "source": "Official public @LBCSarasota Live tab roster; owner and exact date verified",
+      "verifiedStreamedDate": "2024-09-15",
+      "captionStatus": "Caption export timed out; held for source evidence; no invented title, speaker, Scripture or outline."
+    },
+    {
+      "videoId": "0_jzavEn2qY",
+      "titleClue": "The Return",
+      "source": "Official public @LBCSarasota Live tab roster; owner and exact date verified",
+      "verifiedStreamedDate": "2024-09-08",
+      "captionStatus": "No English transcript available; held for source evidence; no invented title, speaker, Scripture or outline."
+    },
+    {
+      "videoId": "w_TBPxCmsKg",
+      "titleClue": "Home going service for Lorna Abercrombie",
+      "source": "Official public @LBCSarasota Live tab roster; owner and exact date verified",
+      "verifiedStreamedDate": "2024-09-05",
+      "captionStatus": "Memorial service rather than regular sermon recording; excluded from public sermon directory and metadata rewrite unless user specifically requests. No personal memorial transcript details republished."
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
