@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 214 detailed candidates tracked; 176 archived, 35 caption export/incomplete-source gaps, two speaker attribution gaps, one memorial service excluded, and 673 other unclassified candidates.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 219 detailed candidates tracked; 180 archived, 36 caption export/incomplete-source gaps, two speaker attribution gaps, one memorial excluded, 668 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -3083,6 +3083,81 @@
         2689
       ],
       "sourceVerification": "Actual sermon title or topic, passage and outline in captions; continuity of Dr. Jackson's Romans, Stepping Through the Scriptures and final Revelation series, pastoral self-reference and confirmed historical ministry."
+    },
+    {
+      "videoId": "i8-t03madUs",
+      "titleClue": "America is Still Worth Fighting and Dying For!",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-06-30",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jun 30, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "america-is-still-worth-fighting-and-dying-for-june-30-2024",
+      "sermonStartSeconds": 1812,
+      "pointStartSeconds": [
+        2438,
+        3008,
+        3958
+      ],
+      "sourceVerification": "Actual sermon message, scripture and outline in English captions; speaker and historical service date verified."
+    },
+    {
+      "videoId": "fkp1WxIF4y0",
+      "titleClue": "That Ye May Know.. Evangelist Rob Watkins",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-06-26",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jun 26, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "that-ye-may-know-june-26-2024",
+      "sermonStartSeconds": 565,
+      "pointStartSeconds": [
+        618,
+        1612,
+        2512,
+        2656
+      ],
+      "sourceVerification": "Actual sermon message, scripture and outline in English captions; speaker and historical service date verified."
+    },
+    {
+      "videoId": "PCcIb5nPmtw",
+      "titleClue": "He Who Hears and Believes...Has! (Evangelist Rob Watkins)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-06-25",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jun 25, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "he-who-hears-and-believes-has-june-25-2024",
+      "sermonStartSeconds": 382,
+      "pointStartSeconds": [
+        456,
+        1620,
+        1727,
+        1762
+      ],
+      "sourceVerification": "Actual sermon message, scripture and outline in English captions; speaker and historical service date verified."
+    },
+    {
+      "videoId": "s1nJbKBHl90",
+      "titleClue": "Receive and Believe (Evangelist Rob Watkins)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-06-24",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jun 24, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "receive-and-believe-june-24-2024",
+      "sermonStartSeconds": 1068,
+      "pointStartSeconds": [
+        1239,
+        1942,
+        2130,
+        2350
+      ],
+      "sourceVerification": "Actual sermon message, scripture and outline in English captions; speaker and historical service date verified."
+    },
+    {
+      "videoId": "q6xAhu4uvEU",
+      "titleClue": "The Patriarchal Era",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on replay.",
+      "verifiedStreamedDate": "2024-07-07",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jul 7, 2024",
+      "captionStatus": "caption export timeout; no page or metadata draft without verified actual speaker, scripture and outline"
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
