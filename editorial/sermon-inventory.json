@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream recording IDs verified in editorial/public-livestream-ids.json. First 98 detailed candidates tracked here; 89 archived, seven caption export gaps, two speaker attribution gaps, 789 other candidates not yet classified.",
+  "coverage": "887 unique public livestream recording IDs verified in editorial/public-livestream-ids.json. First 113 detailed candidates tracked here; 89 archived, ten caption export gaps, two speaker attribution gaps, 786 other candidates not yet classified (12 have captions ready for review).",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -1425,6 +1425,126 @@
       "titleClue": "Public Live tab candidate",
       "source": "Official public @LBCSarasota Live tab roster",
       "captionStatus": "Public watch-page transcript export timed out in first documented attempt; seek distinct authorized source or later legitimate retry. No title, speaker or Scripture inferred."
+    },
+    {
+      "videoId": "hUORbVODj6c",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster; owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-03-18",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-03-18",
+      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "gOIG1lXpVyM",
+      "titleClue": "Sunday Morning Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster; owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-03-15",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-03-15",
+      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "9i2a0-9nIgg",
+      "titleClue": "Sunday Morning Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster; owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-03-08",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-03-08",
+      "captionStatus": "Public watch-page transcript export timed out in first documented attempt; no message details inferred."
+    },
+    {
+      "videoId": "CZV93YUdnCc",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster; owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-03-04",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-03-04",
+      "captionStatus": "Public watch-page transcript export timed out in first documented attempt; no message details inferred."
+    },
+    {
+      "videoId": "5llpQrt55gc",
+      "titleClue": "Sunday Morning Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster; owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-03-01",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-03-01",
+      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "WQ4_dgieFu0",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster; owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-02-25",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-02-25",
+      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "TdwJifd4T3Q",
+      "titleClue": "Revival Service with Evangelist Scott Pauley- Tuesday Evening Service",
+      "source": "Official public @LBCSarasota Live tab roster; owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-02-24",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-02-24",
+      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "bmFZiYjgXkI",
+      "titleClue": "Revival Service with Evangelist Scott Pauley- Monday Evening Service",
+      "source": "Official public @LBCSarasota Live tab roster; owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-02-23",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-02-23",
+      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "aKsJJ9tZlRM",
+      "titleClue": "Revival Service with Evangelist Scott Pauley- Evening Service",
+      "source": "Official public @LBCSarasota Live tab roster; owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-02-22",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-02-22",
+      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "KlaM9whJCZc",
+      "titleClue": "Revival Service with Evangelist Scott Pauley- Morning Service",
+      "source": "Official public @LBCSarasota Live tab roster; owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-02-22",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-02-22",
+      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "TrC-8zaXt44",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster; owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-02-18",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-02-18",
+      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "xvN4TVmVeYc",
+      "titleClue": "Sunday Morning Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster; owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-02-15",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-02-15",
+      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "MwHYUqtKTa4",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster; owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-02-11",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-02-11",
+      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "v-TCpU0c-Nk",
+      "titleClue": "Sunday Morning Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster; owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-02-08",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-02-08",
+      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "J_-10E1cAeg",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster; owner checked expanded replay.",
+      "verifiedStreamedDate": "2026-02-04",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-02-04",
+      "captionStatus": "Public watch-page transcript export timed out in first documented attempt; no message details inferred."
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
