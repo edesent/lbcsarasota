@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream recording IDs verified in editorial/public-livestream-ids.json. First 90 detailed candidates tracked here; 54 archived, two caption export blockers, one speaker attribution awaiting confirmation, 830 other candidates not yet classified. Recordings are not necessarily distinct sermons.",
+  "coverage": "887 unique public livestream recording IDs verified in editorial/public-livestream-ids.json. First 90 detailed candidates tracked here; 65 archived, three caption export gaps, one speaker attribution awaiting confirmation, 818 other candidates not yet classified. Recordings are not necessarily distinct sermons.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -828,63 +828,180 @@
     {
       "videoId": "DOLjfi_nlFs",
       "titleClue": "Sunday Morning Bible Study - Book of Ruth",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-08-02",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported; sermon title, text, points and timestamps verified.",
+      "archiveSlug": "the-book-of-ruth-the-family-return-and-promises-august-2-2026",
+      "sermonStartSeconds": 210,
+      "pointStartSeconds": [
+        443,
+        1044,
+        1599
+      ]
     },
     {
       "videoId": "RWanwWeLyVA",
       "titleClue": "Wednesday Night Bible Study",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-07-29",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported; sermon title, text, points and timestamps verified.",
+      "archiveSlug": "christians-can-overcome-discouragement-july-29-2026",
+      "sermonStartSeconds": 1528,
+      "pointStartSeconds": [
+        1940,
+        2734,
+        3224
+      ]
     },
     {
       "videoId": "-z1kszvlcIg",
       "titleClue": "Sunday Morning Worship Service with Evangelist Rob Watkins",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-07-26",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported; sermon title, text, points and timestamps verified.",
+      "archiveSlug": "help-im-stuck-july-26-2026",
+      "sermonStartSeconds": 3130,
+      "pointStartSeconds": [
+        3585,
+        3668,
+        3726,
+        3914
+      ]
     },
     {
       "videoId": "QYY42FlTx_I",
       "titleClue": "Sunday Morning Bible Study with Evangelist Rob Watkins",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-07-26",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported; sermon title, text, points and timestamps verified.",
+      "archiveSlug": "jesus-our-substitute-sharing-the-gospel-with-children-july-26-2026",
+      "sermonStartSeconds": 1055,
+      "pointStartSeconds": [
+        1757,
+        1807,
+        1913,
+        1966
+      ]
     },
     {
       "videoId": "X-gCaj8S_G4",
       "titleClue": "Wednesday Night Bible Study",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-07-22",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported; sermon title, text, points and timestamps verified.",
+      "archiveSlug": "christians-can-overcome-injustice-july-22-2026",
+      "sermonStartSeconds": 2278,
+      "pointStartSeconds": [
+        2838,
+        3135,
+        3653
+      ]
     },
     {
       "videoId": "f9p7ydJje1M",
       "titleClue": "Investing Time for Eternity | Pastor Anthony Aiken | 07/19/26 Sunday Morning Worship Service",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-07-19",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported; sermon title, text, points and timestamps verified.",
+      "archiveSlug": "investing-time-for-eternity-july-19-2026",
+      "sermonStartSeconds": 2416,
+      "pointStartSeconds": [
+        2834,
+        3396,
+        3890
+      ]
     },
     {
       "videoId": "TmmFhg04C08",
       "titleClue": "Sunday Morning Worship Service",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-07-19",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported; sermon title, text, points and timestamps verified.",
+      "archiveSlug": "the-book-of-judges-apostasy-appointment-and-appendices-july-19-2026",
+      "sermonStartSeconds": 466,
+      "pointStartSeconds": [
+        610,
+        1016,
+        2550
+      ]
     },
     {
       "videoId": "ey0AVHZznDI",
       "titleClue": "Reaching Your Potential | Pastor Anthony Aiken 07/15/26 Wednesday Night Bible Study",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-07-15",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported; sermon title, text, points and timestamps verified.",
+      "archiveSlug": "reaching-your-potential-july-15-2026",
+      "sermonStartSeconds": 1640,
+      "pointStartSeconds": [
+        2115,
+        2755,
+        3155
+      ]
     },
     {
       "videoId": "r-dA5-_uios",
       "titleClue": "Installation Service of Pastor Anthony Aiken | 07/12/26 Sunday Morning Worship Service",
       "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
-      "eligibility": "Special service or event; assess for a distinct public sermon before adding; avoid memorial personal details."
+      "eligibility": "Installation service, may contain multiple messages; avoid inventing speaker attribution.",
+      "verifiedStreamedDate": "2026-07-12",
+      "dateEvidence": "Public channel exact Installation Service of Pastor Anthony Aiken, July 12, 2026 title and date; confirmed boundary.",
+      "captionStatus": "Public recording checked, transcript export timed out; seek authorized installation manuscript or distinct alternative recording before classifying preached messages."
     },
     {
       "videoId": "kdjVjfQoznI",
       "titleClue": "Wednesday Night Bible Study",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-07-08",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported; sermon title, text, points and timestamps verified.",
+      "archiveSlug": "the-christian-has-the-power-to-forgive-july-8-2026",
+      "sermonStartSeconds": 1648,
+      "pointStartSeconds": [
+        1915,
+        2490,
+        2787
+      ]
     },
     {
       "videoId": "Rlbwi2BkDjc",
       "titleClue": "Sunday Morning Worship Service - Independence Day",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-07-05",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported; sermon title, text, points and timestamps verified.",
+      "archiveSlug": "god-made-america-great-july-5-2026",
+      "sermonStartSeconds": 1980,
+      "pointStartSeconds": [
+        2250,
+        2465,
+        2689,
+        3029,
+        3241
+      ]
     },
     {
       "videoId": "6CjKFmMj4mY",
       "titleClue": "Wednesday Night Bible Study",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-07-01",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported; sermon title, text, points and timestamps verified.",
+      "archiveSlug": "the-christian-should-love-their-enemies-july-1-2026",
+      "sermonStartSeconds": 1627,
+      "pointStartSeconds": [
+        1885,
+        2319,
+        2993
+      ]
     },
     {
       "videoId": "qlBSH56SjMQ",
