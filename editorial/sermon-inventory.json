@@ -28,8 +28,15 @@
       "videoId": "s9JtL_7KcqM",
       "titleClue": "12/13/26 What Do You Do When Your Worried?",
       "studioStreamedDate": "2026-12-13",
-      "captionStatus": "Public watch page: subtitles/closed captions unavailable (checked Dec 30 2026); need verified sermon source/notes and timestamps before publication.",
-      "manuscriptStatus": "Matching sermon manuscript located in authorized church files; delivery and timing still unverified."
+      "captionStatus": "Full auto-generated English captions exported on Dec 30 despite player caption-unavailable warning; actual speaker, title, scripture and preached outline verified.",
+      "manuscriptStatus": "Located authorized manuscript; matched actual preached outline and timing.",
+      "archiveSlug": "what-to-do-when-youre-worried-december-13-2026",
+      "sermonStartSeconds": 2118,
+      "pointStartSeconds": [
+        2480,
+        3161,
+        3596
+      ]
     },
     {
       "videoId": "09ZwPgkvl5I",
@@ -40,14 +47,29 @@
       "videoId": "WNbP6i_kApA",
       "titleClue": "12/9/26 Look Up! It's Christmas",
       "studioStreamedDate": "2026-12-09",
-      "captionStatus": "Public watch page: subtitles/closed captions unavailable (checked Dec 30 2026); need verified sermon source/notes and timestamps before publication."
+      "captionStatus": "Full auto-generated English captions exported on Dec 30 despite player caption-unavailable warning; actual speaker, title, scripture and preached outline verified.",
+      "archiveSlug": "look-up-its-christmas-december-9-2026",
+      "sermonStartSeconds": 1341,
+      "pointStartSeconds": [
+        1500,
+        2472,
+        2920,
+        3326
+      ]
     },
     {
       "videoId": "vgLs4mWllgw",
       "titleClue": "12/6/26 How to Have the Best of Times in the Worst of Times",
       "studioStreamedDate": "2026-12-06",
-      "captionStatus": "Public watch page: subtitles/closed captions unavailable (checked Dec 30 2026); need verified sermon source/notes and timestamps before publication.",
-      "manuscriptStatus": "Matching sermon manuscript located in authorized church files; delivery and timing still unverified."
+      "captionStatus": "Full auto-generated English captions exported on Dec 30 despite player caption-unavailable warning; actual speaker, title, scripture and preached outline verified.",
+      "manuscriptStatus": "Located authorized manuscript; matched actual preached outline and timing.",
+      "archiveSlug": "how-to-have-the-best-of-times-in-the-worst-of-times-december-6-2026",
+      "sermonStartSeconds": 2074,
+      "pointStartSeconds": [
+        2377,
+        3126,
+        3707
+      ]
     },
     {
       "videoId": "68Z-KnAqoSo",
@@ -61,7 +83,11 @@
       "captionStatus": "Full auto-generated English captions exported Dec 30, 2026 despite player saying captions unavailable. Actual preached outline and service date matched manuscript and recording.",
       "archiveSlug": "its-the-thought-that-counts-december-2-2026",
       "sermonStartSeconds": 1349,
-      "pointStartSeconds": [1535, 2182, 2699]
+      "pointStartSeconds": [
+        1535,
+        2182,
+        2699
+      ]
     },
     {
       "videoId": "V49Zy-nb_zI",
