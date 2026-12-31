@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 170 detailed candidates tracked; 139 archived, 29 caption export/incomplete-source gaps, two speaker attribution gaps and 717 other unclassified candidates.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 182 detailed candidates tracked; 139 archived, 30 caption export/incomplete-source gaps, two speaker attribution gaps and 716 other unclassified candidates (11 captions ready).",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -2428,6 +2428,102 @@
         3850
       ],
       "sourceVerification": "Speaker refers to starting this church in service; Matthew 25 sermon actual text and conclusion. Exact public replay and actual preached outline, dated before installation; earlier role Founding Pastor."
+    },
+    {
+      "videoId": "B4ty6dxxQYU",
+      "titleClue": "The Church is to Pray for Missions",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2024-11-17",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-11-17",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "piCPAwIrZFI",
+      "titleClue": "God's Word Teaches Us to Live Righteously",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2024-11-13",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-11-13",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "8suRhpoFTS0",
+      "titleClue": "Jeremy Roland - Furthering the Gospel",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2024-11-10",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-11-10",
+      "captionStatus": "Caption export timed out; source gap. Seek authorized notes/recording, no fabricated metadata."
+    },
+    {
+      "videoId": "vtvNx07RGDo",
+      "titleClue": "Jeremy Roland - Three Principles of Faith Promise - Sunday School",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2024-11-10",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-11-10",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "pmQPZ7IkvdE",
+      "titleClue": "There is Only One True God",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2024-11-06",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-11-06",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "4ZzyfI_41b4",
+      "titleClue": "George Zarris..What in the World is going on With Missions?",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2024-11-03",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-11-03",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "0BEQkXDGYpc",
+      "titleClue": "Keep Your Focus On the Lord",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2024-10-30",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-10-30",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "cTezapdWHUw",
+      "titleClue": "The Church is to Support Missions",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2024-10-27",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-10-27",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "QobB3J_2EHU",
+      "titleClue": "God Is Real",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2024-10-23",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-10-23",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "GFb9vDf51KM",
+      "titleClue": "Arron Simonsen...Missionary to Kenya",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2024-10-20",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-10-20",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "HrRJ_Yz-ZNk",
+      "titleClue": "Missionary Dr. Arthur Lockard - Beams",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2024-10-16",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-10-16",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "3N7SnI197jQ",
+      "titleClue": "Evangelist, David Smith God's Plan for World Evangelism",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2024-10-06",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-10-06",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
