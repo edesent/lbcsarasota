@@ -4988,6 +4988,495 @@ export const sermonArchive: ArchivedSermon[] = [
       "Prayer"
     ]
   },
+  {
+    "slug": "living-by-faith-for-the-cause-of-christ-october-8-2025",
+    "videoId": "Hx1koShrAkU",
+    "title": "Living by Faith for the Cause of Christ",
+    "speaker": "Jeremy Rowland",
+    "speakerRole": "Church Planting Missionary",
+    "scripture": "Acts 11:19–30",
+    "scriptureBook": "Acts",
+    "date": "2025-10-08",
+    "sermonStart": 3775,
+    "description": "Jeremy Rowland shares a missions conference message from the early church at Antioch, encouraging Christians to make Christ's cause their priority and to respond to the needs of other churches with faith and generosity.",
+    "points": [
+      {
+        "heading": "The gospel spreads through persecution",
+        "scripture": "Acts 11:19–21",
+        "explanation": "Believers scattered from Jerusalem continued to preach, and new churches grew as people came to Christ.",
+        "startSeconds": 3777
+      },
+      {
+        "heading": "Encourage and establish new churches",
+        "scripture": "Acts 11:22–26",
+        "explanation": "Barnabas and Paul strengthened the young Antioch church through encouragement, instruction and leadership.",
+        "startSeconds": 3831
+      },
+      {
+        "heading": "Put Christ's cause above personal circumstances",
+        "scripture": "Acts 11:27–30",
+        "explanation": "When famine was predicted, the Antioch believers gave according to their ability to help others. Rowland applies the passage to living by faith and missions giving.",
+        "startSeconds": 4112
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Church Planting",
+      "Faith",
+      "Generosity"
+    ]
+  },
+  {
+    "slug": "a-vision-of-god-that-leads-to-missions-october-5-2025",
+    "videoId": "fio71yWIVLo",
+    "title": "A Vision of God That Leads to Missions",
+    "speaker": "Lou Rossi",
+    "speakerRole": "Evangelist",
+    "scripture": "Isaiah 6:1–10",
+    "scriptureBook": "Isaiah",
+    "date": "2025-10-05",
+    "sermonStart": 2956,
+    "description": "Evangelist Lou Rossi shows how Isaiah's encounter with the holiness of God led to conviction, confession, cleansing and a willing response to God's commission. He connects personal revival with a heart for worldwide missions.",
+    "points": [
+      {
+        "heading": "Conviction",
+        "scripture": "Isaiah 6:1–5",
+        "explanation": "Seeing the Lord's holiness brings an awareness of personal sin and need.",
+        "startSeconds": 3669
+      },
+      {
+        "heading": "Confession",
+        "scripture": "Isaiah 6:5",
+        "explanation": "Isaiah acknowledges his own sin specifically and honestly before God.",
+        "startSeconds": 4186
+      },
+      {
+        "heading": "Cleansing",
+        "scripture": "Isaiah 6:6–7",
+        "explanation": "The Lord removes guilt, preparing Isaiah for restored fellowship and service.",
+        "startSeconds": 4312
+      },
+      {
+        "heading": "Commission",
+        "scripture": "Isaiah 6:8–10",
+        "explanation": "Isaiah willingly responds to God's call to go, even when the work is difficult.",
+        "startSeconds": 4689
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Holiness",
+      "Confession",
+      "Revival",
+      "Calling"
+    ]
+  },
+  {
+    "slug": "saved-and-called-to-serve-october-1-2025",
+    "videoId": "iA8_4eh5ynE",
+    "title": "Saved and Called to Serve",
+    "speaker": "Jim Telman",
+    "speakerRole": "Missionary to Uganda",
+    "scripture": "2 Timothy 1:7–9",
+    "scriptureBook": "2 Timothy",
+    "date": "2025-10-01",
+    "sermonStart": 2853,
+    "description": "Missionary Jim Telman explains that salvation and God's call to serve are inseparable. He encourages believers to overcome fear, accept the cost of gospel service, and be faithful to the opportunities God gives.",
+    "points": [
+      {
+        "heading": "Saved and called",
+        "scripture": "2 Timothy 1:9",
+        "explanation": "Christ saves believers and calls them to participate in His work according to His purpose and grace.",
+        "startSeconds": 3025
+      },
+      {
+        "heading": "Fear is not an excuse",
+        "scripture": "2 Timothy 1:7",
+        "explanation": "God gives the power, love and sound mind needed to serve rather than allowing fear to stop us.",
+        "startSeconds": 3123
+      },
+      {
+        "heading": "Participate in the afflictions of the gospel",
+        "scripture": "2 Timothy 1:8",
+        "explanation": "Sharing the gospel may involve hardship, but ministry deserves priority in Christian life.",
+        "startSeconds": 3446
+      },
+      {
+        "heading": "Be faithful in the work God gives",
+        "scripture": "1 Timothy 1:12",
+        "explanation": "Christ enables believers for ministry, and faithfulness in small responsibilities prepares them for further service.",
+        "startSeconds": 3734
+      }
+    ],
+    "topics": [
+      "Calling",
+      "Missions",
+      "Service",
+      "Faithfulness"
+    ]
+  },
+  {
+    "slug": "christs-ministry-was-for-all-mankind-september-28-2025",
+    "videoId": "UFaZvof1QlQ",
+    "title": "Christ's Ministry Was for All Mankind",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 15:8–13",
+    "scriptureBook": "Romans",
+    "date": "2025-09-28",
+    "sermonStart": 2798,
+    "description": "Dr. Jackson explains that Christ's ministry was not limited to one people. Paul connects the promises to Israel, the inclusion of Gentiles and the enduring hope of believers, urging Christians to share the gospel with everyone.",
+    "points": [
+      {
+        "heading": "Christ's ministry is presented to us",
+        "scripture": "Romans 15:8–9",
+        "explanation": "Jesus fulfilled God's promises and opened the way for Gentiles to glorify God for His mercy.",
+        "startSeconds": 3612
+      },
+      {
+        "heading": "Christ's ministry was predicted for us",
+        "scripture": "Romans 15:9–12",
+        "explanation": "Paul draws on the Old Testament to show that the nations would rejoice and hope in the Lord.",
+        "startSeconds": 4089
+      },
+      {
+        "heading": "Christ's ministry is preserved in us",
+        "scripture": "Romans 15:13",
+        "explanation": "Paul prays that believers would abound in hope through the Holy Spirit, a reminder to continue Christ's mission.",
+        "startSeconds": 4872
+      }
+    ],
+    "topics": [
+      "Gospel",
+      "Missions",
+      "Romans",
+      "Hope"
+    ]
+  },
+  {
+    "slug": "understanding-daniels-seventy-weeks-september-24-2025",
+    "videoId": "hM6GeyMTxY4",
+    "title": "Understanding Daniel's Seventy Weeks",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 9:24",
+    "scriptureBook": "Daniel",
+    "date": "2025-09-24",
+    "sermonStart": 1823,
+    "description": "In his Daniel series, Dr. Jackson explains the historical context of the seventy weeks and why he understands them as a period of years concerning Israel. He urges Christians to take God's Word seriously and be ready for Christ's return.",
+    "points": [
+      {
+        "heading": "The prophecy followed seventy years of captivity",
+        "scripture": "Daniel 9:24; 2 Chronicles 36:21",
+        "explanation": "He relates the earlier captivity to the prophetic timetable and the neglected sabbatical years.",
+        "startSeconds": 2051
+      },
+      {
+        "heading": "The prophecy concerns 490 years",
+        "scripture": "Daniel 9:24; Leviticus 25:8–10",
+        "explanation": "Using the scriptural context and the concept of weeks of years, he explains his interpretation of the seventy weeks.",
+        "startSeconds": 2908
+      },
+      {
+        "heading": "The prophecy concerns the Jewish people",
+        "scripture": "Daniel 9:24",
+        "explanation": "He emphasizes that the passage specifies Daniel's people and holy city, then applies the study to readiness.",
+        "startSeconds": 3275
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Bible Prophecy",
+      "Israel",
+      "Readiness"
+    ]
+  },
+  {
+    "slug": "how-daniel-received-the-prophecy-of-the-seventy-weeks-september-17-2025",
+    "videoId": "j-KqrJ3QHlI",
+    "title": "How Daniel Received the Prophecy of the Seventy Weeks",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 9:20–23",
+    "scriptureBook": "Daniel",
+    "date": "2025-09-17",
+    "sermonStart": 1378,
+    "description": "Dr. Jackson examines the circumstances in which Gabriel brought Daniel the prophecy of the seventy weeks. The lesson emphasizes prayer, God's messengers, and the wisdom and ability God supplies for His will.",
+    "points": [
+      {
+        "heading": "Delivered while Daniel prayed",
+        "scripture": "Daniel 9:20–21",
+        "explanation": "Daniel was confessing sin and praying for his people when God sent the answer.",
+        "startSeconds": 1833
+      },
+      {
+        "heading": "Delivered by an angel",
+        "scripture": "Daniel 9:21",
+        "explanation": "Gabriel was God's messenger; the lesson distinguishes the work of angels from God's own attributes.",
+        "startSeconds": 2183
+      },
+      {
+        "heading": "Delivered verbally",
+        "scripture": "Daniel 9:22–23",
+        "explanation": "Gabriel came to give Daniel understanding. Dr. Jackson applies this to seeking God's wisdom and obeying His direction.",
+        "startSeconds": 2671
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Prayer",
+      "Bible Prophecy",
+      "Angels",
+      "Wisdom"
+    ]
+  },
+  {
+    "slug": "god-is-able-to-give-you-more-than-you-expect-september-14-2025",
+    "videoId": "ymj7c2gtcrU",
+    "title": "God Is Able to Give You More Than You Expect",
+    "speaker": "Stephen Wilson",
+    "speakerRole": "Guest Speaker, Hope Children's Home",
+    "scripture": "Ephesians 3:20",
+    "scriptureBook": "Ephesians",
+    "date": "2025-09-14",
+    "sermonStart": 3849,
+    "description": "Guest speaker Stephen Wilson encourages believers to trust God's extraordinary power. From Ephesians 3, he explains that God is greater than the obstacles people face and able to restore lives and save those who trust Christ.",
+    "points": [
+      {
+        "heading": "God exceeds our expectations",
+        "scripture": "Ephesians 3:20; 1 Samuel 1:11",
+        "explanation": "God's ability surpasses our understanding, and Hannah's prayer illustrates trusting Him amid difficulty.",
+        "startSeconds": 3879
+      },
+      {
+        "heading": "God is able to move mountains",
+        "scripture": "Mark 11:22–23",
+        "explanation": "Wilson applies Christ's teaching to obstacles that hinder spiritual growth and encourages prayer and faith.",
+        "startSeconds": 4179
+      },
+      {
+        "heading": "God is able to restore and save",
+        "scripture": "Isaiah 64:8; Ephesians 3:20",
+        "explanation": "God works in people's lives as a potter works with clay, bringing restoration and pointing them toward salvation in Christ.",
+        "startSeconds": 4602
+      }
+    ],
+    "topics": [
+      "Faith",
+      "Prayer",
+      "Restoration",
+      "Salvation"
+    ]
+  },
+  {
+    "slug": "daniels-prayer-of-confession-teaches-us-how-to-pray-for-deliverance-september-3-2025",
+    "videoId": "mczdRz5cokA",
+    "title": "Daniel's Prayer of Confession Teaches Us How to Pray for Deliverance",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 9:15–17",
+    "scriptureBook": "Daniel",
+    "date": "2025-09-03",
+    "sermonStart": 1030,
+    "description": "Dr. Jackson draws three practical lessons from Daniel's prayer for Jerusalem. He explains how believers can appeal to God's past faithfulness, ask Him to turn away anger, and seek the blessing of His presence.",
+    "points": [
+      {
+        "heading": "Ask God for remembrance",
+        "scripture": "Daniel 9:15",
+        "explanation": "Daniel recalls God's earlier deliverance from Egypt as he asks for help in the present.",
+        "startSeconds": 1493
+      },
+      {
+        "heading": "Ask God for repentance",
+        "scripture": "Daniel 9:16",
+        "explanation": "Daniel asks God to turn away His anger from Jerusalem; Jackson explains the sense of turning in the text.",
+        "startSeconds": 2018
+      },
+      {
+        "heading": "Ask God for radiance",
+        "scripture": "Daniel 9:17",
+        "explanation": "Daniel asks the Lord's face to shine upon the desolate sanctuary and seeks restoration for the Lord's sake.",
+        "startSeconds": 2647
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Prayer",
+      "Confession",
+      "Deliverance"
+    ]
+  },
+  {
+    "slug": "what-made-america-great-july-6-2025",
+    "videoId": "j-9xO4dUHMY",
+    "title": "What Made America Great?",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Psalm 33:12",
+    "scriptureBook": "Psalms",
+    "date": "2025-07-06",
+    "sermonStart": 2215,
+    "description": "Dr. Jackson reflects on freedom, moral and spiritual foundations, and faith in God in a message preached near Independence Day. He encourages believers to pray for the nation and remain faithful to biblical principles.",
+    "points": [
+      {
+        "heading": "Freedom",
+        "scripture": "Psalm 33:12; Leviticus 25:10",
+        "explanation": "He encourages gratitude for freedom and recognizes its value in the life of a nation.",
+        "startSeconds": 2604
+      },
+      {
+        "heading": "Foundations",
+        "scripture": "Psalm 11:3",
+        "explanation": "He urges believers to uphold biblical principles as the foundation for life and society.",
+        "startSeconds": 2961
+      },
+      {
+        "heading": "Faith",
+        "scripture": "Matthew 21:22; Hebrews 11:6",
+        "explanation": "He stresses faith in God and the importance of prayer both personally and for the nation.",
+        "startSeconds": 3179
+      }
+    ],
+    "topics": [
+      "Faith",
+      "Prayer",
+      "Christian Living",
+      "Freedom"
+    ]
+  },
+  {
+    "slug": "ministrys-most-important-ingredient-june-25-2025",
+    "videoId": "JZOe2mUoIIM",
+    "title": "Ministry's Most Important Ingredient",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Guest Preacher, then Pastor of Bible Baptist Church, Fort Pierce",
+    "scripture": "1 Corinthians 13:1–3",
+    "scriptureBook": "1 Corinthians",
+    "date": "2025-06-25",
+    "sermonStart": 2148,
+    "description": "Pastor Anthony Aiken teaches that love is essential to Christian ministry. From 1 Corinthians 13, he shows that speech, knowledge and sacrifice without biblical love amount to nothing, and encourages truth spoken with love.",
+    "points": [
+      {
+        "heading": "Language minus love equals nothing",
+        "scripture": "1 Corinthians 13:1",
+        "explanation": "Even impressive speaking or preaching is empty when it lacks love for the people being served.",
+        "startSeconds": 2316
+      },
+      {
+        "heading": "Knowledge minus love equals nothing",
+        "scripture": "1 Corinthians 13:2",
+        "explanation": "Knowledge alone can produce pride; genuine love builds up others and gives truth its proper expression.",
+        "startSeconds": 2824
+      },
+      {
+        "heading": "Sacrifice minus love equals nothing",
+        "scripture": "1 Corinthians 13:3",
+        "explanation": "Giving possessions or even making great personal sacrifices is of no spiritual profit apart from love.",
+        "startSeconds": 3239
+      }
+    ],
+    "topics": [
+      "Love",
+      "Ministry",
+      "Service",
+      "Christian Living"
+    ]
+  },
+  {
+    "slug": "god-has-opened-the-door-of-salvation-to-the-whole-world-may-18-2025",
+    "videoId": "EYIwOwAhjG0",
+    "title": "God Has Opened the Door of Salvation to the Whole World",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 11:11–16",
+    "scriptureBook": "Romans",
+    "date": "2025-05-18",
+    "sermonStart": 2209,
+    "description": "Dr. Jackson explains from Romans 11 that God's salvation is available to all people. He studies the consequences of Israel's fall, Paul's ministry to Gentiles and the illustration of the firstfruits, encouraging Christians to share the gospel broadly.",
+    "points": [
+      {
+        "heading": "The consequences of Israel's fall",
+        "scripture": "Romans 11:11–12",
+        "explanation": "Paul explains how salvation came to the Gentiles and urges believers not to assume others cannot be saved.",
+        "startSeconds": 2576
+      },
+      {
+        "heading": "The core of Paul's ministry",
+        "scripture": "Romans 11:13–15",
+        "explanation": "Paul's commission to the Gentiles shows God's purpose to reach the world with the gospel.",
+        "startSeconds": 3214
+      },
+      {
+        "heading": "The concept of the firstfruits",
+        "scripture": "Romans 11:16",
+        "explanation": "Paul uses the lump of dough and tree roots to illustrate Israel's spiritual heritage.",
+        "startSeconds": 3589
+      }
+    ],
+    "topics": [
+      "Gospel",
+      "Salvation",
+      "Romans",
+      "Evangelism"
+    ]
+  },
+  {
+    "slug": "god-is-omnipotent-april-2-2025",
+    "videoId": "sQKYLkAkjdQ",
+    "title": "God Is Omnipotent",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 6:25–28",
+    "scriptureBook": "Daniel",
+    "date": "2025-04-02",
+    "sermonStart": 877,
+    "description": "Dr. Jackson examines Darius's decree after Daniel's deliverance from the lions. The lesson explores God's power, peace, faithfulness, eternal kingdom and ability to deliver His people.",
+    "points": [
+      {
+        "heading": "God gives us peace",
+        "scripture": "Daniel 6:25",
+        "explanation": "The Lord is able to give peace even through difficult circumstances.",
+        "startSeconds": 1162
+      },
+      {
+        "heading": "God should be feared",
+        "scripture": "Daniel 6:26",
+        "explanation": "The living God is worthy of reverence and remains steadfast forever.",
+        "startSeconds": 1776
+      },
+      {
+        "heading": "We should be in awe of God",
+        "scripture": "Daniel 6:26",
+        "explanation": "His kingdom cannot be destroyed; nothing can dethrone Him.",
+        "startSeconds": 1970
+      },
+      {
+        "heading": "His dominion shall endure forever",
+        "scripture": "Daniel 6:26",
+        "explanation": "God's rule never ends, giving believers confidence in His kingdom.",
+        "startSeconds": 1996
+      },
+      {
+        "heading": "God is able to deliver",
+        "scripture": "Daniel 6:27",
+        "explanation": "God rescues and delivers His people, encouraging believers to trust Him in prayer.",
+        "startSeconds": 2034
+      },
+      {
+        "heading": "God works signs and wonders",
+        "scripture": "Daniel 6:27–28",
+        "explanation": "Darius recognized that Daniel's rescue was a miracle of God's power, giving believers reason to reverence Him.",
+        "startSeconds": 2082
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "God's Power",
+      "Faith",
+      "Peace",
+      "Deliverance"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
