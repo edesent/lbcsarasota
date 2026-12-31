@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream recording IDs verified in editorial/public-livestream-ids.json. First 98 detailed candidates tracked here; 78 archived, seven caption export gaps, two speaker attribution gaps, 800 other candidates not yet classified (11 of these have captions ready for review).",
+  "coverage": "887 unique public livestream recording IDs verified in editorial/public-livestream-ids.json. First 98 detailed candidates tracked here; 89 archived, seven caption export gaps, two speaker attribution gaps, 789 other candidates not yet classified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -1222,8 +1222,17 @@
       "titleClue": "Wednesday Night Bible Study",
       "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
       "verifiedStreamedDate": "2026-05-13",
-      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-05-13",
-      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+      "dateEvidence": "Expanded public replay metadata confirms service date; full English captions verify message.",
+      "captionStatus": "Full English captions exported; verified speaker, message, Scripture and outline timestamps.",
+      "archiveSlug": "the-final-prophecies-of-daniel-may-13-2026",
+      "sermonStartSeconds": 1535,
+      "pointStartSeconds": [
+        2020,
+        2586,
+        3198
+      ],
+      "speaker": "Dr. Gary Jackson",
+      "speakerEvidence": "Speaker explicitly refers to founding this church approximately 48 years earlier."
     },
     {
       "videoId": "pDykM-yLeSg",
@@ -1236,64 +1245,140 @@
       "titleClue": "Wednesday Night Bible Study",
       "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
       "verifiedStreamedDate": "2026-05-06",
-      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-05-06",
-      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+      "dateEvidence": "Expanded public replay metadata confirms service date; full English captions verify message.",
+      "captionStatus": "Full English captions exported; verified speaker, message, Scripture and outline timestamps.",
+      "archiveSlug": "daniels-final-thoughts-about-the-end-times-may-6-2026",
+      "sermonStartSeconds": 1643,
+      "pointStartSeconds": [
+        2098,
+        2407,
+        2974,
+        3502
+      ],
+      "speaker": "Dr. Gary Jackson",
+      "speakerEvidence": "Two concluding Daniel messages; speaker teaches entire Bible in Sunday school, matching Dr. Jackson's series and subsequent final Daniel lesson."
     },
     {
       "videoId": "omZ4yf-4iyU",
       "titleClue": "Sunday Morning Worship Service",
       "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
       "verifiedStreamedDate": "2026-05-03",
-      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-05-03",
-      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+      "dateEvidence": "Expanded public replay metadata confirms service date; full English captions verify message.",
+      "captionStatus": "Full English captions exported; verified speaker, message, Scripture and outline timestamps.",
+      "archiveSlug": "becoming-spiritually-mature-may-3-2026",
+      "sermonStartSeconds": 2374,
+      "pointStartSeconds": [
+        3100,
+        3581,
+        4253
+      ],
+      "speaker": "Dr. Gary Jackson",
+      "speakerEvidence": "Speaker explicitly refers to founding this church approximately 48 years earlier."
     },
     {
       "videoId": "zAXIyTesxnE",
       "titleClue": "Wednesday Night Bible Study",
       "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
       "verifiedStreamedDate": "2026-04-29",
-      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-04-29",
-      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+      "dateEvidence": "Expanded public replay metadata confirms service date; full English captions verify message.",
+      "captionStatus": "Full English captions exported; verified speaker, message, Scripture and outline timestamps.",
+      "archiveSlug": "little-is-much-when-god-is-in-it-april-29-2026",
+      "sermonStartSeconds": 1638,
+      "pointStartSeconds": [
+        1946,
+        2453,
+        2774
+      ],
+      "speaker": "Pastor Jeremy Coppock",
+      "speakerEvidence": "Introduction at 22:57, verified spelling https://www.faithfulbaptist.com/our_staff"
     },
     {
       "videoId": "MwBMeEW2dY4",
       "titleClue": "Sunday Morning Worship Service",
       "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
       "verifiedStreamedDate": "2026-04-26",
-      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-04-26",
-      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+      "dateEvidence": "Expanded public replay metadata confirms service date; full English captions verify message.",
+      "captionStatus": "Full English captions exported; verified speaker, message, Scripture and outline timestamps.",
+      "archiveSlug": "it-is-time-to-sound-the-alarm-april-26-2026",
+      "sermonStartSeconds": 3494,
+      "pointStartSeconds": [
+        4353,
+        4442,
+        4664,
+        4937,
+        4989
+      ],
+      "speaker": "Lou Rossi",
+      "speakerEvidence": "Explicit introduction at 51:58; verified role https://www.countdownrevival.org/"
     },
     {
       "videoId": "6zy5_KKKTwU",
       "titleClue": "Wednesday Night Bible Study",
       "source": "Official public @LBCSarasota Live tab roster",
       "verifiedStreamedDate": "2026-04-22",
-      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-04-22",
-      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+      "dateEvidence": "Expanded public replay metadata confirms service date; full English captions verify message.",
+      "captionStatus": "Full English captions exported; verified speaker, message, Scripture and outline timestamps.",
+      "archiveSlug": "bring-them-to-jesus-april-22-2026",
+      "sermonStartSeconds": 1912,
+      "pointStartSeconds": [
+        2524,
+        2780,
+        3512
+      ],
+      "speaker": "George Zarris",
+      "speakerEvidence": "Explicit missionary introduction or self-identification; verified spelling https://fbmi.org/missionary/zarris"
     },
     {
       "videoId": "zrZ0mOvNMZE",
       "titleClue": "Wednesday Night Bible Study",
       "source": "Official public @LBCSarasota Live tab roster",
       "verifiedStreamedDate": "2026-04-15",
-      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-04-15",
-      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+      "dateEvidence": "Expanded public replay metadata confirms service date; full English captions verify message.",
+      "captionStatus": "Full English captions exported; verified speaker, message, Scripture and outline timestamps.",
+      "archiveSlug": "the-calling-of-the-apostles-april-15-2026",
+      "sermonStartSeconds": 1817,
+      "pointStartSeconds": [
+        2066,
+        2469,
+        2781
+      ],
+      "speaker": "George Zarris",
+      "speakerEvidence": "Explicit missionary introduction or self-identification; verified spelling https://fbmi.org/missionary/zarris"
     },
     {
       "videoId": "mlC5za75N1Y",
       "titleClue": "Sunday Morning Worship Service",
       "source": "Official public @LBCSarasota Live tab roster",
       "verifiedStreamedDate": "2026-04-12",
-      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-04-12",
-      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+      "dateEvidence": "Expanded public replay metadata confirms service date; full English captions verify message.",
+      "captionStatus": "Full English captions exported; verified speaker, message, Scripture and outline timestamps.",
+      "archiveSlug": "oh-how-love-i-thy-law-april-12-2026",
+      "sermonStartSeconds": 2460,
+      "pointStartSeconds": [
+        3478,
+        4111,
+        4545
+      ],
+      "speaker": "Dr. Don Strange",
+      "speakerEvidence": "Introduction at 40:29, speaker self-identifies at 57:54; https://winklerroadbaptistchurch.com/about-us"
     },
     {
       "videoId": "7RJjF4wsY5Y",
       "titleClue": "Wednesday Night Bible Study",
       "source": "Official public @LBCSarasota Live tab roster",
       "verifiedStreamedDate": "2026-04-08",
-      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-04-08",
-      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+      "dateEvidence": "Expanded public replay metadata confirms service date; full English captions verify message.",
+      "captionStatus": "Full English captions exported; verified speaker, message, Scripture and outline timestamps.",
+      "archiveSlug": "daniel-faithful-in-a-foreign-land-april-8-2026",
+      "sermonStartSeconds": 1474,
+      "pointStartSeconds": [
+        1638,
+        2092,
+        2396,
+        2968
+      ],
+      "speaker": "George Zarris",
+      "speakerEvidence": "Explicit missionary introduction or self-identification; verified spelling https://fbmi.org/missionary/zarris"
     },
     {
       "videoId": "SuUAhFRfxNc",
@@ -1306,16 +1391,34 @@
       "titleClue": "Wednesday Night Bible Study",
       "source": "Official public @LBCSarasota Live tab roster",
       "verifiedStreamedDate": "2026-04-01",
-      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-04-01",
-      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+      "dateEvidence": "Expanded public replay metadata confirms service date; full English captions verify message.",
+      "captionStatus": "Full English captions exported; verified speaker, message, Scripture and outline timestamps.",
+      "archiveSlug": "we-are-on-the-winning-side-april-1-2026",
+      "sermonStartSeconds": 1531,
+      "pointStartSeconds": [
+        1924,
+        2346,
+        2577
+      ],
+      "speaker": "George Zarris",
+      "speakerEvidence": "Explicit missionary introduction or self-identification; verified spelling https://fbmi.org/missionary/zarris"
     },
     {
       "videoId": "urqhpc8uWJQ",
       "titleClue": "Palm Sunday Morning Worship Service",
       "source": "Official public @LBCSarasota Live tab roster",
       "verifiedStreamedDate": "2026-03-29",
-      "dateEvidence": "Expanded public replay metadata, Streamed live on 2026-03-29",
-      "captionStatus": "Full English captions exported; awaiting source review, speaker and sermon outline verification before publication."
+      "dateEvidence": "Expanded public replay metadata confirms service date; full English captions verify message.",
+      "captionStatus": "Full English captions exported; verified speaker, message, Scripture and outline timestamps.",
+      "archiveSlug": "three-palms-at-gethsemane-march-29-2026",
+      "sermonStartSeconds": 2393,
+      "pointStartSeconds": [
+        3231,
+        4398,
+        4897
+      ],
+      "speaker": "Dave Smith",
+      "speakerEvidence": "Introduction at 37:52 names Dave Smith and evangelism ministry."
     },
     {
       "videoId": "5O4CFuN8LNE",
