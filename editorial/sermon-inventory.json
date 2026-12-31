@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream recording IDs verified in editorial/public-livestream-ids.json. First 90 detailed candidates tracked here; 45 archived, two caption export blockers, 840 other candidates not yet classified. Recordings are not necessarily distinct sermons.",
+  "coverage": "887 unique public livestream recording IDs verified in editorial/public-livestream-ids.json. First 90 detailed candidates tracked here; 54 archived, two caption export blockers, one speaker attribution awaiting confirmation, 830 other candidates not yet classified. Recordings are not necessarily distinct sermons.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -684,52 +684,146 @@
     {
       "videoId": "h9jrNLgE8bo",
       "titleClue": "08/26/26 The Destructive Power of the Tongue",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-08-26",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported and sermon title, text, points and timestamps verified.",
+      "archiveSlug": "the-destructive-power-of-the-tongue-august-26-2026",
+      "sermonStartSeconds": 1631,
+      "pointStartSeconds": [
+        1876,
+        2304,
+        3054
+      ]
     },
     {
       "videoId": "NW5HeIKnpDQ",
       "titleClue": "08/23/26 How To Live Debt Free",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-08-23",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported and sermon title, text, points and timestamps verified.",
+      "archiveSlug": "how-to-live-debt-free-august-23-2026",
+      "sermonStartSeconds": 2217,
+      "pointStartSeconds": [
+        2685,
+        3165,
+        3910
+      ]
     },
     {
       "videoId": "klhgCbBeCK4",
       "titleClue": "08/23/26 Using What You've Got Bible Study",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-08-23",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported and sermon title, text, points and timestamps verified.",
+      "archiveSlug": "using-what-youve-got-august-23-2026",
+      "sermonStartSeconds": 241,
+      "pointStartSeconds": [
+        542,
+        1393,
+        2092
+      ]
     },
     {
       "videoId": "vELj4RwRo-w",
       "titleClue": "08/19/26 A Warning Label For the Tongue Wed Evening",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-08-19",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported and sermon title, text, points and timestamps verified.",
+      "archiveSlug": "a-warning-label-for-the-tongue-august-19-2026",
+      "sermonStartSeconds": 2138,
+      "pointStartSeconds": [
+        2323,
+        2992,
+        3620
+      ]
     },
     {
       "videoId": "JQ8KUHydsUA",
       "titleClue": "08/16/26 Sunday Morning Worship",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-08-16",
+      "dateEvidence": "Public replay expanded description Streamed live on Aug 16, 2026.",
+      "captionStatus": "Full English captions exported. Hebrews 8:1–13, The Ministry of Christ; verify speaker identity before publication.",
+      "eligibility": "Distinct public sermon; speaker attribution pending."
     },
     {
       "videoId": "e0rhtVJtaMs",
       "titleClue": "08/16/26 Book of I Samuel (Sunday School)",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-08-16",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported and sermon title, text, points and timestamps verified.",
+      "archiveSlug": "first-samuel-saul-and-the-early-life-of-david-august-16-2026",
+      "sermonStartSeconds": 301,
+      "pointStartSeconds": [
+        447,
+        1053,
+        1631
+      ]
     },
     {
       "videoId": "_kMpgw3oc_Y",
       "titleClue": "08/12/26 Wednesday Evening Service",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-08-12",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported and sermon title, text, points and timestamps verified.",
+      "archiveSlug": "christians-can-overcome-bitterness-august-12-2026",
+      "sermonStartSeconds": 1896,
+      "pointStartSeconds": [
+        2222,
+        2769,
+        3090
+      ]
     },
     {
       "videoId": "G8s_bI9d_do",
       "titleClue": "Sunday Morning Bible Study - I Samuel",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-08-09",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported and sermon title, text, points and timestamps verified.",
+      "archiveSlug": "first-samuel-the-life-and-ministry-of-samuel-august-9-2026",
+      "sermonStartSeconds": 433,
+      "pointStartSeconds": [
+        806,
+        1067,
+        1714
+      ]
     },
     {
       "videoId": "dobLfpyNCF0",
       "titleClue": "Wednesday Night Bible Study",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-08-05",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported and sermon title, text, points and timestamps verified.",
+      "archiveSlug": "no-spare-parts-august-5-2026",
+      "sermonStartSeconds": 2134,
+      "pointStartSeconds": [
+        2464,
+        3345,
+        3988
+      ]
     },
     {
       "videoId": "u7c1V-16Un4",
       "titleClue": "Sunday Morning Worship Service",
-      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication."
+      "source": "Public YouTube channel Live grid, newest-first, observed Dec 30 2026; official visible video ID/title. Verify exact service date and actual sermon eligibility from each replay before publication.",
+      "verifiedStreamedDate": "2026-08-02",
+      "dateEvidence": "Public replay expanded description Streamed live on; actual full English auto-caption transcript confirms sermon.",
+      "captionStatus": "Full English captions exported and sermon title, text, points and timestamps verified.",
+      "archiveSlug": "having-your-strength-renewed-august-2-2026",
+      "sermonStartSeconds": 2390,
+      "pointStartSeconds": [
+        2618,
+        3617,
+        4433
+      ]
     },
     {
       "videoId": "DOLjfi_nlFs",
