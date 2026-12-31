@@ -7089,6 +7089,297 @@ export const sermonArchive: ArchivedSermon[] = [
       "Christian Life"
     ]
   },
+  {
+    "slug": "the-last-messages-of-the-bible-the-sayings-part-ii-july-24-2024",
+    "videoId": "XuOMnDuuZy0",
+    "title": "The Last Messages of the Bible: The Sayings (Part II)",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Revelation 22:8–11",
+    "scriptureBook": "Revelation",
+    "date": "2024-07-24",
+    "sermonStart": 1451,
+    "description": "Dr. Gary Jackson continues the final messages of Revelation, explaining that worship belongs to God alone, the prophecy must not be sealed, and the final warning urges believers to serve faithfully while there is still time.",
+    "points": [
+      {
+        "heading": "The sayings of Revelation are to worship God",
+        "scripture": "Revelation 22:8–9; 19:10",
+        "explanation": "John is rebuked for worshipping the angel; worship belongs only to God.",
+        "startSeconds": 1637
+      },
+      {
+        "heading": "The sayings of Revelation are not to be sealed",
+        "scripture": "Revelation 22:10; Daniel 12:4",
+        "explanation": "Unlike Daniel, John is told not to seal the prophecy because the time is at hand; believers should study and proclaim it.",
+        "startSeconds": 2013
+      },
+      {
+        "heading": "The sayings of Revelation are final",
+        "scripture": "Revelation 22:11",
+        "explanation": "The warning underscores the eternal significance of salvation and the urgency of serving Christ now.",
+        "startSeconds": 2402
+      }
+    ],
+    "topics": [
+      "Revelation",
+      "Worship",
+      "Prophecy",
+      "Return of Christ",
+      "Faithfulness"
+    ]
+  },
+  {
+    "slug": "conquering-the-land-july-21-2024",
+    "videoId": "1yMjEmqvBc4",
+    "title": "Conquering the Land",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Joshua 1:7–9; 3; 6–8; 11",
+    "scriptureBook": "Joshua",
+    "date": "2024-07-21",
+    "sermonStart": 1001,
+    "description": "In the Stepping Through the Scriptures series, Dr. Gary Jackson reviews Joshua's commission, Israel's crossing of Jordan and conquest of Canaan. He contrasts wholehearted obedience with the consequences of relying on self and leaving God's instructions incomplete.",
+    "points": [
+      {
+        "heading": "The historical context",
+        "scripture": "Joshua 1:7–9; Numbers 32:10–12; 20:7–13; Joshua 3; 6–8; 11:19, 22",
+        "explanation": "Joshua leads Israel after the wilderness years; victories and setbacks illustrate the importance of fully obeying God.",
+        "startSeconds": 1300
+      },
+      {
+        "heading": "The results of Joshua’s incomplete obedience",
+        "scripture": "Joshua 11:19, 22; 1 Samuel 17:4; Acts 1:8; Hebrews 10:25",
+        "explanation": "The preacher connects later difficulties to incomplete obedience and applies the principle to worship, witnessing, prayer and Bible study.",
+        "startSeconds": 2480
+      }
+    ],
+    "topics": [
+      "Joshua",
+      "Old Testament Survey",
+      "Obedience",
+      "Faithfulness",
+      "Courage"
+    ]
+  },
+  {
+    "slug": "the-struggle-to-live-for-the-lord-july-21-2024",
+    "videoId": "pr9_KiCtHmQ",
+    "title": "The Struggle to Live for the Lord",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 7:14–25",
+    "scriptureBook": "Romans",
+    "date": "2024-07-21",
+    "sermonStart": 1951,
+    "description": "From Romans 7, Dr. Gary Jackson addresses the Christian's struggle with sin. The law reveals our need but cannot remedy it; the old nature works against the believer, and victory comes through Jesus Christ.",
+    "points": [
+      {
+        "heading": "The struggle is not with the law",
+        "scripture": "Romans 7:14",
+        "explanation": "The law is spiritual and exposes sin, but it cannot save or deliver a person from its power.",
+        "startSeconds": 2430
+      },
+      {
+        "heading": "The struggle is with the old nature",
+        "scripture": "Romans 7:15–23; 5:12",
+        "explanation": "The old nature inclines people toward the wrong they know, contains no inherent good and wars against the mind.",
+        "startSeconds": 2747
+      },
+      {
+        "heading": "The struggle is won through Christ",
+        "scripture": "Romans 7:24–25",
+        "explanation": "Through Jesus Christ, believers can live in the new nature rather than yield to the old, relying on His power and encouraging one another.",
+        "startSeconds": 3884
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Sin",
+      "Spiritual Growth",
+      "Victory in Christ",
+      "Christian Life"
+    ]
+  },
+  {
+    "slug": "the-last-messages-of-the-bible-the-sayings-part-i-july-17-2024",
+    "videoId": "ZjutIvVyyTo",
+    "title": "The Last Messages of the Bible: The Sayings (Part I)",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Revelation 22:6–7",
+    "scriptureBook": "Revelation",
+    "date": "2024-07-17",
+    "sermonStart": 1679,
+    "description": "Dr. Gary Jackson studies the closing sayings of Revelation, emphasizing the trustworthiness of God's Word, Christ's imminent return, and the blessing promised to those who keep the words of the prophecy.",
+    "points": [
+      {
+        "heading": "The sayings of Revelation are faithful and true",
+        "scripture": "Revelation 22:6; 22:18–19",
+        "explanation": "The angel authenticates the revealed truth, and Scripture warns against adding to or taking away from it.",
+        "startSeconds": 2052
+      },
+      {
+        "heading": "The sayings of Revelation are coming shortly",
+        "scripture": "Revelation 22:6–7",
+        "explanation": "The imminent return of Christ calls believers to live expectantly and be ready.",
+        "startSeconds": 2677
+      },
+      {
+        "heading": "The sayings of Revelation bless those who keep them",
+        "scripture": "Revelation 22:7; 1:3",
+        "explanation": "The promise of blessing motivates reading, hearing and obeying the Word, not neglecting it because prophecy feels difficult.",
+        "startSeconds": 3028
+      }
+    ],
+    "topics": [
+      "Revelation",
+      "Scripture",
+      "Prophecy",
+      "Return of Christ",
+      "Obedience"
+    ]
+  },
+  {
+    "slug": "the-exodus-july-14-2024",
+    "videoId": "pa4zTFpbZQA",
+    "title": "The Exodus",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Exodus 8:1; 13:21–22; Numbers 14:33; Deuteronomy 1:8",
+    "scriptureBook": "Exodus",
+    "date": "2024-07-14",
+    "sermonStart": 1009,
+    "description": "In this Old Testament survey message, Dr. Gary Jackson traces Israel's deliverance and wilderness journey, urging Christians to keep moving forward in God's will rather than settle for compromise or spiritual stagnation.",
+    "points": [
+      {
+        "heading": "The record of events",
+        "scripture": "Exodus 1; 5; 8:1; Numbers 13–14",
+        "explanation": "Israel's bondage, Moses' call, deliverance and wilderness journey set the context for the lesson.",
+        "startSeconds": 1196
+      },
+      {
+        "heading": "Satan’s compromises",
+        "scripture": "Exodus 8:28; 10:8–11, 24",
+        "explanation": "Pharaoh's offers illustrate temptation to withhold complete commitment, family influence or possessions from God's service.",
+        "startSeconds": 1925
+      },
+      {
+        "heading": "God’s plan",
+        "scripture": "Deuteronomy 1:8; 1 Corinthians 2:14; 3:1",
+        "explanation": "God intended Israel to enter the promised land; the preacher uses Egypt, wilderness and Canaan as pictures of different spiritual conditions.",
+        "startSeconds": 2236
+      },
+      {
+        "heading": "God’s punishment",
+        "scripture": "Numbers 14:33; Romans 12:1–2",
+        "explanation": "Israel's refusal brought wilderness wandering; believers are urged to surrender to God's perfect will.",
+        "startSeconds": 2482
+      },
+      {
+        "heading": "God’s provision",
+        "scripture": "Exodus 13:21–22",
+        "explanation": "God provided light, guidance and necessities even in the wilderness, encouraging His people to follow Him fully.",
+        "startSeconds": 2597
+      }
+    ],
+    "topics": [
+      "Exodus",
+      "Old Testament Survey",
+      "God’s Will",
+      "Compromise",
+      "Spiritual Growth"
+    ]
+  },
+  {
+    "slug": "the-purpose-of-the-law-july-14-2024",
+    "videoId": "jc_z6eKfJHY",
+    "title": "The Purpose of the Law",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 7:7–13",
+    "scriptureBook": "Romans",
+    "date": "2024-07-14",
+    "sermonStart": 1890,
+    "description": "Dr. Gary Jackson explains why God's law remains important even though believers are under grace. The law exposes sin and its seriousness, but salvation and hope are found in Jesus Christ rather than law-keeping.",
+    "points": [
+      {
+        "heading": "The law reveals sin",
+        "scripture": "Romans 7:7",
+        "explanation": "God's standard reveals sins that people might otherwise fail to recognize.",
+        "startSeconds": 2300
+      },
+      {
+        "heading": "The law arouses sin",
+        "scripture": "Romans 7:8–9; 5:12",
+        "explanation": "The commandment exposes the inherited sinful nature and its tendency to resist God's standard.",
+        "startSeconds": 2734
+      },
+      {
+        "heading": "The law kills",
+        "scripture": "Romans 7:10–11",
+        "explanation": "The law cannot impart eternal life; it reveals condemnation and the need for salvation.",
+        "startSeconds": 3141
+      },
+      {
+        "heading": "The law shows the sinfulness of sin",
+        "scripture": "Romans 7:12–13",
+        "explanation": "The commandment is holy, just and good; the problem is sin, which is revealed as exceedingly sinful.",
+        "startSeconds": 3574
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Law",
+      "Grace",
+      "Sin",
+      "Salvation"
+    ]
+  },
+  {
+    "slug": "the-heavenly-inhabitants-july-10-2024",
+    "videoId": "DCq_NmKKfiI",
+    "title": "The Heavenly Inhabitants",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Revelation 22:4–5",
+    "scriptureBook": "Revelation",
+    "date": "2024-07-10",
+    "sermonStart": 1421,
+    "description": "Dr. Gary Jackson describes the privileges promised to redeemed inhabitants of the new heaven, new earth and New Jerusalem: seeing God's face, bearing His name, receiving His light and reigning with Him forever.",
+    "points": [
+      {
+        "heading": "The heavenly inhabitants will see God’s face",
+        "scripture": "Revelation 22:4; Exodus 33:20",
+        "explanation": "Redeemed believers will behold God in glorified bodies, a privilege unavailable in mortal bodies.",
+        "startSeconds": 1652
+      },
+      {
+        "heading": "The heavenly inhabitants will have God’s name in their foreheads",
+        "scripture": "Revelation 22:4; 1 Corinthians 6:19–20",
+        "explanation": "God's name signifies that the redeemed belong to Him, having been bought with a price.",
+        "startSeconds": 2050
+      },
+      {
+        "heading": "The heavenly inhabitants will have God as their light",
+        "scripture": "Revelation 22:5",
+        "explanation": "The eternal city needs no artificial light or sun because God provides its light.",
+        "startSeconds": 2357
+      },
+      {
+        "heading": "The heavenly inhabitants will reign with God forever",
+        "scripture": "Revelation 22:5; Daniel 7:27; Luke 19:12–26",
+        "explanation": "The saints will reign with Christ in His eternal kingdom; the message encourages faithfulness in present service.",
+        "startSeconds": 2689
+      }
+    ],
+    "topics": [
+      "Revelation",
+      "Heaven",
+      "Eternal Life",
+      "Salvation",
+      "Faithfulness"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
