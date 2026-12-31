@@ -3289,6 +3289,62 @@
         3059
       ],
       "sourceVerification": "Actual sermon message, scripture and outline in English captions; speaker and historical service date verified."
+    },
+    {
+      "videoId": "bLV4f2ooWQ4",
+      "titleClue": "The Book - James",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-06-02",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jun 2, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "the-book-james-june-2-2024",
+      "sermonStartSeconds": 665,
+      "pointStartSeconds": [
+        950,
+        1216,
+        1630
+      ],
+      "sourceVerification": "Actual sermon message, scripture and outline in English captions; speaker and historical service date verified."
+    },
+    {
+      "videoId": "fAY9cgdn1DM",
+      "titleClue": "Believers Are No Longer in Dominion to Sin",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-06-02",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jun 2, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "believers-no-longer-in-dominion-to-sin-june-2-2024",
+      "sermonStartSeconds": 1966,
+      "pointStartSeconds": [
+        2334,
+        2909,
+        3458
+      ],
+      "sourceVerification": "Actual sermon message, scripture and outline in English captions; speaker and historical service date verified."
+    },
+    {
+      "videoId": "gerxwxoSeeo",
+      "titleClue": "The New Jerusalem (Part II)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on expanded replay.",
+      "verifiedStreamedDate": "2024-05-29",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on May 29, 2024",
+      "captionStatus": "English captions reviewed; actual scripture, preached outline and message verified; archive published",
+      "archiveSlug": "the-new-jerusalem-part-ii-may-29-2024",
+      "sermonStartSeconds": 1776,
+      "pointStartSeconds": [
+        2200,
+        2564,
+        3098
+      ],
+      "sourceVerification": "Actual sermon message, scripture and outline in English captions; speaker and historical service date verified."
+    },
+    {
+      "videoId": "xzPHxupE5Xk",
+      "titleClue": "The New Jerusalem (Part III)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on replay.",
+      "verifiedStreamedDate": "2024-06-05",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Jun 5, 2024",
+      "captionStatus": "caption export timeout; no page or metadata draft without verified actual speaker, scripture and outline"
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
