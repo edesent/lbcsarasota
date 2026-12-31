@@ -155,6 +155,7 @@ export default function EventsPage() {
 
             {today <= "2027-02-07" && (
               <div id="life-at-liberty" className="mb-12 scroll-mt-24 overflow-hidden rounded-3xl border border-cream-dark bg-cream shadow-sm">
+                <img src="/events/life-at-liberty-february-7-2027.png" alt="Life at Liberty — New &amp; Prospective Members Class, Sunday, February 7, 2027 at 5:00 PM. Sign up in the lobby." className="w-full h-auto block" />
                 <div className="p-8 md:p-10">
                   <p className="text-xs font-bold tracking-[0.18em] uppercase text-gold-dark mb-2">Sunday, February 7, 2027 · 5:00 PM</p>
                   <h2 className="font-serif text-3xl md:text-4xl font-bold text-text-dark mb-4">Life at Liberty Class</h2>
