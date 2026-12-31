@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 182 detailed candidates tracked; 139 archived, 30 caption export/incomplete-source gaps, two speaker attribution gaps and 716 other unclassified candidates (11 captions ready).",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 182 detailed candidates tracked; 149 archived, 31 caption export/incomplete-source gaps, two speaker attribution gaps and 705 other unclassified candidates.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -2435,7 +2435,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2024-11-17",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-11-17",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "English captions reviewed; full sermon and closing invitation present; archive published",
+      "archiveSlug": "the-church-is-to-pray-for-missions-november-17-2024",
+      "sermonStartSeconds": 2241,
+      "pointStartSeconds": [
+        3199,
+        3557,
+        4394
+      ],
+      "sourceVerification": "Dr. Jackson preaching immediately following church mission conference; references church ministry and previous conference speakers, consecutive verified 2024 services. Exact public replay and actual preached outline."
     },
     {
       "videoId": "piCPAwIrZFI",
@@ -2443,7 +2451,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2024-11-13",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-11-13",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "English captions reviewed; full sermon and closing invitation present; archive published",
+      "archiveSlug": "gods-word-teaches-us-to-live-righteously-november-13-2024",
+      "sermonStartSeconds": 1706,
+      "pointStartSeconds": [
+        2029,
+        2648,
+        3031
+      ],
+      "sourceVerification": "Speaker identifies as Pastor Jackson in service and sermon; Daniel study. Exact public replay and actual preached outline."
     },
     {
       "videoId": "8suRhpoFTS0",
@@ -2459,7 +2475,7 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2024-11-10",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-11-10",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "Incomplete source review: captions end mid-word at 42:21 after sowing/reaping teaching and final appeal; original title promises three principles but first main principle and four subpoints are evident. Verify full actual recording or authorized notes before classifying; no fabricated outline."
     },
     {
       "videoId": "pmQPZ7IkvdE",
@@ -2467,7 +2483,16 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2024-11-06",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-11-06",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "English captions reviewed; full sermon and closing invitation present; archive published",
+      "archiveSlug": "there-is-only-one-true-god-november-6-2024",
+      "sermonStartSeconds": 1575,
+      "pointStartSeconds": [
+        1876,
+        2320,
+        2610,
+        2925
+      ],
+      "sourceVerification": "2024 Daniel study continuity with preceding and following verified Dr. Jackson recordings; autobiographical reference to wife shared across sermons. Exact public replay and actual preached outline."
     },
     {
       "videoId": "4ZzyfI_41b4",
@@ -2475,7 +2500,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2024-11-03",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-11-03",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "English captions reviewed; full sermon and closing invitation present; archive published",
+      "archiveSlug": "what-in-the-world-is-going-on-with-missions-november-3-2024",
+      "sermonStartSeconds": 2856,
+      "pointStartSeconds": [
+        3565,
+        4048,
+        4999
+      ],
+      "sourceVerification": "Speaker introduced as George Zarris; Christian Radio International official mission profile https://fbmi.org/missionary/zarris and actual preached points. Exact public replay and actual preached outline."
     },
     {
       "videoId": "0BEQkXDGYpc",
@@ -2483,7 +2516,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2024-10-30",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-10-30",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "English captions reviewed; full sermon and closing invitation present; archive published",
+      "archiveSlug": "keep-your-focus-on-the-lord-october-30-2024",
+      "sermonStartSeconds": 1491,
+      "pointStartSeconds": [
+        2052,
+        2497,
+        3087
+      ],
+      "sourceVerification": "Daniel series continuity and specific preceding conference notices; Dr. Gary Jackson. Exact public replay and actual preached outline."
     },
     {
       "videoId": "cTezapdWHUw",
@@ -2491,7 +2532,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2024-10-27",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-10-27",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "English captions reviewed; full sermon and closing invitation present; archive published",
+      "archiveSlug": "the-church-is-to-support-missions-october-27-2024",
+      "sermonStartSeconds": 2217,
+      "pointStartSeconds": [
+        3017,
+        3771,
+        4093
+      ],
+      "sourceVerification": "Dr. Jackson church leader describes current missions conference and refers to his wife, consistent verified service continuity. Exact public replay and actual preached outline."
     },
     {
       "videoId": "QobB3J_2EHU",
@@ -2499,7 +2548,15 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2024-10-23",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-10-23",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "English captions reviewed; full sermon and closing invitation present; archive published",
+      "archiveSlug": "god-is-real-october-23-2024",
+      "sermonStartSeconds": 2011,
+      "pointStartSeconds": [
+        2346,
+        2879,
+        3340
+      ],
+      "sourceVerification": "Verified Daniel 2 expository Wednesday series continuity; same church announcements and missions conference. Exact public replay and actual preached outline."
     },
     {
       "videoId": "GFb9vDf51KM",
@@ -2507,7 +2564,18 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2024-10-20",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-10-20",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "English captions reviewed; full sermon and closing invitation present; archive published",
+      "archiveSlug": "the-goodness-of-god-in-the-book-of-job-october-20-2024",
+      "sermonStartSeconds": 3429,
+      "pointStartSeconds": [
+        3586,
+        3822,
+        4179,
+        4447,
+        4903,
+        5019
+      ],
+      "sourceVerification": "Speaker self-identifies at 44:09; official mission page spells Aaron Simonsen https://thekenyankonnection.com/about/. Exact public replay and actual preached outline."
     },
     {
       "videoId": "HrRJ_Yz-ZNk",
@@ -2515,7 +2583,16 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2024-10-16",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-10-16",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "English captions reviewed; full sermon and closing invitation present; archive published",
+      "archiveSlug": "faith-promise-missions-the-widow-of-zarephath-october-16-2024",
+      "sermonStartSeconds": 1637,
+      "pointStartSeconds": [
+        1637,
+        2205,
+        2383,
+        2476
+      ],
+      "sourceVerification": "Introduced as BEAMS director at 10:42; official ministry https://beamsbibles.com/the-people-behind-beams/ confirms Dr. Arthur Lockard's role. Exact public replay and actual preached outline."
     },
     {
       "videoId": "3N7SnI197jQ",
@@ -2523,7 +2600,16 @@
       "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
       "verifiedStreamedDate": "2024-10-06",
       "dateEvidence": "Expanded public replay metadata, Streamed live on 2024-10-06",
-      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+      "captionStatus": "English captions reviewed; full sermon and closing invitation present; archive published",
+      "archiveSlug": "gods-plan-for-world-evangelism-october-6-2024",
+      "sermonStartSeconds": 3300,
+      "pointStartSeconds": [
+        3726,
+        4111,
+        4461,
+        5119
+      ],
+      "sourceVerification": "Introduced in service at 20:29 as evangelist Dave Smith, consistent archive speaker naming; actual sermon. Exact public replay and actual preached outline."
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
