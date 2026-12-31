@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 128 detailed candidates tracked; 107 archived, 19 caption export/incomplete-source gaps, two speaker attribution gaps and 759 other unclassified candidates.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 143 detailed candidates tracked; 107 archived, 23 caption export/incomplete-source gaps, two speaker attribution gaps and 755 other unclassified candidates (11 captions ready).",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -1822,6 +1822,126 @@
         2756,
         3227
       ]
+    },
+    {
+      "videoId": "guwvLrFapPI",
+      "titleClue": "Sunday Morning Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-12-07",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-12-07",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "kmW1unznZmw",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-12-03",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-12-03",
+      "captionStatus": "Public watch-page transcript export timed out in first documented attempt; no message details inferred."
+    },
+    {
+      "videoId": "G-kE8ydLsno",
+      "titleClue": "Thanksgiving Praise Service",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-11-23",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-11-23",
+      "captionStatus": "Public watch-page transcript export timed out in first documented attempt; no message details inferred."
+    },
+    {
+      "videoId": "0znMIa9SzOw",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-11-19",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-11-19",
+      "captionStatus": "Public watch-page transcript export timed out in first documented attempt; no message details inferred."
+    },
+    {
+      "videoId": "dTnzZwOPy0Y",
+      "titleClue": "Sunday Morning Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-11-16",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-11-16",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "iuWepGQkl9E",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-11-12",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-11-12",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "h_e2F3rmJzo",
+      "titleClue": "Sunday Morning Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-11-09",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-11-09",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "1AS3WtOtLDM",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-11-05",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-11-05",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "yHh9sAsrEPA",
+      "titleClue": "Sunday Morning Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-11-02",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-11-02",
+      "captionStatus": "Public watch-page transcript export timed out in first documented attempt; no message details inferred."
+    },
+    {
+      "videoId": "JF8qqOfh3mc",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-10-29",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-10-29",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "uK0rH671PJU",
+      "titleClue": "Sunday Morning Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-10-26",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-10-26",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "HsSjWSc_OfY",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-10-22",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-10-22",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "l7GOzN2Lb3Y",
+      "titleClue": "Sunday Morning Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-10-19",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-10-19",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "wgut8gMKdu4",
+      "titleClue": "Wednesday Night Bible Study",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-10-15",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-10-15",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
+    },
+    {
+      "videoId": "AvhzkSV0ORM",
+      "titleClue": "Missions Conference - \"People Need The Lord\" - Sunday Worship Service",
+      "source": "Official public @LBCSarasota Live tab roster, owner checked expanded replay.",
+      "verifiedStreamedDate": "2025-10-12",
+      "dateEvidence": "Expanded public replay metadata, Streamed live on 2025-10-12",
+      "captionStatus": "English captions exported; awaiting source review, completeness, speaker and sermon outline verification before publication."
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
