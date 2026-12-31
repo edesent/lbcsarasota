@@ -1356,6 +1356,702 @@ export const sermonArchive: ArchivedSermon[] = [
       "Gospel"
     ]
   },
+  {
+    "slug": "grace-giving-faith-promise-giving-october-11-2026",
+    "videoId": "pik-lGX_-JY",
+    "title": "Grace Giving: Faith Promise Giving",
+    "speaker": "James Dare",
+    "speakerRole": "Missionary",
+    "scripture": "2 Corinthians 8:1–5",
+    "scriptureBook": "2 Corinthians",
+    "date": "2026-10-11",
+    "duration": "PT40M42S",
+    "sermonStart": 316,
+    "description": "Missionary James Dare, director of a military ministry in Pensacola, teaches during Sunday school on the meaning of grace giving and faith promise missions. He distinguishes voluntary giving from compulsion or a transaction with God and urges believers to offer themselves first and work together to reach souls.",
+    "points": [
+      {
+        "heading": "What faith promise giving is not.",
+        "scripture": "2 Corinthians 8:1–5",
+        "explanation": "It is neither a replacement for the tithe nor a forced collection or bargain with God.",
+        "startSeconds": 653
+      },
+      {
+        "heading": "What faith promise giving is.",
+        "scripture": "2 Corinthians 8:5",
+        "explanation": "First give yourself to the Lord, then depend on Him as you willingly and sacrificially support missions.",
+        "startSeconds": 1004
+      },
+      {
+        "heading": "Giving keeps missions before us.",
+        "scripture": "2 Corinthians 8:3–5; Luke 19:10",
+        "explanation": "The missionary explains how regular giving stirs concern for lost people and helps churches support gospel ministry.",
+        "startSeconds": 1383
+      },
+      {
+        "heading": "Grace giving teaches faithfulness.",
+        "scripture": "2 Corinthians 8:1–5",
+        "explanation": "Faith promise encourages a faithful example at home and cooperation in the church's worldwide work.",
+        "startSeconds": 1861
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Giving",
+      "Faith",
+      "Sunday school",
+      "Evangelism"
+    ]
+  },
+  {
+    "slug": "why-must-people-be-saved-today-october-7-2026",
+    "videoId": "DjzX0hnFEV4",
+    "title": "Why Must People Be Saved Today?",
+    "speaker": "John Gardner",
+    "speakerRole": "Missionary",
+    "scripture": "Mark 16:15; Romans 3:23",
+    "scriptureBook": "Mark",
+    "date": "2026-10-07",
+    "duration": "PT1H21M59S",
+    "sermonStart": 2085,
+    "description": "Missionary John Gardner of Amazing Grace Baptist Missions challenges Liberty to take the Great Commission personally. His five reasons for the urgency of salvation lead to a practical appeal for witnessing, distributing the gospel and supporting missions.",
+    "points": [
+      {
+        "heading": "Christ commanded us to preach the gospel.",
+        "scripture": "Mark 16:15",
+        "explanation": "The Great Commission is the believer's responsibility, both personally and through missions.",
+        "startSeconds": 2692
+      },
+      {
+        "heading": "Everyone is lost without Christ.",
+        "scripture": "Romans 3:23; 5:12; 6:23",
+        "explanation": "Sin separates every person from God; redemption is found in Jesus Christ.",
+        "startSeconds": 2829
+      },
+      {
+        "heading": "God desires fellowship with people.",
+        "scripture": "John 3:3; Hebrews 2:6–17",
+        "explanation": "The new birth restores a relationship with God through Jesus Christ.",
+        "startSeconds": 2917
+      },
+      {
+        "heading": "Hell is real.",
+        "scripture": "Luke 16:19–31",
+        "explanation": "Gardner urges believers to share the gospel out of concern for those facing eternity without Christ.",
+        "startSeconds": 3115
+      },
+      {
+        "heading": "Jesus is coming again.",
+        "scripture": "John 14:1–3; Matthew 24:42–44",
+        "explanation": "Be ready for the Lord's return by faithfully carrying out the task He has given.",
+        "startSeconds": 3376
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Salvation",
+      "Evangelism",
+      "Great Commission",
+      "Gospel"
+    ]
+  },
+  {
+    "slug": "the-proportion-of-faith-september-30-2026",
+    "videoId": "9LiIZBayiOc",
+    "title": "The Proportion of Faith",
+    "speaker": "Mark Riechard",
+    "speakerRole": "Missionary",
+    "scripture": "Romans 12:3–8",
+    "scriptureBook": "Romans",
+    "date": "2026-09-30",
+    "duration": "PT1H5M42S",
+    "sermonStart": 2637,
+    "description": "Missionary Mark Riechard preaches from Romans 12 about the measure and proportion of faith in Christian life. He explains that believers have different ways to serve and should grow in faithful ministry, generosity and gospel witness while measuring themselves by Christ rather than one another.",
+    "points": [
+      {
+        "heading": "Grow in proportion to your faith.",
+        "scripture": "Romans 12:3–6",
+        "explanation": "God distributes differing gifts; faith should grow together with a believer's service.",
+        "startSeconds": 2747
+      },
+      {
+        "heading": "Serve and share the gospel with the gifts God has given.",
+        "scripture": "Romans 12:6–8",
+        "explanation": "Ministry is service rather than status. Each believer can be involved in showing Christ to others.",
+        "startSeconds": 2806
+      },
+      {
+        "heading": "Measure your growth by Jesus Christ.",
+        "scripture": "Romans 12:6–8; Hebrews 12:2",
+        "explanation": "The standard is Christ, not comparison with another believer; serve and give cheerfully.",
+        "startSeconds": 3427
+      }
+    ],
+    "topics": [
+      "Faith",
+      "Service",
+      "Missions",
+      "Giving",
+      "Spiritual growth"
+    ]
+  },
+  {
+    "slug": "new-testament-giving-september-27-2026",
+    "videoId": "bchxYq-nQfI",
+    "title": "New Testament Giving",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "1 Corinthians 16:1–3",
+    "scriptureBook": "1 Corinthians",
+    "date": "2026-09-27",
+    "duration": "PT1H35M30S",
+    "sermonStart": 2720,
+    "description": "Pastor Anthony Aiken explains five principles of New Testament giving from Paul's instructions to the Corinthians. He encourages believers to put God first, give willingly and personally, and support the practical needs of gospel ministry.",
+    "points": [
+      {
+        "heading": "Priority giving.",
+        "scripture": "1 Corinthians 16:2",
+        "explanation": "Set the gift apart first rather than giving God merely what remains.",
+        "startSeconds": 2962
+      },
+      {
+        "heading": "Personal giving.",
+        "scripture": "1 Corinthians 16:2",
+        "explanation": "Paul's instruction is to every believer; each person can participate.",
+        "startSeconds": 3679
+      },
+      {
+        "heading": "Placement giving.",
+        "scripture": "1 Corinthians 16:2",
+        "explanation": "Set aside what is to be given intentionally for the Lord's work.",
+        "startSeconds": 4000
+      },
+      {
+        "heading": "Proportional giving.",
+        "scripture": "1 Corinthians 16:2; 2 Corinthians 8:3–5",
+        "explanation": "Give in proportion to God's provision rather than measuring everyone's offering by the same amount.",
+        "startSeconds": 4362
+      },
+      {
+        "heading": "Practical giving.",
+        "scripture": "1 Corinthians 16:3",
+        "explanation": "Giving supports actual needs of the church and its ministry to others.",
+        "startSeconds": 5302
+      }
+    ],
+    "topics": [
+      "Giving",
+      "Stewardship",
+      "Missions",
+      "Church",
+      "Faith"
+    ]
+  },
+  {
+    "slug": "faith-promise-giving-september-27-2026",
+    "videoId": "Zw4AqyUhfoo",
+    "title": "Faith Promise Giving",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "2 Corinthians 8:1–11",
+    "scriptureBook": "2 Corinthians",
+    "date": "2026-09-27",
+    "duration": "PT51M7S",
+    "sermonStart": 132,
+    "description": "In this Sunday school lesson, Pastor Anthony Aiken traces the biblical example of the Macedonian churches and their giving. He teaches that grace empowers believers to give, express love for Christ and keep a voluntary commitment to the work of world evangelism.",
+    "points": [
+      {
+        "heading": "Faith promise giving goes beyond our ability.",
+        "scripture": "2 Corinthians 8:1–4",
+        "explanation": "The Macedonians willingly gave in the midst of poverty through God's grace.",
+        "startSeconds": 1528
+      },
+      {
+        "heading": "Faith promise giving proves our love.",
+        "scripture": "2 Corinthians 8:5–8",
+        "explanation": "The most important offering is ourselves; from that surrender grows generosity toward others.",
+        "startSeconds": 2315
+      },
+      {
+        "heading": "Faith giving involves a promise.",
+        "scripture": "2 Corinthians 8:10–11",
+        "explanation": "Paul urges believers to follow through on their willing commitment to give.",
+        "startSeconds": 2694
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Giving",
+      "Faith",
+      "Grace",
+      "Sunday school"
+    ]
+  },
+  {
+    "slug": "the-joy-of-thinking-of-others-september-23-2026",
+    "videoId": "0BD8QcurGXc",
+    "title": "The Joy of Thinking of Others",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Philippians 1:3–8",
+    "scriptureBook": "Philippians",
+    "date": "2026-09-23",
+    "duration": "PT1H12M50S",
+    "sermonStart": 1990,
+    "description": "In the Joyful Church series, Pastor Anthony Aiken shows how Paul experienced joy while imprisoned by focusing on the Philippian believers. Their fellowship in the gospel, God's continuing work in them and Paul's compassion demonstrate the joy of an others-centered Christian life.",
+    "points": [
+      {
+        "heading": "The joy of cooperation.",
+        "scripture": "Philippians 1:3–5",
+        "explanation": "True fellowship is partnership in the gospel and its work.",
+        "startSeconds": 2418
+      },
+      {
+        "heading": "The joy of completion.",
+        "scripture": "Philippians 1:6",
+        "explanation": "Trust God to continue and finish the good work He began in believers.",
+        "startSeconds": 3295
+      },
+      {
+        "heading": "The joy of compassion.",
+        "scripture": "Philippians 1:7–8",
+        "explanation": "Carry others in your heart with the love and compassion of Christ.",
+        "startSeconds": 3903
+      }
+    ],
+    "topics": [
+      "Joy",
+      "Fellowship",
+      "Christian love",
+      "Philippians",
+      "Service"
+    ]
+  },
+  {
+    "slug": "making-a-difference-september-20-2026",
+    "videoId": "Cn5fe1OS8sw",
+    "title": "Making a Difference",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Jude 22–23",
+    "scriptureBook": "Jude",
+    "date": "2026-09-20",
+    "duration": "PT1H33M8S",
+    "sermonStart": 2861,
+    "description": "Pastor Anthony Aiken challenges believers to respond to the needs of their community with a compassionate heart and active gospel witness. From Jude he explains how love for people and biblical holiness work together in making an eternal difference.",
+    "points": [
+      {
+        "heading": "A change in attitude.",
+        "scripture": "Jude 22–23",
+        "explanation": "Have compassion for lost people while maintaining holiness and truth.",
+        "startSeconds": 3087
+      },
+      {
+        "heading": "A change in activity.",
+        "scripture": "Jude 23",
+        "explanation": "Compassion must move the believer beyond complacency into practical efforts to share the gospel.",
+        "startSeconds": 4055
+      },
+      {
+        "heading": "A change in the aftermath.",
+        "scripture": "Jude 22–23",
+        "explanation": "Changed hearts and actions can have eternal consequences in the lives of others.",
+        "startSeconds": 4730
+      }
+    ],
+    "topics": [
+      "Compassion",
+      "Evangelism",
+      "Holiness",
+      "Christian living",
+      "Missions"
+    ]
+  },
+  {
+    "slug": "what-is-biblical-worship-part-two-september-20-2026",
+    "videoId": "DZbT5eoe8k0",
+    "title": "What Is Biblical Worship? The Sacrifice of Our Possessions",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Philippians 4:17–19",
+    "scriptureBook": "Philippians",
+    "date": "2026-09-20",
+    "duration": "PT48M44S",
+    "sermonStart": 182,
+    "description": "In part two of the Sunday school study of biblical worship, Pastor Anthony Aiken reviews prayer and personal service as spiritual sacrifices, then explains how willingly giving our possessions to God is an act of worship.",
+    "points": [
+      {
+        "heading": "Review: the sacrifice of prayer and our person.",
+        "scripture": "Revelation 8:3–4; Romans 12:1",
+        "explanation": "Believers offer spiritual sacrifices through prayer and surrendered lives.",
+        "startSeconds": 688
+      },
+      {
+        "heading": "The sacrifice of our possessions.",
+        "scripture": "Philippians 4:17–19",
+        "explanation": "Paul describes the Philippians' support as a sacrifice acceptable to God.",
+        "startSeconds": 1110
+      },
+      {
+        "heading": "Sacrificial giving expresses honor and gratitude.",
+        "scripture": "Mark 12:41–44; John 12:3–7",
+        "explanation": "The widow and Mary's costly offering illustrate worship that values Christ above possessions.",
+        "startSeconds": 1476
+      },
+      {
+        "heading": "Give willingly and cheerfully.",
+        "scripture": "2 Corinthians 9:7; Exodus 25:1–2",
+        "explanation": "The Lord values a willing heart; giving to His work expresses worship.",
+        "startSeconds": 2614
+      }
+    ],
+    "topics": [
+      "Worship",
+      "Giving",
+      "Stewardship",
+      "Sunday school",
+      "Missions"
+    ]
+  },
+  {
+    "slug": "the-structure-of-a-joyful-church-september-16-2026",
+    "videoId": "EoK29IkRy0o",
+    "title": "The Structure of a Joyful Church",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Philippians 1:1",
+    "scriptureBook": "Philippians",
+    "date": "2026-09-16",
+    "duration": "PT1H8M49S",
+    "sermonStart": 1571,
+    "description": "Opening the Joyful Church series, Pastor Anthony Aiken examines Paul's greeting to the Philippians. A church marked by joy consists of servants of Christ and saints in Christ, with leaders charged to care for and serve the congregation.",
+    "points": [
+      {
+        "heading": "The character of the church.",
+        "scripture": "Philippians 1:1; Matthew 25:21",
+        "explanation": "A joyful church consists of servants who recognize Jesus Christ as their Lord.",
+        "startSeconds": 1952
+      },
+      {
+        "heading": "The composition of the church.",
+        "scripture": "Philippians 1:1; Romans 8:29",
+        "explanation": "The church consists of saints, set apart in Christ and being conformed to Him.",
+        "startSeconds": 2782
+      },
+      {
+        "heading": "The charge of the church.",
+        "scripture": "Philippians 1:1; 1 Timothy 3; Acts 6:1–6",
+        "explanation": "Pastors and deacons have responsibilities of leadership and service that help the congregation minister faithfully.",
+        "startSeconds": 3451
+      }
+    ],
+    "topics": [
+      "Church",
+      "Joy",
+      "Service",
+      "Philippians",
+      "Leadership"
+    ]
+  },
+  {
+    "slug": "redeeming-the-time-september-13-2026",
+    "videoId": "If5fzkqq-fk",
+    "title": "Redeeming the Time",
+    "speaker": "Jeremy Rowland",
+    "speakerRole": "Guest preacher",
+    "scripture": "Ephesians 5:15–17",
+    "scriptureBook": "Ephesians",
+    "date": "2026-09-13",
+    "duration": "PT2H34M39S",
+    "sermonStart": 5366,
+    "description": "At Liberty's 48th anniversary and retirement celebration for Dr. Gary Jackson, guest preacher Jeremy Rowland exhorts believers to redeem the time God has given. The message encourages wise, purposeful and faithful use of each season of life.",
+    "points": [
+      {
+        "heading": "Make wise use of your time.",
+        "scripture": "Ephesians 5:15–16; Colossians 4:5",
+        "explanation": "Walk wisely, using each day diligently in light of the Lord's will.",
+        "startSeconds": 6245
+      },
+      {
+        "heading": "Make full use of your time.",
+        "scripture": "Ecclesiastes 9:10; Ephesians 5:16",
+        "explanation": "Serve the Lord wholeheartedly with commitment and excellence.",
+        "startSeconds": 6690
+      },
+      {
+        "heading": "Make complete use of your time.",
+        "scripture": "Ephesians 5:17; Ecclesiastes 3:1",
+        "explanation": "Finish the work God has given and embrace the opportunities of the next season of service.",
+        "startSeconds": 7133
+      }
+    ],
+    "topics": [
+      "Faithfulness",
+      "Time",
+      "Christian service",
+      "Anniversary",
+      "Christian living"
+    ]
+  },
+  {
+    "slug": "a-voice-for-jesus-and-faithfulness-in-ministry-september-13-2026",
+    "videoId": "Xsf3qlqgWBA",
+    "title": "A Voice for Jesus and Faithfulness in Ministry",
+    "speaker": "Pastor Anthony Aiken and Dr. Don Strange",
+    "speakerRole": "Pastor and guest preacher",
+    "scripture": "Matthew 3:1–3; 1 Corinthians 3:21–23",
+    "scriptureBook": "Matthew",
+    "date": "2026-09-13",
+    "duration": "PT44M49S",
+    "sermonStart": 1018,
+    "description": "This anniversary Sunday school recording contains a brief Bible message by Pastor Anthony Aiken on being a voice for Jesus, followed by Dr. Don Strange's exhortation on faithfulness through seasons of church leadership. The distinct messages are grouped here with chapter timestamps rather than duplicated as a recording.",
+    "points": [
+      {
+        "heading": "Pastor Aiken: a voice of solitude.",
+        "scripture": "Matthew 3:1–3",
+        "explanation": "Spend time with the Lord so that His message can shape your witness.",
+        "startSeconds": 1273
+      },
+      {
+        "heading": "Pastor Aiken: a strong voice.",
+        "scripture": "Matthew 3:7–12",
+        "explanation": "Proclaim God's Word faithfully rather than merely repeating what people want to hear.",
+        "startSeconds": 1324
+      },
+      {
+        "heading": "Pastor Aiken: a soul-saving voice.",
+        "scripture": "Matthew 3:1–3",
+        "explanation": "Point people to Jesus Christ.",
+        "startSeconds": 1399
+      },
+      {
+        "heading": "Dr. Don Strange: faithfulness through changing seasons.",
+        "scripture": "1 Corinthians 3:21–23",
+        "explanation": "Church leaders may change, but God remains constant. Value His servants and remain faithful to His Word.",
+        "startSeconds": 1577
+      }
+    ],
+    "topics": [
+      "Faithfulness",
+      "Evangelism",
+      "Church",
+      "Leadership",
+      "Sunday school",
+      "Anniversary"
+    ]
+  },
+  {
+    "slug": "founding-of-the-church-at-philippi-september-9-2026",
+    "videoId": "Vcgss196fZ4",
+    "title": "Founding of the Church at Philippi",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Acts 16:9–34",
+    "scriptureBook": "Acts",
+    "date": "2026-09-09",
+    "duration": "PT1H17M6S",
+    "sermonStart": 1726,
+    "description": "Pastor Anthony Aiken introduces the study of Philippians by examining the church's beginnings in Acts 16. Lydia, the enslaved girl and the jailer illustrate the gospel's power to reach people from very different backgrounds without partiality.",
+    "points": [
+      {
+        "heading": "The Lord directs the missionary journey.",
+        "scripture": "Acts 16:9–13",
+        "explanation": "Paul follows God's leading to Macedonia and shares God's Word wherever people will hear.",
+        "startSeconds": 2065
+      },
+      {
+        "heading": "Lydia: an open heart.",
+        "scripture": "Acts 16:14–15",
+        "explanation": "The Lord opens a woman's heart to the gospel, and her household receives Paul's ministry.",
+        "startSeconds": 2522
+      },
+      {
+        "heading": "The young woman: freedom from bondage.",
+        "scripture": "Acts 16:16–18",
+        "explanation": "God's power delivers a woman in bondage; the preacher notes the gospel is for people regardless of social standing.",
+        "startSeconds": 2698
+      },
+      {
+        "heading": "The Philippian jailer: salvation through faith.",
+        "scripture": "Acts 16:25–34",
+        "explanation": "Paul shares the gospel after the earthquake, and the jailer and household respond with faith.",
+        "startSeconds": 3161
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Church",
+      "Acts",
+      "Philippians",
+      "Salvation",
+      "Evangelism"
+    ]
+  },
+  {
+    "slug": "finishing-by-faith-september-6-2026",
+    "videoId": "kwemORKgEDE",
+    "title": "Finishing by Faith",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Hebrews 11:7",
+    "scriptureBook": "Hebrews",
+    "date": "2026-09-06",
+    "duration": "PT1H31M34S",
+    "sermonStart": 2146,
+    "description": "Pastor Anthony Aiken preaches about a faith that finishes, drawing from Noah's example in Hebrews 11. Faith accepts God's revealed Word, continues in obedient action and seeks His approval even when outward results are not what we might expect.",
+    "points": [
+      {
+        "heading": "Commence with acceptance.",
+        "scripture": "Hebrews 11:7; Romans 10:17",
+        "explanation": "Noah received God's warning by faith; biblical faith begins with accepting God's Word.",
+        "startSeconds": 2744
+      },
+      {
+        "heading": "Continue with action.",
+        "scripture": "Hebrews 11:7; James 2:14–19",
+        "explanation": "Living faith responds through obedient action; continue faithfully with the work God gives.",
+        "startSeconds": 3195
+      },
+      {
+        "heading": "Complete with approval.",
+        "scripture": "Hebrews 11:7",
+        "explanation": "Noah's faithfulness is measured by God's approval rather than the world's response.",
+        "startSeconds": 3662
+      }
+    ],
+    "topics": [
+      "Faith",
+      "Faithfulness",
+      "Obedience",
+      "Hebrews",
+      "Perseverance"
+    ]
+  },
+  {
+    "slug": "what-is-biblical-worship-part-one-september-6-2026",
+    "videoId": "wJjGwU4pZGU",
+    "title": "What Is Biblical Worship? Prayer and Our Person",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "Genesis 22:5; Revelation 1:5–6",
+    "scriptureBook": "Genesis",
+    "date": "2026-09-06",
+    "duration": "PT48M21S",
+    "sermonStart": 249,
+    "description": "Pastor Anthony Aiken begins a Sunday school study on biblical worship. He explains that worship goes beyond music: believers are priestly servants who recognize God's worth through spiritual sacrifices, particularly their prayers and surrendered lives.",
+    "points": [
+      {
+        "heading": "The meaning of worship.",
+        "scripture": "Genesis 22:5",
+        "explanation": "Abraham's act of worship illustrates honoring God through willing obedience and sacrifice.",
+        "startSeconds": 608
+      },
+      {
+        "heading": "Believers as priests.",
+        "scripture": "Revelation 1:5–6; 1 Peter 2:9",
+        "explanation": "Christ has made believers a royal priesthood who can offer spiritual sacrifices.",
+        "startSeconds": 1158
+      },
+      {
+        "heading": "The sacrifice of our prayers.",
+        "scripture": "Revelation 8:3–4",
+        "explanation": "Prayer is worship because it expresses dependence upon and the value of God.",
+        "startSeconds": 1503
+      },
+      {
+        "heading": "The sacrifice of our person.",
+        "scripture": "Romans 12:1; Philippians 2:17",
+        "explanation": "Offer your body and service to God as a living sacrifice.",
+        "startSeconds": 2138
+      }
+    ],
+    "topics": [
+      "Worship",
+      "Prayer",
+      "Service",
+      "Sunday school",
+      "Christian living"
+    ]
+  },
+  {
+    "slug": "positive-power-of-the-tongue-september-2-2026",
+    "videoId": "8lbOtVoZY2U",
+    "title": "Positive Power of the Tongue",
+    "speaker": "Pastor Anthony Aiken",
+    "speakerRole": "Pastor",
+    "scripture": "James 3:9–12",
+    "scriptureBook": "James",
+    "date": "2026-09-02",
+    "duration": "PT44M48S",
+    "sermonStart": 959,
+    "description": "Concluding the study of James 3, Pastor Anthony Aiken explains the positive power of speech. Believers can honor God, refresh others and give spiritually nourishing words; the condition of the heart is revealed by the words we speak.",
+    "points": [
+      {
+        "heading": "Speech which is reverential.",
+        "scripture": "James 3:9–10",
+        "explanation": "Bless God and speak consistently with reverence rather than cursing others made in His image.",
+        "startSeconds": 1216
+      },
+      {
+        "heading": "Speech which is rejuvenating.",
+        "scripture": "James 3:11–12; Proverbs 18:4",
+        "explanation": "Like fresh water, words can refresh the weary and restore courage.",
+        "startSeconds": 1575
+      },
+      {
+        "heading": "Speech which is enriching.",
+        "scripture": "James 3:12; Proverbs 12:18; Colossians 4:6",
+        "explanation": "Like nourishing fruit, words can strengthen, teach and edify others.",
+        "startSeconds": 2114
+      }
+    ],
+    "topics": [
+      "Speech",
+      "James",
+      "Encouragement",
+      "Christian living",
+      "Wisdom"
+    ]
+  },
+  {
+    "slug": "heaven-a-prepared-place-for-a-prepared-people-october-3-2026",
+    "videoId": "yltvCLJKVu8",
+    "title": "Heaven: A Prepared Place for a Prepared People",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Pastor Emeritus",
+    "scripture": "John 14:1–6",
+    "scriptureBook": "John",
+    "date": "2026-10-03",
+    "duration": "PT1H53S",
+    "sermonStart": 2355,
+    "description": "During a public homegoing service, Pastor Emeritus Dr. Gary Jackson preached a distinct gospel message about heaven from John 14. This archive entry indexes only the biblical sermon, beginning at the Scripture reading, rather than the personal memorial tributes.",
+    "points": [
+      {
+        "heading": "Heaven is a real place.",
+        "scripture": "John 14:2–3; 2 Corinthians 5:1, 8",
+        "explanation": "Jesus promises an eternal dwelling place prepared for believers.",
+        "startSeconds": 2593
+      },
+      {
+        "heading": "Heaven is where God dwells.",
+        "scripture": "John 14:2; 1 Kings 8:30",
+        "explanation": "God's presence is central to the promise of heaven.",
+        "startSeconds": 2857
+      },
+      {
+        "heading": "Heaven is where you can live eternally.",
+        "scripture": "John 14:6; John 3:16",
+        "explanation": "Eternal life with God is offered through personal faith in Jesus Christ.",
+        "startSeconds": 3124
+      }
+    ],
+    "topics": [
+      "Heaven",
+      "Salvation",
+      "Eternal life",
+      "Hope",
+      "Gospel"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
