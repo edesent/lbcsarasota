@@ -6290,6 +6290,330 @@ export const sermonArchive: ArchivedSermon[] = [
       "Evangelism"
     ]
   },
+  {
+    "slug": "god-answers-the-prayers-of-those-who-seek-him-october-2-2024",
+    "videoId": "lcvBPiy1SMM",
+    "title": "God Answers the Prayers of Those Who Seek Him",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 2:11–23",
+    "scriptureBook": "Daniel",
+    "date": "2024-10-02",
+    "sermonStart": 1728,
+    "description": "Dr. Gary Jackson uses Daniel's response to the king's threat to teach that believers should seek the Lord, maintain integrity and take prayer seriously. Daniel's prayer with his companions and his thanksgiving after God answered provide practical lessons for the Christian life.",
+    "points": [
+      {
+        "heading": "God answers the prayers of those who seek Him",
+        "scripture": "Daniel 2:11–13",
+        "explanation": "When human wisdom fails, the believer is to turn to the Lord rather than depend solely on human resources.",
+        "startSeconds": 2297
+      },
+      {
+        "heading": "God answers the prayers of those who have integrity",
+        "scripture": "Daniel 2:14–16",
+        "explanation": "Daniel answered with counsel and wisdom and requested time; his character and confidence in the Lord shaped his response.",
+        "startSeconds": 2732
+      },
+      {
+        "heading": "God answers the prayers of those who do not take prayer lightly",
+        "scripture": "Daniel 2:17–23",
+        "explanation": "Daniel and his companions prayed earnestly for mercy. After God revealed the secret, Daniel blessed and thanked Him for His wisdom and power.",
+        "startSeconds": 3284
+      }
+    ],
+    "topics": [
+      "Prayer",
+      "Daniel",
+      "Faith",
+      "Integrity",
+      "Thanksgiving"
+    ]
+  },
+  {
+    "slug": "the-epistles-part-1-september-29-2024",
+    "videoId": "ATvqD-LLNYI",
+    "title": "The Epistles (Part 1)",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Philippians 3:10",
+    "scriptureBook": "Philippians",
+    "date": "2024-09-29",
+    "sermonStart": 1259,
+    "description": "In the Stepping Through the Scriptures series, Dr. Gary Jackson surveys the epistles that explain salvation and the doctrine of Christ. He highlights the central gospel message, the believer's growth and the preeminence, reconciliation, church and exaltation of Jesus Christ.",
+    "points": [
+      {
+        "heading": "The epistles dealing with salvation",
+        "scripture": "Romans 6:23; Galatians 2:16; 1 Corinthians 3:1; 2 Corinthians 5:17",
+        "explanation": "Romans explains salvation, Galatians teaches justification by faith rather than works, and the Corinthian letters address new life and spiritual growth.",
+        "startSeconds": 1570
+      },
+      {
+        "heading": "The epistles dealing with the doctrine of Christ",
+        "scripture": "Colossians 1:15–19; Philemon 10, 18; Ephesians 3:21; Philippians 2:8–10",
+        "explanation": "Colossians emphasizes Christ's preeminence, Philemon illustrates reconciliation, Ephesians describes the church as His body, and Philippians presents His humility and exaltation.",
+        "startSeconds": 2409
+      }
+    ],
+    "topics": [
+      "Stepping Through the Scriptures",
+      "Salvation",
+      "Jesus Christ",
+      "Epistles",
+      "Bible Study"
+    ]
+  },
+  {
+    "slug": "god-is-for-us-september-29-2024",
+    "videoId": "TDqJ2U65ny4",
+    "title": "God Is for Us",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 8:31–33",
+    "scriptureBook": "Romans",
+    "date": "2024-09-29",
+    "sermonStart": 2471,
+    "description": "Preaching in the Rubies from Romans series, Dr. Gary Jackson reminds believers that God is for them. He draws three assurances from Paul's questions: God gave His Son to save us, supplies what we need and justifies those who trust Christ.",
+    "points": [
+      {
+        "heading": "God is our Savior",
+        "scripture": "Romans 8:32",
+        "explanation": "God did not spare His own Son but delivered Him up for us, demonstrating His saving love.",
+        "startSeconds": 3019
+      },
+      {
+        "heading": "God is our Provider",
+        "scripture": "Romans 8:32",
+        "explanation": "Having given His Son, God can be trusted to provide according to His wisdom and will.",
+        "startSeconds": 3484
+      },
+      {
+        "heading": "God is our Justifier",
+        "scripture": "Romans 8:33",
+        "explanation": "The believer's standing rests on God's act of justification, not the accusations of others.",
+        "startSeconds": 4195
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Assurance",
+      "Salvation",
+      "Provision",
+      "Justification"
+    ]
+  },
+  {
+    "slug": "the-gospel-september-22-2024",
+    "videoId": "0OcZGdRgr8I",
+    "title": "The Gospel",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Matthew 28:18–20",
+    "scriptureBook": "Matthew",
+    "date": "2024-09-22",
+    "sermonStart": 1417,
+    "description": "Continuing Stepping Through the Scriptures, Dr. Gary Jackson introduces Matthew, Mark, Luke and John as complementary accounts of the life of Christ. He explains their distinctive emphases and the shared call to take the gospel to the world.",
+    "points": [
+      {
+        "heading": "Matthew portrays Jesus as the King of the Jews",
+        "scripture": "Matthew 1:1–17; 28:18–20",
+        "explanation": "Matthew's presentation stresses Christ's royal lineage and His authority in the Great Commission.",
+        "startSeconds": 1792
+      },
+      {
+        "heading": "Mark portrays Jesus as the Servant of the Lord",
+        "scripture": "Mark 16:15",
+        "explanation": "Mark emphasizes the Lord's service and the command to preach the gospel to every creature.",
+        "startSeconds": 2456
+      },
+      {
+        "heading": "Luke portrays Jesus as the Son of Man",
+        "scripture": "Luke 3:23–38",
+        "explanation": "Luke presents Christ's humanity, tracing His lineage to Adam.",
+        "startSeconds": 2931
+      },
+      {
+        "heading": "John portrays Jesus as the Son of God",
+        "scripture": "John 20:30–31",
+        "explanation": "John records signs of Christ so readers may believe in Him and receive life through His name.",
+        "startSeconds": 3305
+      }
+    ],
+    "topics": [
+      "Stepping Through the Scriptures",
+      "Gospels",
+      "Jesus Christ",
+      "Great Commission",
+      "Evangelism"
+    ]
+  },
+  {
+    "slug": "we-have-the-perfect-word-of-god-to-guide-us-september-18-2024",
+    "videoId": "DMHnnFInIpE",
+    "title": "We Have the Perfect Word of God to Guide Us",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 2:1–10",
+    "scriptureBook": "Daniel",
+    "date": "2024-09-18",
+    "sermonStart": 1814,
+    "description": "Drawing from Nebuchadnezzar's troubling dream and his appeals to the wise men of Babylon, Dr. Gary Jackson urges believers to rely on the revealed Word of God rather than seek guidance through dreams, occult practices or human interpreters.",
+    "points": [
+      {
+        "heading": "We do not need dreams because we have God's Word",
+        "scripture": "Daniel 2:1",
+        "explanation": "Believers have God's revealed Word and need not depend on dreams or purported extra-biblical revelation for spiritual guidance.",
+        "startSeconds": 2137
+      },
+      {
+        "heading": "We do not need sorcerers",
+        "scripture": "Daniel 2:2",
+        "explanation": "Nebuchadnezzar called on magicians and sorcerers; Christians should look to God and His Word rather than occult practices.",
+        "startSeconds": 2980
+      },
+      {
+        "heading": "We do not need interpreters",
+        "scripture": "Daniel 2:3–10",
+        "explanation": "Babylon's wise men were unable to meet the king's demand. The preacher encourages hearers to find their direction in Scripture.",
+        "startSeconds": 3843
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Word of God",
+      "Bible Study",
+      "Discernment",
+      "Christian Living"
+    ]
+  },
+  {
+    "slug": "god-blesses-faithfulness-september-11-2024",
+    "videoId": "LceRyNPzdho",
+    "title": "God Blesses Faithfulness",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 1:17–21",
+    "scriptureBook": "Daniel",
+    "date": "2024-09-11",
+    "sermonStart": 1364,
+    "description": "Dr. Gary Jackson examines how Daniel remained faithful to the Lord while living in captivity. The message encourages believers to obey God, entrust their lives to His will and continue serving Him over the years.",
+    "points": [
+      {
+        "heading": "Daniel faithfully obeyed the Lord",
+        "scripture": "Daniel 1:17",
+        "explanation": "Daniel and his friends obeyed God rather than compromise, and God gave them knowledge and understanding.",
+        "startSeconds": 1635
+      },
+      {
+        "heading": "Daniel faithfully did God's will",
+        "scripture": "Daniel 1:18–20",
+        "explanation": "The young men entrusted themselves to God's care, and they were found wise when brought before the king.",
+        "startSeconds": 2255
+      },
+      {
+        "heading": "Daniel faithfully continued",
+        "scripture": "Daniel 1:21",
+        "explanation": "Daniel persevered through the years of captivity; believers are encouraged not to give up on faithful service.",
+        "startSeconds": 2839
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Faithfulness",
+      "Obedience",
+      "God's Will",
+      "Perseverance"
+    ]
+  },
+  {
+    "slug": "the-most-glorious-promise-in-scripture-all-things-work-together-for-good-september-8-2024",
+    "videoId": "z8BZkVMgkSA",
+    "title": "The Most Glorious Promise in Scripture: All Things Work Together for Good",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 8:28",
+    "scriptureBook": "Romans",
+    "date": "2024-09-08",
+    "sermonStart": 1874,
+    "description": "Dr. Gary Jackson explores Romans 8:28 through four aspects of God's promise. He encourages Christians to trust the certainty of God's Word and His purpose in the midst of circumstances they cannot understand, rather than assume that every experience is pleasant.",
+    "points": [
+      {
+        "heading": "The certainty of the promise",
+        "scripture": "Romans 8:28",
+        "explanation": "Paul's words 'and we know' express the assurance believers can find in God's promise.",
+        "startSeconds": 2311
+      },
+      {
+        "heading": "The extent of the promise",
+        "scripture": "Romans 8:28",
+        "explanation": "God works all things together for good, including circumstances believers would not have chosen or understood.",
+        "startSeconds": 2675
+      },
+      {
+        "heading": "The recipients of the promise",
+        "scripture": "Romans 8:28",
+        "explanation": "Paul addresses those who love God and are called according to His purpose; this is a promise to believers.",
+        "startSeconds": 3604
+      },
+      {
+        "heading": "The source of the promise",
+        "scripture": "Romans 8:28",
+        "explanation": "God is the One working through life's circumstances for His own purpose.",
+        "startSeconds": 3950
+      }
+    ],
+    "topics": [
+      "Romans",
+      "Promises of God",
+      "Faith",
+      "Assurance",
+      "God's Will"
+    ]
+  },
+  {
+    "slug": "good-character-will-bring-gods-blessing-september-4-2024",
+    "videoId": "aa5BUiFLWyI",
+    "title": "Good Character Will Bring God's Blessing",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 1:8–16",
+    "scriptureBook": "Daniel",
+    "date": "2024-09-04",
+    "sermonStart": 1764,
+    "description": "Dr. Gary Jackson draws four lessons about Christian character from Daniel's resolve not to defile himself with the king's provisions. He encourages believers to cultivate integrity, determination and trust in the Lord.",
+    "points": [
+      {
+        "heading": "Daniel's good character caused him not to be defiled",
+        "scripture": "Daniel 1:8",
+        "explanation": "Daniel purposed in his heart to obey the Lord even when it meant refusing the king's provisions.",
+        "startSeconds": 2026
+      },
+      {
+        "heading": "Daniel's good character caused him to find favor with others",
+        "scripture": "Daniel 1:9–10",
+        "explanation": "God brought Daniel into favor with the prince of the eunuchs; Daniel's conduct displayed integrity.",
+        "startSeconds": 2524
+      },
+      {
+        "heading": "Daniel's good character caused God to honor him",
+        "scripture": "Daniel 1:11–13",
+        "explanation": "Daniel proposed a ten-day test rather than compromising his convictions.",
+        "startSeconds": 2837
+      },
+      {
+        "heading": "Daniel's good character caused God to perform a miracle",
+        "scripture": "Daniel 1:14–16",
+        "explanation": "At the end of the test Daniel and his companions appeared healthier, demonstrating God's provision in this account.",
+        "startSeconds": 3224
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Character",
+      "Integrity",
+      "Faith",
+      "Obedience"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
