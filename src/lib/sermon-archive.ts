@@ -3788,6 +3788,350 @@ export const sermonArchive: ArchivedSermon[] = [
       "Jesus Christ"
     ]
   },
+  {
+    "slug": "soul-winners-will-shine-like-the-stars-march-18-2026",
+    "videoId": "hUORbVODj6c",
+    "title": "Soul Winners Will Shine Like the Stars",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 12:3",
+    "scriptureBook": "Daniel",
+    "date": "2026-03-18",
+    "sermonStart": 1661,
+    "description": "Drawing from the closing chapter of Daniel, Dr. Jackson encourages believers to share the gospel and explains the eternal significance of leading others to Christ.",
+    "points": [
+      {
+        "heading": "Soul winners will be rewarded because they act wisely",
+        "scripture": "Daniel 12:3; Proverbs 11:30",
+        "explanation": "Spiritual wisdom involves trusting and obeying God's Word and sharing the gospel with others.",
+        "startSeconds": 2139
+      },
+      {
+        "heading": "Soul winners will be rewarded by shining brightly",
+        "scripture": "Daniel 12:3",
+        "explanation": "Daniel's imagery points to the lasting significance of helping others come to righteousness.",
+        "startSeconds": 2558
+      },
+      {
+        "heading": "Soul winners will be rewarded eternally",
+        "scripture": "Daniel 12:3",
+        "explanation": "The reward described in the passage is eternal, not merely an earthly honor.",
+        "startSeconds": 3259
+      }
+    ],
+    "topics": [
+      "Soulwinning",
+      "Evangelism",
+      "Daniel"
+    ]
+  },
+  {
+    "slug": "jesus-is-our-great-high-priest-march-15-2026",
+    "videoId": "gOIG1lXpVyM",
+    "title": "Jesus Is Our Great High Priest",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Hebrews 4:14–16",
+    "scriptureBook": "Hebrews",
+    "date": "2026-03-15",
+    "sermonStart": 2321,
+    "description": "The message explains how Jesus, the believer's great High Priest, offers advocacy, sympathy and help in time of need.",
+    "points": [
+      {
+        "heading": "Jesus is our advocate",
+        "scripture": "Hebrews 4:14–15",
+        "explanation": "Christ represents believers before the Father and intercedes on their behalf.",
+        "startSeconds": 2647
+      },
+      {
+        "heading": "Jesus is our sympathizer",
+        "scripture": "Hebrews 4:15",
+        "explanation": "Christ understands human weakness and temptation, yet remained without sin.",
+        "startSeconds": 3090
+      },
+      {
+        "heading": "Jesus is our provider",
+        "scripture": "Hebrews 4:16",
+        "explanation": "Believers are encouraged to approach the throne of grace continually for mercy and help.",
+        "startSeconds": 3482
+      }
+    ],
+    "topics": [
+      "Jesus Christ",
+      "Prayer",
+      "Encouragement",
+      "Hebrews"
+    ]
+  },
+  {
+    "slug": "the-antichrist-will-come-to-his-end-february-25-2026",
+    "videoId": "WQ4_dgieFu0",
+    "title": "The Antichrist Will Come to His End",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 11:40–45",
+    "scriptureBook": "Daniel",
+    "date": "2026-02-25",
+    "sermonStart": 1357,
+    "description": "This lesson in Daniel examines the closing prophecy concerning the Antichrist and emphasizes the limits of earthly power in light of Christ's return.",
+    "points": [
+      {
+        "heading": "The Antichrist's rule until his end",
+        "scripture": "Daniel 11:40–44",
+        "explanation": "The passage describes temporary power and its eventual conclusion.",
+        "startSeconds": 1720
+      },
+      {
+        "heading": "The location of his rule in the prophecy",
+        "scripture": "Daniel 11:45",
+        "explanation": "Dr. Jackson discusses the geographical imagery of Daniel's final verse and how he understands it.",
+        "startSeconds": 2608
+      },
+      {
+        "heading": "His power cannot save him in the end",
+        "scripture": "Daniel 11:45",
+        "explanation": "The prophecy concludes with a ruler whose power ultimately fails.",
+        "startSeconds": 2752
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Prophecy",
+      "End Times"
+    ]
+  },
+  {
+    "slug": "the-place-of-prayer-february-22-2026",
+    "videoId": "aKsJJ9tZlRM",
+    "title": "The Place of Prayer",
+    "speaker": "Scott Pauley",
+    "speakerRole": "Guest Evangelist",
+    "scripture": "1 Kings 17:1–24",
+    "scriptureBook": "1 Kings",
+    "date": "2026-02-22",
+    "sermonStart": 1523,
+    "description": "In the first evening of the revival meeting, Scott Pauley studies Elijah's prayer life and shows how God draws His people into prayer in private, difficult and everyday circumstances.",
+    "points": [
+      {
+        "heading": "The hiding place",
+        "scripture": "1 Kings 17:1–7",
+        "explanation": "Elijah's time by the brook illustrates the value of a private life with God before public service.",
+        "startSeconds": 2001
+      },
+      {
+        "heading": "The hard place",
+        "scripture": "1 Kings 17:8–14",
+        "explanation": "At Zarephath, adversity becomes an opportunity to depend on God in prayer.",
+        "startSeconds": 2461
+      },
+      {
+        "heading": "The home place",
+        "scripture": "1 Kings 17:14–24",
+        "explanation": "The widow's home illustrates the importance of bringing family needs to God.",
+        "startSeconds": 2810
+      }
+    ],
+    "topics": [
+      "Prayer",
+      "Revival",
+      "Elijah",
+      "Faith"
+    ]
+  },
+  {
+    "slug": "elijah-the-man-of-prayer-february-22-2026",
+    "videoId": "KlaM9whJCZc",
+    "title": "Elijah: The Man of Prayer",
+    "speaker": "Scott Pauley",
+    "speakerRole": "Guest Evangelist",
+    "scripture": "James 5:13–18",
+    "scriptureBook": "James",
+    "date": "2026-02-22",
+    "sermonStart": 2668,
+    "description": "Beginning the revival meeting with James's account of Elijah, Scott Pauley explains how ordinary believers can cultivate a genuine, persistent prayer life.",
+    "points": [
+      {
+        "heading": "The foundation of prayer",
+        "scripture": "James 5:13–14",
+        "explanation": "Bring the whole of life before God, in both joy and adversity.",
+        "startSeconds": 3742
+      },
+      {
+        "heading": "The faith of our prayers",
+        "scripture": "James 5:15",
+        "explanation": "Prayer is not a substitute for faith; it depends upon trust in God.",
+        "startSeconds": 3882
+      },
+      {
+        "heading": "The forthrightness of our prayers",
+        "scripture": "James 5:15–16",
+        "explanation": "Honest confession and prayer for one another matter in a genuine relationship with God.",
+        "startSeconds": 4000
+      },
+      {
+        "heading": "The fervency of prayer",
+        "scripture": "James 5:16–17",
+        "explanation": "Elijah's earnestness illustrates the importance of praying sincerely rather than mechanically.",
+        "startSeconds": 4108
+      },
+      {
+        "heading": "The faithfulness of prayer",
+        "scripture": "James 5:18",
+        "explanation": "Elijah prayed again, illustrating the need for persistent daily communion with God.",
+        "startSeconds": 4250
+      }
+    ],
+    "topics": [
+      "Prayer",
+      "Revival",
+      "Faith",
+      "Elijah"
+    ]
+  },
+  {
+    "slug": "the-antichrist-will-rise-as-a-peacemaker-and-rule-as-a-dictator-part-3-february-18-2026",
+    "videoId": "TrC-8zaXt44",
+    "title": "The Antichrist Will Rise as a Peacemaker and Rule as a Dictator (Part 3)",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 11:38–39",
+    "scriptureBook": "Daniel",
+    "date": "2026-02-18",
+    "sermonStart": 1785,
+    "description": "The concluding two character traits in Dr. Jackson's lesson on Daniel 11 consider how the prophetic passage portrays the pursuit of power and rule, and call believers to stay faithful to God.",
+    "points": [
+      {
+        "heading": "The pursuit of military power",
+        "scripture": "Daniel 11:38",
+        "explanation": "The lesson interprets the verse's reference to the god of forces as devotion to earthly power.",
+        "startSeconds": 2318
+      },
+      {
+        "heading": "The expansion of earthly rule",
+        "scripture": "Daniel 11:39",
+        "explanation": "The second verse describes wealth, authority and influence; the lesson contrasts such ambition with allegiance to Christ.",
+        "startSeconds": 3169
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Prophecy",
+      "End Times"
+    ]
+  },
+  {
+    "slug": "preventing-spiritual-heart-disease-february-15-2026",
+    "videoId": "xvN4TVmVeYc",
+    "title": "Preventing Spiritual Heart Disease",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Hebrews 3:7–4:11",
+    "scriptureBook": "Hebrews",
+    "date": "2026-02-15",
+    "sermonStart": 2691,
+    "description": "From the warning against hardness of heart in Hebrews, Dr. Jackson explains how unbelief can keep people from experiencing God's rest and calls listeners to faith and obedience.",
+    "points": [
+      {
+        "heading": "The cause of a hardened heart",
+        "scripture": "Hebrews 3:7–15",
+        "explanation": "Unbelief and the deceitfulness of sin can make people resistant to God's voice.",
+        "startSeconds": 3475
+      },
+      {
+        "heading": "The consequences of a hardened heart",
+        "scripture": "Hebrews 3:16–19",
+        "explanation": "Israel's wilderness experience illustrates the loss of rest through unbelief.",
+        "startSeconds": 4382
+      },
+      {
+        "heading": "The cure for a hardened heart",
+        "scripture": "Hebrews 4:1–11",
+        "explanation": "The message points to faith in Christ and obedience to God's will as the way to find spiritual rest.",
+        "startSeconds": 4889
+      }
+    ],
+    "topics": [
+      "Hebrews",
+      "Faith",
+      "Spiritual Growth",
+      "Rest"
+    ]
+  },
+  {
+    "slug": "the-antichrist-will-rise-as-a-peacemaker-and-rule-as-a-dictator-part-2-february-11-2026",
+    "videoId": "MwHYUqtKTa4",
+    "title": "The Antichrist Will Rise as a Peacemaker and Rule as a Dictator (Part 2)",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Daniel 11:37",
+    "scriptureBook": "Daniel",
+    "date": "2026-02-11",
+    "sermonStart": 1553,
+    "description": "The second lesson in a study of the Antichrist's character traits examines Daniel 11:37 as a prophetic description of rejection of worship and self-exaltation.",
+    "points": [
+      {
+        "heading": "Rejection of inherited religion",
+        "scripture": "Daniel 11:37",
+        "explanation": "The speaker discusses the phrase concerning the God of his fathers and its place in the prophecy.",
+        "startSeconds": 1917
+      },
+      {
+        "heading": "The phrase concerning desire",
+        "scripture": "Daniel 11:37",
+        "explanation": "The lesson examines the meaning of the second phrase in Daniel's verse.",
+        "startSeconds": 2296
+      },
+      {
+        "heading": "Self-exaltation above worship",
+        "scripture": "Daniel 11:37",
+        "explanation": "The verse's description of magnifying oneself above all is contrasted with worship of God.",
+        "startSeconds": 2578
+      }
+    ],
+    "topics": [
+      "Daniel",
+      "Prophecy",
+      "End Times"
+    ]
+  },
+  {
+    "slug": "making-jesus-your-hero-february-8-2026",
+    "videoId": "v-TCpU0c-Nk",
+    "title": "Making Jesus Your Hero",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Hebrews 3:1–6",
+    "scriptureBook": "Hebrews",
+    "date": "2026-02-08",
+    "sermonStart": 2715,
+    "description": "Dr. Jackson studies the comparison between Moses and Christ in Hebrews and shows how keeping Jesus central helps believers remain faithful.",
+    "points": [
+      {
+        "heading": "Focus on Jesus",
+        "scripture": "Hebrews 3:1",
+        "explanation": "The letter encourages Christians to consider Jesus as the Apostle and High Priest of their confession.",
+        "startSeconds": 3426
+      },
+      {
+        "heading": "Trust in Jesus",
+        "scripture": "Hebrews 3:2–5",
+        "explanation": "Jesus' faithfulness and greater glory invite believers to put their trust in Him.",
+        "startSeconds": 4071
+      },
+      {
+        "heading": "Hold on to Jesus",
+        "scripture": "Hebrews 3:6",
+        "explanation": "The passage encourages believers to hold fast their confidence and hope in Christ.",
+        "startSeconds": 4532
+      }
+    ],
+    "topics": [
+      "Jesus Christ",
+      "Faithfulness",
+      "Hebrews",
+      "Spiritual Growth"
+    ]
+  },
 ];
 
 export const archiveOrigin = "https://www.lbcsarasota.com";
