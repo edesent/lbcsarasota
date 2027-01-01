@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 258 detailed candidates tracked; 212 archived, 41 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 629 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 264 detailed candidates tracked; 218 archived, 41 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 623 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -3771,6 +3771,116 @@
         2047,
         2339,
         2717
+      ]
+    },
+    {
+      "videoId": "VNoBF16kD2Y",
+      "titleClue": "By One Man Sin Entered The World, By Another Redemption",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-03-24",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on March 24, 2024",
+      "captionStatus": "Verified actual English caption transcript; Explicit continuity with March 17 Romans 5:12 message and the same day's confirmed Founding Pastor Colossians sermon at 13:09–14:41; five actual spoken contrasts.",
+      "archiveSlug": "by-one-man-sin-entered-the-world-by-another-redemption-march-24-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Romans 5:13–21",
+      "sermonStartSeconds": 782,
+      "pointStartSeconds": [
+        1284,
+        1561,
+        1860,
+        2152,
+        2617
+      ]
+    },
+    {
+      "videoId": "uRzgVqwZkbI",
+      "titleClue": "The Last Judgement (Part 3)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-03-20",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on March 20, 2024",
+      "captionStatus": "Verified actual English caption transcript; Continuous Wednesday Revelation series with March 13 Part II (speaker identifies Jackson family history) and March 27 Part I of subsequent series; explicitly recaps Part II and introduces point seven.",
+      "archiveSlug": "the-last-judgment-part-iii-march-20-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Revelation 20:14–15",
+      "sermonStartSeconds": 1499,
+      "pointStartSeconds": [
+        1740,
+        2400,
+        2663
+      ]
+    },
+    {
+      "videoId": "ZD1-hAsy0hA",
+      "titleClue": "Sin is the Cause of Death",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-03-17",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on March 17, 2024",
+      "captionStatus": "Verified actual English caption transcript; Preacher explicitly describes identical Romans/Colossians/Revelation preaching schedule at 36:04–37:32, and March 24 sermon recalls this previous week's exact title and subject; March 10 sermon self-corrobates Pastor Jackson.",
+      "archiveSlug": "sin-is-the-cause-of-death-march-17-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Romans 5:12",
+      "sermonStartSeconds": 2164,
+      "pointStartSeconds": [
+        2639,
+        3421,
+        4097
+      ]
+    },
+    {
+      "videoId": "7nwftUdIFB0",
+      "titleClue": "The Last Judgment (Part 2)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-03-13",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on March 13, 2024",
+      "captionStatus": "Verified actual English caption transcript; Preacher identifies grandfather Jackson and brother Doug at 39:41–40:38; continuous confirmed founder Revelation series, exact three spoken points.",
+      "archiveSlug": "the-last-judgment-part-ii-march-13-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Revelation 20:12–13",
+      "sermonStartSeconds": 1842,
+      "pointStartSeconds": [
+        2120,
+        2749,
+        3507
+      ]
+    },
+    {
+      "videoId": "zzv8LlgZz-s",
+      "titleClue": "Looking For Success In All The Wrong Places",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-03-10",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on March 10, 2024",
+      "captionStatus": "Verified actual English caption transcript; Preacher directly recounts being called Brother Jackson while helping start a church at 43:02–43:49, ongoing Colossians series and verified three points.",
+      "archiveSlug": "looking-for-success-in-all-the-wrong-places-march-10-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Colossians 1:18",
+      "sermonStartSeconds": 1525,
+      "pointStartSeconds": [
+        1897,
+        2298,
+        2766
+      ]
+    },
+    {
+      "videoId": "1uEEnJ3kwlM",
+      "titleClue": "The Benefits of Salvation (Part 3)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-03-10",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on March 10, 2024",
+      "captionStatus": "Verified actual English caption transcript; Preacher self-identifies as Pastor Jackson in closing invitation at 1:16:30; recaps first five benefits and explicitly begins item six at 49:32.",
+      "archiveSlug": "the-benefits-of-salvation-part-iii-march-10-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Romans 5:6–11",
+      "sermonStartSeconds": 2521,
+      "pointStartSeconds": [
+        2972,
+        3386,
+        3872
       ]
     }
   ],
