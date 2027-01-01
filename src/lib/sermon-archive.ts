@@ -9923,6 +9923,94 @@ export const sermonArchive: ArchivedSermon[] = [
       "Humility",
       "Witness"
     ]
+  },
+  {
+    "videoId": "P2vnlHhSjfI",
+    "slug": "faith-does-not-destroy-the-law-january-7-2024",
+    "title": "Faith Does Not Destroy the Law",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2024-01-07",
+    "videoPublishedDate": "2024-01-07",
+    "scripture": "Romans 3:31",
+    "scriptureBook": "Romans",
+    "duration": "PT1H28M36S",
+    "sermonStart": 2642,
+    "description": "From Romans 3:31, Dr. Gary Jackson explains why justification by faith does not make God's law meaningless. He considers the Gospel, Christ's perfect fulfillment of the law, and the believer's recognition of sin and need for salvation. The message emphasizes that the law reveals God's standard, while salvation is received by faith in Christ alone.",
+    "topics": [
+      "Romans",
+      "Faith",
+      "Salvation",
+      "Law",
+      "Gospel"
+    ],
+    "points": [
+      {
+        "heading": "As seen with the Gospel",
+        "scripture": "Romans 3:31; Matthew 5:21–28",
+        "startSeconds": 3268,
+        "explanation": "The Gospel does not replace a former way of salvation. The law reveals God's righteous standard, and salvation has always been by faith."
+      },
+      {
+        "heading": "As seen with the Lord",
+        "scripture": "Matthew 5:17; 2 Corinthians 5:21",
+        "startSeconds": 3920,
+        "explanation": "Jesus fulfilled the law perfectly and paid its penalty through His death on the cross."
+      },
+      {
+        "heading": "As seen with believers",
+        "scripture": "Romans 3:19–23; Galatians 3:22–24",
+        "startSeconds": 4399,
+        "explanation": "The law exposes sin and points people to Christ, who alone can save. Faith establishes the law's proper purpose rather than rejecting it."
+      }
+    ]
+  },
+  {
+    "videoId": "MHuFrLVW4mQ",
+    "slug": "the-second-advent-is-christ-coming-to-earth-part-1-january-3-2024",
+    "title": "The Second Advent Is Christ Coming to Earth (Part I)",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2024-01-03",
+    "videoPublishedDate": "2024-01-03",
+    "scripture": "Revelation 19:11",
+    "scriptureBook": "Revelation",
+    "duration": "PT1H",
+    "sermonStart": 1608,
+    "description": "Beginning a study of Christ's second advent in Revelation 19:11, Dr. Gary Jackson distinguishes the rapture from Christ's visible return to earth. Four descriptions in this verse show the returning Lord's heavenly origin, triumph, faithfulness, and righteous judgment. He urges listeners to be spiritually prepared for Christ's return.",
+    "topics": [
+      "Second Coming",
+      "Revelation",
+      "Prophecy",
+      "Judgment",
+      "Faithfulness"
+    ],
+    "points": [
+      {
+        "heading": "Christ will come from Heaven",
+        "scripture": "Revelation 19:11",
+        "startSeconds": 2022,
+        "explanation": "The opening of heaven depicts Christ's return to earth, a visible event for which believers should be ready."
+      },
+      {
+        "heading": "Christ will come on a white horse",
+        "scripture": "Revelation 19:11; Zechariah 9:9",
+        "startSeconds": 2347,
+        "explanation": "The white horse symbolizes the triumph of Christ, contrasted with the humble character of His first advent."
+      },
+      {
+        "heading": "Christ will come as Faithful and True",
+        "scripture": "Revelation 19:11; John 8:45; Titus 1:2",
+        "startSeconds": 2605,
+        "explanation": "Christ is completely trustworthy and keeps His promises. Believers must receive the whole counsel of God's Word."
+      },
+      {
+        "heading": "Christ will come in righteousness",
+        "scripture": "Revelation 19:11; Matthew 16:27; John 5:22",
+        "startSeconds": 2884,
+        "explanation": "Christ's holy character requires righteous judgment of sin; the returning Lord will judge justly."
+      }
+    ]
   }
 ];
 
