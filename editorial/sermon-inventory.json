@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 242 detailed candidates tracked; 197 archived, 41 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, 645 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 245 detailed candidates tracked; 200 archived, 41 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, 642 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -3485,6 +3485,60 @@
         1882,
         2697,
         3151
+      ]
+    },
+    {
+      "videoId": "ys-7NgVPaL0",
+      "titleClue": "The Church That's Strong",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-04-28",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on April 28, 2024",
+      "captionStatus": "verified actual English caption transcript; Actual English transcript confirms Colossians series; speaker's own testimony of 51 years in ministry at 1:01:50 corroborates prior verified May 5 and May 19 Colossians sermons.",
+      "archiveSlug": "the-church-thats-strong-april-28-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Colossians 2:2–3",
+      "sermonStartSeconds": 2042,
+      "pointStartSeconds": [
+        2477,
+        2951,
+        3245
+      ]
+    },
+    {
+      "videoId": "XpSqNlVWQXI",
+      "titleClue": "The Believer is Dead with Christ",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-04-28",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on April 28, 2024",
+      "captionStatus": "verified actual English caption transcript; Actual English transcript confirms Sunday morning Romans series, Romans 6:8–10 and three stated points; attribution corroborated by adjacent verified May 5 Romans sermon.",
+      "archiveSlug": "the-believer-is-dead-with-christ-april-28-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Romans 6:8–10",
+      "sermonStartSeconds": 2605,
+      "pointStartSeconds": [
+        2951,
+        3290,
+        3608
+      ]
+    },
+    {
+      "videoId": "Y4g9vKzIFG0",
+      "titleClue": "The New Heaven and the New Earth (Part V)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-04-24",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on April 24, 2024",
+      "captionStatus": "verified actual English caption transcript; Actual English transcript confirms Revelation 21:3 and three stated points; preacher identifies himself as pastor in anecdote at 56:18; corroborated by adjacent May 1 Part VI explicit founding pastor identification.",
+      "archiveSlug": "the-new-heaven-and-the-new-earth-part-v-april-24-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Revelation 21:3",
+      "sermonStartSeconds": 1448,
+      "pointStartSeconds": [
+        1676,
+        2460,
+        2727
       ]
     }
   ],
