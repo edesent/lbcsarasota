@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 293 detailed candidates tracked; 240 archived, 48 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 594 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 295 detailed candidates tracked; 242 archived, 48 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 592 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -4337,6 +4337,42 @@
       "verifiedStreamedDate": "2023-12-24",
       "dateEvidence": "Expanded replay: Streamed live on December 24, 2023",
       "captionStatus": "Expanded description did not offer Show transcript; current English captions unavailable. No speaker, main text or sermon timestamps invented; consider authorized notes/recording later."
+    },
+    {
+      "videoId": "dK8YUqrkHKE",
+      "titleClue": "The Best Investment You Will Ever Make",
+      "source": "Official public @LBCSarasota replay and English auto-generated transcript verified",
+      "verifiedStreamedDate": "2023-12-31",
+      "dateEvidence": "Expanded replay: December 31, 2023; 7:08–7:27 and 1:06:10 explicitly identify New Year's Eve, final Sunday of 2023 and final day of year.",
+      "captionStatus": "Verified actual scripture, title, points and timestamps; pastor identifies his ongoing Romans, Revelation and planned Colossians series at 32:05–33:22, matching the adjacent independently verified Jackson sermons.",
+      "archiveSlug": "the-best-investment-you-will-ever-make-december-31-2023",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "James 4:13–14",
+      "sermonStartSeconds": 1906,
+      "pointStartSeconds": [
+        2528,
+        2922,
+        3375
+      ]
+    },
+    {
+      "videoId": "k5mFvULLCqs",
+      "titleClue": "Lessons From The Christmas Story (Part IV) ..God Provided Us With A Savior",
+      "source": "Official public @LBCSarasota replay and English auto-generated transcript verified",
+      "verifiedStreamedDate": "2023-12-24",
+      "dateEvidence": "Expanded replay: Streamed live December 24, 2023; Christmas Eve sermon explicitly stated at 37:10.",
+      "captionStatus": "Verified actual preached title, scripture, outline and timestamps. Pastor references the next Sunday baptisms and farewell to Pastor Dan, consistent with the December 31 replay and pastor-led series.",
+      "archiveSlug": "god-provided-us-with-a-savior-december-24-2023",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Luke 2:1–20",
+      "sermonStartSeconds": 2078,
+      "pointStartSeconds": [
+        2451,
+        3397,
+        3842
+      ]
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
