@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 270 detailed candidates tracked; 222 archived, 43 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 617 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 276 detailed candidates tracked; 226 archived, 45 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 611 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -3967,6 +3967,94 @@
       "source": "Official public @LBCSarasota replay verified",
       "verifiedStreamedDate": "2024-02-21",
       "dateEvidence": "Expanded YouTube replay, Streamed live on February 21, 2024",
+      "captionStatus": "Caption export timed out; actual message speaker, scripture and timestamps cannot be verified from this source. No archive entry or Studio metadata draft until verified via a distinct authorized source."
+    },
+    {
+      "videoId": "LtRpVipu3pA",
+      "titleClue": "I Just Keep Trusting My Lord (Pt.4)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-02-20",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on February 20, 2024",
+      "captionStatus": "Verified actual English caption transcript; Introduced as Dr. Beal, president of Ambassador Baptist College at 28:47–28:54; official college profile https://www.ambassadors.edu/alton-beal confirms full name. Three explicit points. Archive title describes actual message rather than generic replay label.",
+      "archiveSlug": "is-someone-on-your-heart-february-20-2024",
+      "speaker": "Dr. Alton Beal",
+      "speakerRole": "Guest Evangelist",
+      "scripture": "Romans 10:1",
+      "sermonStartSeconds": 1755,
+      "pointStartSeconds": [
+        2284,
+        2770,
+        3613
+      ]
+    },
+    {
+      "videoId": "iC3M9SVs01I",
+      "titleClue": "The Final Rebellion (Part 1)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-02-18",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on February 18, 2024",
+      "captionStatus": "Verified actual English caption transcript; Introduced as Dr. Beal at 36:08 and adjacent revival source LtRpVipu3pA identifies him as Ambassador Baptist College president; official college profile https://www.ambassadors.edu/alton-beal confirms name. Original replay title duplicates Feb14 but actual guest message and text distinguish it, not the same sermon.",
+      "archiveSlug": "are-you-ready-to-meet-god-february-18-2024",
+      "speaker": "Dr. Alton Beal",
+      "speakerRole": "Guest Evangelist",
+      "scripture": "2 Timothy 4:6–8",
+      "sermonStartSeconds": 2213,
+      "pointStartSeconds": [
+        2631,
+        3360,
+        3663
+      ]
+    },
+    {
+      "videoId": "H4kMwmGHSBc",
+      "titleClue": "The Final Rebellion (Part 1)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-02-14",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on February 14, 2024",
+      "captionStatus": "Verified actual English caption transcript; Host speaks of brother Doug at 15:09; preacher references brother Tim and being called Brother Jackson, 1:01:29–1:02:08; series corroborated by explicitly identified founding pastor in later part.",
+      "archiveSlug": "the-final-rebellion-part-i-february-14-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Revelation 20:7–10",
+      "sermonStartSeconds": 1957,
+      "pointStartSeconds": [
+        2701,
+        3482
+      ]
+    },
+    {
+      "videoId": "_PpXA54Z-j8",
+      "titleClue": "Thanksgiving Is Giving Thanks Continuously",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-02-11",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on February 11, 2024",
+      "captionStatus": "Verified actual English caption transcript; Ongoing Colossians spiritual-success series corroborated by adjacent verified Gary Jackson sermon recordings; same preacher continuing explicit Colossians exposition. Four explicit headings.",
+      "archiveSlug": "thanksgiving-is-giving-thanks-continuously-february-11-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Colossians 1:12–14",
+      "sermonStartSeconds": 2284,
+      "pointStartSeconds": [
+        2529,
+        2975,
+        3151,
+        3351
+      ]
+    },
+    {
+      "videoId": "kLE1HrAW2fs",
+      "titleClue": "I Just Keep Trusting My Lord (Pt.3)",
+      "source": "Official public @LBCSarasota replay verified",
+      "verifiedStreamedDate": "2024-02-19",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on February 19, 2024",
+      "captionStatus": "Caption export timed out; actual message speaker, scripture and timestamps cannot be verified from this source. No archive entry or Studio metadata draft until verified via a distinct authorized source."
+    },
+    {
+      "videoId": "D8mIx3xWnjI",
+      "titleClue": "I Just Keep Trusting My Lord (Pt.2)",
+      "source": "Official public @LBCSarasota replay verified",
+      "verifiedStreamedDate": "2024-02-18",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on February 18, 2024",
       "captionStatus": "Caption export timed out; actual message speaker, scripture and timestamps cannot be verified from this source. No archive entry or Studio metadata draft until verified via a distinct authorized source."
     }
   ],
