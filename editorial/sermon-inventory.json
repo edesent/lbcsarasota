@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 264 detailed candidates tracked; 218 archived, 41 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 623 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 270 detailed candidates tracked; 222 archived, 43 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 617 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -3882,6 +3882,92 @@
         3386,
         3872
       ]
+    },
+    {
+      "videoId": "RkmI7Sv90uI",
+      "titleClue": "The Last Judgement",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-03-06",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on March 6, 2024",
+      "captionStatus": "Verified actual English caption transcript; Continuation of Wednesday Revelation series, connected to explicitly identified Founding Pastor in Parts II and III; three explicit outline headings.",
+      "archiveSlug": "the-last-judgment-part-i-march-6-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Revelation 20:11",
+      "sermonStartSeconds": 1683,
+      "pointStartSeconds": [
+        1872,
+        2223,
+        3046
+      ]
+    },
+    {
+      "videoId": "uxXFamhSH84",
+      "titleClue": "Dr. Doug Jackson (Car Show)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-03-03",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on March 3, 2024",
+      "captionStatus": "Verified actual English caption transcript; Introduced by Dr. Gary Jackson as his brother Dr. Doug Jackson at 28:45; three stated sermon points.",
+      "archiveSlug": "pick-up-the-towel-march-3-2024",
+      "speaker": "Dr. Doug Jackson",
+      "speakerRole": "Guest Pastor",
+      "scripture": "John 13:1–17",
+      "sermonStartSeconds": 1980,
+      "pointStartSeconds": [
+        2428,
+        3032,
+        3307
+      ]
+    },
+    {
+      "videoId": "ky83fsdt8Mc",
+      "titleClue": "The Final Rebellion (Part 2)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-02-28",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on February 28, 2024",
+      "captionStatus": "Verified actual English caption transcript; Preacher states he started this church at 43:35, corroborating Founding Pastor identity; continued Revelation series.",
+      "archiveSlug": "the-final-rebellion-part-ii-february-28-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Revelation 20:9–10",
+      "sermonStartSeconds": 1952,
+      "pointStartSeconds": [
+        2278,
+        3077
+      ]
+    },
+    {
+      "videoId": "Ye7z9VpJOEM",
+      "titleClue": "The Benefits of Salvation",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-02-25",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on February 25, 2024",
+      "captionStatus": "Verified actual English caption transcript; Preacher continues Rubies from Romans, recaps first three benefits and explicitly develops fourth and fifth at 50:17 and 1:08:34; corroborated by self-identified Dr. Gary Jackson in Part III.",
+      "archiveSlug": "the-benefits-of-salvation-part-ii-february-25-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Romans 5:3–8",
+      "sermonStartSeconds": 2505,
+      "pointStartSeconds": [
+        3017,
+        4114
+      ]
+    },
+    {
+      "videoId": "aIuPdzRXnR0",
+      "titleClue": "Do You Know The Real Jesus?",
+      "source": "Official public @LBCSarasota replay verified",
+      "verifiedStreamedDate": "2024-02-25",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on February 25, 2024",
+      "captionStatus": "Caption export timed out; actual message speaker, scripture and timestamps cannot be verified from this source. No archive entry or Studio metadata draft until verified via a distinct authorized source."
+    },
+    {
+      "videoId": "MMraawy6SYU",
+      "titleClue": "I Just Keep Trusting My Lord (Pt.5)",
+      "source": "Official public @LBCSarasota replay verified",
+      "verifiedStreamedDate": "2024-02-21",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on February 21, 2024",
+      "captionStatus": "Caption export timed out; actual message speaker, scripture and timestamps cannot be verified from this source. No archive entry or Studio metadata draft until verified via a distinct authorized source."
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
