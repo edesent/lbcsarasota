@@ -9275,6 +9275,157 @@ export const sermonArchive: ArchivedSermon[] = [
       "Romans",
       "Love of God"
     ]
+  },
+  {
+    "videoId": "LtRpVipu3pA",
+    "title": "Is Someone on Your Heart?",
+    "slug": "is-someone-on-your-heart-february-20-2024",
+    "date": "2024-02-20",
+    "speaker": "Dr. Alton Beal",
+    "speakerRole": "Guest Evangelist",
+    "scripture": "Romans 10:1",
+    "scriptureBook": "Romans",
+    "sermonStart": 1755,
+    "description": "During Liberty's revival meeting, guest evangelist Dr. Alton Beal asks believers whether they are burdened for someone who needs Christ. Using Paul's prayer for Israel, he urges Christians to pray persistently for the salvation of those closest to them.",
+    "points": [
+      {
+        "heading": "Family",
+        "scripture": "Romans 10:1",
+        "startSeconds": 2284,
+        "explanation": "Paul speaks to his spiritual family about his desire for the salvation of his physical family, Israel."
+      },
+      {
+        "heading": "Feeling",
+        "scripture": "Romans 10:1",
+        "startSeconds": 2770,
+        "explanation": "Christians should have a genuine heart burden and prayerful concern for those who need Christ."
+      },
+      {
+        "heading": "Focus",
+        "scripture": "Romans 10:1",
+        "startSeconds": 3613,
+        "explanation": "Paul's priority is that people might be saved; Beal urges believers to pray for spiritual needs and continue witnessing."
+      }
+    ],
+    "topics": [
+      "Prayer",
+      "Evangelism",
+      "Salvation",
+      "Romans"
+    ]
+  },
+  {
+    "videoId": "iC3M9SVs01I",
+    "title": "Are You Ready to Meet God?",
+    "slug": "are-you-ready-to-meet-god-february-18-2024",
+    "date": "2024-02-18",
+    "speaker": "Dr. Alton Beal",
+    "speakerRole": "Guest Evangelist",
+    "scripture": "2 Timothy 4:6–8",
+    "scriptureBook": "2 Timothy",
+    "sermonStart": 2213,
+    "description": "At Liberty's revival morning service, Dr. Alton Beal explores Paul's confidence as he looks toward eternity. He considers readiness to meet God, the record of Paul's faithful service and the reward awaiting those who love Christ's appearing.",
+    "points": [
+      {
+        "heading": "Paul's readiness",
+        "scripture": "2 Timothy 4:6",
+        "startSeconds": 2631,
+        "explanation": "Paul was ready for his departure because he knew Christ and lived for Him; Beal calls listeners to be ready through salvation."
+      },
+      {
+        "heading": "Paul's report",
+        "scripture": "2 Timothy 4:7",
+        "startSeconds": 3360,
+        "explanation": "Paul could look back on a good fight, a completed course and a faith kept, challenging believers to live for the Lord."
+      },
+      {
+        "heading": "Paul's reward",
+        "scripture": "2 Timothy 4:8",
+        "startSeconds": 3663,
+        "explanation": "Paul looks ahead to the crown of righteousness promised by the Lord to those who love His appearing."
+      }
+    ],
+    "topics": [
+      "Salvation",
+      "Faithfulness",
+      "Eternal Life",
+      "2 Timothy"
+    ]
+  },
+  {
+    "videoId": "H4kMwmGHSBc",
+    "title": "The Final Rebellion (Part I)",
+    "slug": "the-final-rebellion-part-i-february-14-2024",
+    "date": "2024-02-14",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Revelation 20:7–10",
+    "scriptureBook": "Revelation",
+    "sermonStart": 1957,
+    "description": "In the first part of his Wednesday night study of the final rebellion, Dr. Gary Jackson reviews what leads up to Revelation 20:7–8 and examines the participants and proportion of the rebellion described there.",
+    "points": [
+      {
+        "heading": "The final rebellion's participants",
+        "scripture": "Revelation 20:7–8",
+        "startSeconds": 2701,
+        "explanation": "Jackson describes Satan's release after the thousand years and his deception of the nations."
+      },
+      {
+        "heading": "The final rebellion's proportion",
+        "scripture": "Revelation 20:8",
+        "startSeconds": 3482,
+        "explanation": "The multitude is described as the sand of the sea, yet God knows those who join the rebellion."
+      }
+    ],
+    "topics": [
+      "Revelation",
+      "Prophecy",
+      "Salvation"
+    ]
+  },
+  {
+    "videoId": "_PpXA54Z-j8",
+    "title": "Thanksgiving Is Giving Thanks Continuously",
+    "slug": "thanksgiving-is-giving-thanks-continuously-february-11-2024",
+    "date": "2024-02-11",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Colossians 1:12–14",
+    "scriptureBook": "Colossians",
+    "sermonStart": 2284,
+    "description": "Continuing his study of spiritual success in Colossians, Dr. Gary Jackson explains why Christians should give thanks continually. He highlights four reasons for gratitude in the blessings of salvation.",
+    "points": [
+      {
+        "heading": "Give thanks for our inheritance",
+        "scripture": "Colossians 1:12",
+        "startSeconds": 2529,
+        "explanation": "Through Christ, God makes believers fit to share the inheritance of the saints."
+      },
+      {
+        "heading": "Give thanks for deliverance from darkness",
+        "scripture": "Colossians 1:13",
+        "startSeconds": 2975,
+        "explanation": "Salvation delivers believers from the power of darkness."
+      },
+      {
+        "heading": "Give thanks for being translated into the Son's kingdom",
+        "scripture": "Colossians 1:13",
+        "startSeconds": 3151,
+        "explanation": "Believers belong to Christ's kingdom and no longer belong to the kingdom of darkness."
+      },
+      {
+        "heading": "Give thanks for our redemption through His blood",
+        "scripture": "Colossians 1:14",
+        "startSeconds": 3351,
+        "explanation": "Christ paid the price of redemption, bringing freedom and forgiveness of sins."
+      }
+    ],
+    "topics": [
+      "Thanksgiving",
+      "Salvation",
+      "Christian Living",
+      "Colossians"
+    ]
   }
 ];
 
