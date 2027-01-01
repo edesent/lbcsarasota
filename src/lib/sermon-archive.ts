@@ -10011,6 +10011,87 @@ export const sermonArchive: ArchivedSermon[] = [
         "explanation": "Christ's holy character requires righteous judgment of sin; the returning Lord will judge justly."
       }
     ]
+  },
+  {
+    "videoId": "dK8YUqrkHKE",
+    "slug": "the-best-investment-you-will-ever-make-december-31-2023",
+    "title": "The Best Investment You Will Ever Make",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2023-12-31",
+    "videoPublishedDate": "2023-12-31",
+    "scripture": "James 4:13–14",
+    "scriptureBook": "James",
+    "sermonStart": 1906,
+    "description": "In this New Year’s Eve message from James 4:13–14, Dr. Gary Jackson urges believers to invest their lives in eternal things while faithfully attending to necessary earthly responsibilities. The complexity, uncertainty, and brevity of life remind us to seek God’s will, make spiritual priorities, and trust Christ as Savior.",
+    "topics": [
+      "New Year",
+      "Eternal Life",
+      "Priorities",
+      "God's Will",
+      "Christian Living"
+    ],
+    "points": [
+      {
+        "heading": "The complexity of life",
+        "scripture": "James 4:13",
+        "startSeconds": 2528,
+        "explanation": "The merchants in James made detailed plans for business and gain. In the midst of many responsibilities, believers should seek God's will and make eternal priorities central."
+      },
+      {
+        "heading": "The uncertainty of life",
+        "scripture": "James 4:14; Proverbs 27:1; Luke 12:19–20",
+        "startSeconds": 2922,
+        "explanation": "Since tomorrow is unknown, temporal success cannot guarantee another day. Invest now in things that will endure."
+      },
+      {
+        "heading": "The brevity of life",
+        "scripture": "James 4:14; Job 7:6, 9; Job 8:9",
+        "startSeconds": 3375,
+        "explanation": "Life passes like a vapor. Use the time God gives for what will last beyond earthly life."
+      }
+    ]
+  },
+  {
+    "videoId": "k5mFvULLCqs",
+    "slug": "god-provided-us-with-a-savior-december-24-2023",
+    "title": "God Provided Us With a Savior",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2023-12-24",
+    "videoPublishedDate": "2023-12-24",
+    "scripture": "Luke 2:1–20",
+    "scriptureBook": "Luke",
+    "duration": "PT1H18M22S",
+    "sermonStart": 2078,
+    "description": "Concluding the Lessons From the Christmas Story series, Dr. Gary Jackson walks through Luke 2:1–20 to show why the birth of Jesus is good news. Christ was born in Bethlehem, announced by angels, and visited by shepherds. The message calls listeners to receive Christ as Savior and share the Gospel with others.",
+    "topics": [
+      "Christmas",
+      "Birth of Christ",
+      "Salvation",
+      "Gospel",
+      "Luke"
+    ],
+    "points": [
+      {
+        "heading": "The Savior’s birth was in Bethlehem",
+        "scripture": "Luke 2:1–7; Micah 5:2",
+        "startSeconds": 2451,
+        "explanation": "God used the decree that brought Joseph and Mary to Bethlehem, fulfilling the prophecy concerning the birthplace of the Savior."
+      },
+      {
+        "heading": "The Savior’s birth was announced by angels",
+        "scripture": "Luke 2:8–14",
+        "startSeconds": 3397,
+        "explanation": "The angels announced joyful news for all people, declaring Jesus to be Christ the Lord and proclaiming glory to God."
+      },
+      {
+        "heading": "The Savior’s birth was attended by shepherds",
+        "scripture": "Luke 2:15–20",
+        "startSeconds": 3842,
+        "explanation": "The shepherds believed the announcement, went to see the Savior, and shared what they had heard. Their response models faith and faithful witness."
+      }
+    ]
   }
 ];
 
