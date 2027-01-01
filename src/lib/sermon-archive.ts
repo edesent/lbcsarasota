@@ -8122,6 +8122,146 @@ export const sermonArchive: ArchivedSermon[] = [
     ],
     "speaker": "Dr. Gary Jackson",
     "speakerRole": "Founding Pastor"
+  },
+  {
+    "slug": "when-growth-stops-decay-begins-may-5-2024",
+    "videoId": "McNjVfbFB5w",
+    "title": "When Growth Stops, Decay Begins",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Colossians 2:4–7",
+    "scriptureBook": "Colossians",
+    "scriptureQuote": "Rooted and built up in him, and stablished in the faith, as ye have been taught, abounding therein with thanksgiving.",
+    "date": "2024-05-05",
+    "duration": "PT1H12M34S",
+    "sermonStart": 2168,
+    "description": "From Colossians 2:4–7, Dr. Gary Jackson explains the danger of spiritual stagnation and identifies six pictures of Christian growth. He encourages believers to remain steadfast, walk by faith, deepen their roots in Christ, build on a firm foundation, learn biblical truth and abound in thanksgiving.",
+    "points": [
+      {
+        "heading": "An army",
+        "scripture": "Colossians 2:5",
+        "explanation": "The order and steadfastness of an army illustrate the unity, perseverance and discernment needed to stand against deceptive teaching.",
+        "startSeconds": 2963
+      },
+      {
+        "heading": "A pilgrim",
+        "scripture": "Colossians 2:6",
+        "explanation": "Walking in Christ means living consistently by faith, so that a believer's daily conduct agrees with his profession.",
+        "startSeconds": 3208
+      },
+      {
+        "heading": "A tree",
+        "scripture": "Colossians 2:7",
+        "explanation": "Deep roots picture stability and continuing growth in the Lord as believers study God's Word and resist false teaching.",
+        "startSeconds": 3365
+      },
+      {
+        "heading": "A building",
+        "scripture": "Colossians 2:7",
+        "explanation": "A believer builds his life on the solid foundation of Christ.",
+        "startSeconds": 3591
+      },
+      {
+        "heading": "A school",
+        "scripture": "Colossians 2:7",
+        "explanation": "Being established in the faith requires ongoing biblical instruction and discernment.",
+        "startSeconds": 3673
+      },
+      {
+        "heading": "A river",
+        "scripture": "Colossians 2:7",
+        "explanation": "A river represents an overflowing spirit of thanksgiving, gratitude and generous Christian maturity.",
+        "startSeconds": 3839
+      }
+    ],
+    "topics": [
+      "Christian Growth",
+      "Faith",
+      "Discernment",
+      "Thanksgiving",
+      "Christian Living"
+    ]
+  },
+  {
+    "slug": "the-believer-can-have-victory-over-sin-may-5-2024",
+    "videoId": "X4vOK7yqM74",
+    "title": "The Believer Can Have Victory Over Sin",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 6:11",
+    "scriptureBook": "Romans",
+    "scriptureQuote": "Likewise reckon ye also yourselves to be dead indeed unto sin, but alive unto God through Jesus Christ our Lord.",
+    "date": "2024-05-05",
+    "duration": "PT1H27M26S",
+    "sermonStart": 2389,
+    "description": "Dr. Gary Jackson explains how Romans 6:11 teaches believers to apply Christ's victory over sin. He outlines three practical steps: knowing they are dead to sin in their minds, believing this truth in their hearts, and living accordingly through Christ.",
+    "points": [
+      {
+        "heading": "Knowing they are dead to sin in their mind",
+        "scripture": "Romans 6:11",
+        "explanation": "Believers must understand their position in Christ and the truth about their relationship to sin.",
+        "startSeconds": 2918
+      },
+      {
+        "heading": "Believing they are dead to sin in their heart",
+        "scripture": "Romans 6:11",
+        "explanation": "To reckon this truth is to accept by faith what Christ has provided, rather than relying on feelings or personal strength.",
+        "startSeconds": 3581
+      },
+      {
+        "heading": "Living like they are dead to sin in their life",
+        "scripture": "Romans 6:11",
+        "explanation": "The truth that believers are alive to God through Christ should shape their daily choices and conduct.",
+        "startSeconds": 3922
+      }
+    ],
+    "topics": [
+      "Victory Over Sin",
+      "Faith",
+      "Christian Living",
+      "Sanctification"
+    ]
+  },
+  {
+    "slug": "the-new-heaven-and-the-new-earth-part-vi-may-1-2024",
+    "videoId": "3-LADbULuog",
+    "title": "The New Heaven and the New Earth (Part VI)",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Revelation 21:4–6",
+    "scriptureBook": "Revelation",
+    "scriptureQuote": "And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away.",
+    "date": "2024-05-01",
+    "duration": "PT1H5M22S",
+    "sermonStart": 1701,
+    "description": "In part six of his series, Dr. Gary Jackson studies the changes God will make in the new heaven and the new earth. From Revelation 21:4–6 he explores God's promise to remove tears and suffering, create all things new and announce the completion of His redemptive work.",
+    "points": [
+      {
+        "heading": "God will wipe away all tears",
+        "scripture": "Revelation 21:4",
+        "explanation": "The promise includes the removal of death, sorrow, crying and pain, giving believers hope in God's eternal future.",
+        "startSeconds": 1882
+      },
+      {
+        "heading": "God will create all things new",
+        "scripture": "Revelation 21:4–5; Revelation 20:11",
+        "explanation": "The former things pass away and God's faithful promise assures believers of a genuinely new creation.",
+        "startSeconds": 2697
+      },
+      {
+        "heading": "God will make an announcement",
+        "scripture": "Revelation 21:6; John 19:30; 1 Corinthians 15:25–26",
+        "explanation": "God declares that it is done, affirming the completion of His redemptive work as the Alpha and Omega, the beginning and the end.",
+        "startSeconds": 3151
+      }
+    ],
+    "topics": [
+      "Heaven",
+      "Eternity",
+      "Hope",
+      "Redemption",
+      "Bible Prophecy"
+    ]
   }
 ];
 
