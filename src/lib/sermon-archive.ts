@@ -9137,6 +9137,144 @@ export const sermonArchive: ArchivedSermon[] = [
       "Grace",
       "Romans"
     ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "RkmI7Sv90uI",
+    "title": "The Last Judgment (Part I)",
+    "slug": "the-last-judgment-part-i-march-6-2024",
+    "date": "2024-03-06",
+    "scripture": "Revelation 20:11",
+    "scriptureBook": "Revelation",
+    "sermonStart": 1683,
+    "description": "In the first message on the Great White Throne judgment, Dr. Gary Jackson considers the throne, the Judge and the time of the final judgment. He stresses the urgency of trusting Christ as Savior.",
+    "points": [
+      {
+        "heading": "The last judgment's throne",
+        "scripture": "Revelation 20:11",
+        "startSeconds": 1872,
+        "explanation": "The great white throne represents the final courtroom of divine judgment."
+      },
+      {
+        "heading": "The last judgment's Judge",
+        "scripture": "Revelation 20:11; John 5:27–29",
+        "startSeconds": 2223,
+        "explanation": "Christ has authority to judge; heaven and earth flee from His presence."
+      },
+      {
+        "heading": "The last judgment's time",
+        "scripture": "Revelation 20:2–11",
+        "startSeconds": 3046,
+        "explanation": "Jackson places the final judgment after the millennial kingdom, explaining the future destruction of the present creation."
+      }
+    ],
+    "topics": [
+      "Revelation",
+      "Judgment",
+      "Salvation"
+    ]
+  },
+  {
+    "speaker": "Dr. Doug Jackson",
+    "speakerRole": "Guest Pastor",
+    "videoId": "uxXFamhSH84",
+    "title": "Pick Up the Towel",
+    "slug": "pick-up-the-towel-march-3-2024",
+    "date": "2024-03-03",
+    "scripture": "John 13:1–17",
+    "scriptureBook": "John",
+    "sermonStart": 1980,
+    "description": "During Liberty's car show service, guest pastor Dr. Doug Jackson uses Jesus washing the disciples' feet to teach that Christianity is about serving rather than being served. He challenges believers to pick up the towel through love, Christ's example and obedience.",
+    "points": [
+      {
+        "heading": "Because of the passion",
+        "scripture": "John 13:1",
+        "startSeconds": 2428,
+        "explanation": "Christ's love for His disciples motivates believers to love and serve others."
+      },
+      {
+        "heading": "Because of the pattern",
+        "scripture": "John 13:15–16",
+        "startSeconds": 3032,
+        "explanation": "Jesus gives His disciples an example of humble service, not a quest for position."
+      },
+      {
+        "heading": "Because of the promise",
+        "scripture": "John 13:17",
+        "startSeconds": 3307,
+        "explanation": "Christ promises joy to those who put His teaching into practice through obedience and service."
+      }
+    ],
+    "topics": [
+      "Service",
+      "Humility",
+      "Christian Living",
+      "John"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "ky83fsdt8Mc",
+    "title": "The Final Rebellion (Part II)",
+    "slug": "the-final-rebellion-part-ii-february-28-2024",
+    "date": "2024-02-28",
+    "scripture": "Revelation 20:9–10",
+    "scriptureBook": "Revelation",
+    "sermonStart": 1952,
+    "description": "Continuing his Wednesday study of Revelation, Dr. Gary Jackson examines the place and plight of the final rebellion. The passage depicts God's ultimate victory over Satan and the permanence of the judgment; Jackson urges hearers to trust Christ.",
+    "points": [
+      {
+        "heading": "The final rebellion's place",
+        "scripture": "Revelation 20:9",
+        "startSeconds": 2278,
+        "explanation": "The rebellion surrounds the camp of the saints and the beloved city, which Jackson identifies with Jerusalem."
+      },
+      {
+        "heading": "The final rebellion's plight",
+        "scripture": "Revelation 20:9–10",
+        "startSeconds": 3077,
+        "explanation": "God ends the rebellion, and Satan is cast into the lake of fire. Jackson contrasts eternal judgment with salvation in Christ."
+      }
+    ],
+    "topics": [
+      "Revelation",
+      "Judgment",
+      "Salvation"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "Ye7z9VpJOEM",
+    "title": "The Benefits of Salvation (Part II)",
+    "slug": "the-benefits-of-salvation-part-ii-february-25-2024",
+    "date": "2024-02-25",
+    "scripture": "Romans 5:3–8",
+    "scriptureBook": "Romans",
+    "sermonStart": 2505,
+    "description": "In his Rubies from Romans series, Dr. Gary Jackson continues the benefits of salvation with the care of God and the love of God. He encourages Christians to trust God in trials and remember the love shown at the cross.",
+    "points": [
+      {
+        "heading": "The care of God",
+        "scripture": "Romans 5:3–5",
+        "startSeconds": 3017,
+        "explanation": "God uses tribulation to build patience, experience and hope; His care encourages believers through pressures."
+      },
+      {
+        "heading": "The love of God",
+        "scripture": "Romans 5:5–8",
+        "startSeconds": 4114,
+        "explanation": "God makes His love real by the Holy Spirit, and Christ's death for sinners demonstrates the love that believers receive."
+      }
+    ],
+    "topics": [
+      "Salvation",
+      "Christian Living",
+      "Romans",
+      "Love of God"
+    ]
   }
 ];
 
