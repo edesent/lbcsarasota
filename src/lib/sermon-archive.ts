@@ -8381,6 +8381,135 @@ export const sermonArchive: ArchivedSermon[] = [
       "Worship",
       "Bible Prophecy"
     ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "slug": "successful-prayer-april-21-2024",
+    "videoId": "t4sJ9R_GKUQ",
+    "title": "Successful Prayer",
+    "scripture": "Colossians 2:1",
+    "scriptureBook": "Colossians",
+    "date": "2024-04-21",
+    "duration": "PT44M52S",
+    "sermonStart": 1132,
+    "description": "From Colossians 2:1, Dr. Gary Jackson explains Paul's example of intercessory prayer. He encourages believers to pray for others with genuine concern, persevere through the struggle of prayer, and cultivate a compassionate heart before God.",
+    "points": [
+      {
+        "heading": "Successful prayer calls for concern",
+        "scripture": "Colossians 2:1; Colossians 1:3",
+        "startSeconds": 1641,
+        "explanation": "Paul's prayers for the church were unselfish and attentive to others' spiritual needs. Believers should likewise care for others in prayer."
+      },
+      {
+        "heading": "Successful prayer calls for conflict",
+        "scripture": "Colossians 2:1",
+        "startSeconds": 1869,
+        "explanation": "Paul's conflict pictures earnest, wrestling prayer. Believers should persist even when distractions, pressures and discouragement arise."
+      },
+      {
+        "heading": "Successful prayer calls for compassion",
+        "scripture": "Colossians 2:1; 1 John 3:22",
+        "startSeconds": 2068,
+        "explanation": "Paul prayed even for those he had not met. A tender heart in fellowship with God helps believers share others' burdens and pray compassionately."
+      }
+    ],
+    "topics": [
+      "Prayer",
+      "Compassion",
+      "Intercession",
+      "Christian Living"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "slug": "the-old-man-is-dead-april-21-2024",
+    "videoId": "-ZTbROFmDNs",
+    "title": "The Old Man is Dead!",
+    "scripture": "Romans 6:6–7",
+    "scriptureBook": "Romans",
+    "date": "2024-04-21",
+    "duration": "PT1H15M15S",
+    "sermonStart": 2191,
+    "description": "Dr. Gary Jackson examines what Paul means when he says the believer's old man is crucified with Christ. Romans 6:6–7 illustrates the believer's purity before God, power to overcome sin and position of freedom from sin's dominion.",
+    "points": [
+      {
+        "heading": "The believer's purity",
+        "scripture": "Romans 6:6",
+        "startSeconds": 2541,
+        "explanation": "The believer's identification with Christ means that in God's sight the believer is holy and pure, even while facing the practical struggle against sin."
+      },
+      {
+        "heading": "The believer's power",
+        "scripture": "Romans 6:6; Colossians 3:3–5",
+        "startSeconds": 3243,
+        "explanation": "God empowers believers to refuse sin and overcome its domination rather than remaining slaves to it."
+      },
+      {
+        "heading": "The believer's position",
+        "scripture": "Romans 6:7",
+        "startSeconds": 3638,
+        "explanation": "The believer's standing in Christ is one of freedom from sin. Jackson distinguishes this position from the ongoing practical need to resist sin."
+      }
+    ],
+    "topics": [
+      "Sanctification",
+      "Victory Over Sin",
+      "Faith",
+      "Christian Living"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "slug": "the-new-heaven-and-the-new-earth-part-iv-april-17-2024",
+    "videoId": "_xIh9u_hwBM",
+    "title": "The New Heaven and the New Earth (Part IV)",
+    "scripture": "Revelation 21:2",
+    "scriptureBook": "Revelation",
+    "date": "2024-04-17",
+    "duration": "PT57M54S",
+    "sermonStart": 1343,
+    "description": "In part four of his series, Dr. Gary Jackson studies the capital of the new heaven and the new earth described in Revelation 21:2. He examines the New Jerusalem as a real city, a new creation coming from God, prepared and adorned as a bride.",
+    "points": [
+      {
+        "heading": "The capital is the New Jerusalem",
+        "scripture": "Revelation 21:2, 16",
+        "startSeconds": 1443,
+        "explanation": "Jackson describes the New Jerusalem as an actual city and the capital of the eternal creation, rather than a name synonymous with all of heaven."
+      },
+      {
+        "heading": "The capital is new",
+        "scripture": "Revelation 21:2, 10",
+        "startSeconds": 1795,
+        "explanation": "The New Jerusalem does not belong to the old creation; it is part of God's new and eternal order."
+      },
+      {
+        "heading": "The capital is coming down",
+        "scripture": "Revelation 21:2",
+        "startSeconds": 2075,
+        "explanation": "John sees the city descending from God out of heaven; God is its architect and builder."
+      },
+      {
+        "heading": "The capital is prepared",
+        "scripture": "Revelation 21:2",
+        "startSeconds": 2594,
+        "explanation": "The description of the prepared bride points to the relationship of Christ and His people and their promised eternal future."
+      },
+      {
+        "heading": "The capital is adorned",
+        "scripture": "Revelation 21:2",
+        "startSeconds": 2842,
+        "explanation": "The city's bridal adornment portrays readiness and beauty as God's eternal purpose reaches its fulfillment."
+      }
+    ],
+    "topics": [
+      "Heaven",
+      "Eternity",
+      "New Jerusalem",
+      "Bible Prophecy"
+    ]
   }
 ];
 
