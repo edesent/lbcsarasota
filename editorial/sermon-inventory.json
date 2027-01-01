@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 234 detailed candidates tracked; 193 archived, 38 caption export/incomplete-source gaps, two speaker attribution gaps, one memorial excluded, 653 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 237 detailed candidates tracked; 193 archived, 41 caption export/incomplete-source gaps, two speaker attribution gaps, one memorial excluded, 650 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -3384,6 +3384,30 @@
       "source": "Official public @LBCSarasota Live tab roster; exact owner checked on replay.",
       "verifiedStreamedDate": "2024-05-26",
       "dateEvidence": "Expanded YouTube replay, Streamed live on May 26, 2024",
+      "captionStatus": "caption export timeout; no page or metadata draft without verified actual speaker, scripture and outline"
+    },
+    {
+      "videoId": "rHNvJRyQp9w",
+      "titleClue": "When The Believer Yields His Body To The Lord",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on replay.",
+      "verifiedStreamedDate": "2024-05-19",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on May 19, 2024",
+      "captionStatus": "caption export timeout; no page or metadata draft without verified actual speaker, scripture and outline"
+    },
+    {
+      "videoId": "GjcWwZQq-tY",
+      "titleClue": "The People Excluded From The New Heaven and the New Earth (Part VIII)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on replay.",
+      "verifiedStreamedDate": "2024-05-15",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on May 15, 2024",
+      "captionStatus": "caption export timeout; no page or metadata draft without verified actual speaker, scripture and outline"
+    },
+    {
+      "videoId": "gZ2NlxL2pcg",
+      "titleClue": "The New Heaven and the New Earth (Part 7)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner checked on replay.",
+      "verifiedStreamedDate": "2024-05-08",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on May 8, 2024",
       "captionStatus": "caption export timeout; no page or metadata draft without verified actual speaker, scripture and outline"
     }
   ],
