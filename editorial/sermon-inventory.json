@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 255 detailed candidates tracked; 209 archived, 41 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 632 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 258 detailed candidates tracked; 212 archived, 41 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 629 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -3716,6 +3716,61 @@
         1601,
         2072,
         2678
+      ]
+    },
+    {
+      "videoId": "5NzDbQ4OTS0",
+      "titleClue": "The Power of the Resurrection",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-03-31",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on March 31, 2024",
+      "captionStatus": "Verified actual English caption transcript; Preacher self-identifies as Pastor Jackson at 1:16:10; sermon opening names Philippians 3:10 as key text and Mark 15:33–16:11 as detailed text, three explicit points.",
+      "archiveSlug": "the-power-of-the-resurrection-march-31-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Philippians 3:10; Mark 15:33–16:11",
+      "sermonStartSeconds": 2554,
+      "pointStartSeconds": [
+        3088,
+        3510,
+        3904
+      ]
+    },
+    {
+      "videoId": "QI67b0BfUK8",
+      "titleClue": "The New Heaven and the New Earth...(Part I)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-03-27",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on March 27, 2024",
+      "captionStatus": "Verified actual English caption transcript; Preacher identifies own Michigan upbringing near Flint at 32:45–32:55 and brother Doug at 34:52; same ongoing sermon series as confirmed founder Part II, exact three points recapped in Part II.",
+      "archiveSlug": "the-new-heaven-and-the-new-earth-part-i-march-27-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Revelation 21:1",
+      "sermonStartSeconds": 1337,
+      "pointStartSeconds": [
+        1626,
+        2128,
+        2811
+      ]
+    },
+    {
+      "videoId": "ip9XSBQLjhg",
+      "titleClue": "Christ Is the Head of the Church",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-03-24",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on March 24, 2024",
+      "captionStatus": "Verified actual English caption transcript; Preacher directly acknowledges starting Liberty Baptist Church at 31:01–31:09; Colossians 1:18–19 and four exact reasons from transcript.",
+      "archiveSlug": "christ-is-the-head-of-the-church-march-24-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Colossians 1:18–19",
+      "sermonStartSeconds": 1536,
+      "pointStartSeconds": [
+        1782,
+        2047,
+        2339,
+        2717
       ]
     }
   ],
