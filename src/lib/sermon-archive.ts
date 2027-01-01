@@ -8082,6 +8082,46 @@ export const sermonArchive: ArchivedSermon[] = [
     ],
     "speaker": "Dr. Gary Jackson",
     "speakerRole": "Founding Pastor"
+  },
+  {
+    "videoId": "ru5no3wT1RI",
+    "title": "A Special Salute Should Be Given to Mothers",
+    "slug": "a-special-salute-should-be-given-to-mothers-may-12-2024",
+    "date": "2024-05-12",
+    "scripture": "Romans 16:13",
+    "scriptureBook": "Romans",
+    "scriptureQuote": "Salute Rufus chosen in the Lord, and his mother and mine.",
+    "sermonStart": 2787,
+    "description": "On Mother's Day, Dr. Gary Jackson explains Paul's special greeting to Rufus and his mother in Romans 16:13. He honors mothers who raise godly children, the valuable work of motherhood itself, and the kindness of women who show motherly care to others. He encourages listeners to honor their mothers and to thank God for their example.",
+    "points": [
+      {
+        "heading": "Mothers who raise godly children",
+        "scripture": "Romans 16:13; Mark 15:21; Proverbs 22:6",
+        "explanation": "Paul commends Rufus as chosen in the Lord. Jackson reflects on the influence of a godly mother's teaching and example, while recognizing that children make their own choices.",
+        "startSeconds": 3055
+      },
+      {
+        "heading": "Mothers just for being mothers",
+        "scripture": "Romans 16:13; Exodus 20:12",
+        "explanation": "The command to honor father and mother reminds listeners to value and appreciate the daily labor, love and sacrifices of mothers.",
+        "startSeconds": 3735
+      },
+      {
+        "heading": "Mothers who show kindness to others",
+        "scripture": "Romans 16:13",
+        "explanation": "Paul calls Rufus's mother his own, an affectionate acknowledgment which Jackson applies to women who extend motherly care, hospitality and kindness beyond their immediate families.",
+        "startSeconds": 4068
+      }
+    ],
+    "topics": [
+      "Family",
+      "Motherhood",
+      "Christian Living",
+      "Honor",
+      "Kindness"
+    ],
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor"
   }
 ];
 
