@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 282 detailed candidates tracked; 230 archived, 47 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 605 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 288 detailed candidates tracked; 236 archived, 47 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 599 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -4144,6 +4144,116 @@
       "verifiedStreamedDate": "2024-01-28",
       "dateEvidence": "Expanded replay: Streamed live on January 28, 2024",
       "captionStatus": "Caption export timed out; actual message speaker, scripture and timestamps cannot be verified from this source. No archive entry or Studio metadata draft until verified via a distinct authorized source."
+    },
+    {
+      "videoId": "w53WsqZTyNY",
+      "titleClue": "Faithful Brethren",
+      "source": "Official public @LBCSarasota replay and English auto-generated transcript verified",
+      "verifiedStreamedDate": "2024-01-21",
+      "dateEvidence": "Expanded replay: Streamed live on January 21, 2024",
+      "captionStatus": "Verified actual preached scripture, outline and timestamps; linked recurring series and prior corroborated speaker. January 17 speaker explicitly self-identifies Dr. Gary Jackson at 62:17.",
+      "archiveSlug": "faithful-brethren-january-21-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Colossians 1:2–8",
+      "sermonStartSeconds": 1658,
+      "pointStartSeconds": [
+        1951,
+        2631,
+        2815,
+        3113
+      ]
+    },
+    {
+      "videoId": "xIZBmVQr_U4",
+      "titleClue": "Those Who Are Saved By Faith Are Blessed",
+      "source": "Official public @LBCSarasota replay and English auto-generated transcript verified",
+      "verifiedStreamedDate": "2024-01-21",
+      "dateEvidence": "Expanded replay: Streamed live on January 21, 2024",
+      "captionStatus": "Verified actual preached scripture, outline and timestamps; linked recurring series and prior corroborated speaker. January 17 speaker explicitly self-identifies Dr. Gary Jackson at 62:17.",
+      "archiveSlug": "those-who-are-saved-by-faith-are-blessed-january-21-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Romans 4:6–8",
+      "sermonStartSeconds": 2161,
+      "pointStartSeconds": [
+        2601,
+        2937,
+        3503
+      ]
+    },
+    {
+      "videoId": "-NyCYXdYqkU",
+      "titleClue": "Josh Mcgee",
+      "source": "Official public @LBCSarasota replay and English auto-generated transcript verified",
+      "verifiedStreamedDate": "2024-01-21",
+      "dateEvidence": "Expanded replay: Streamed live on January 21, 2024",
+      "captionStatus": "Verified actual scripture, message themes and timestamps; guest Josh McGee explicitly introduced and original title confirms name. Descriptive title based on repeated theme, not claimed as original title.",
+      "archiveSlug": "the-kindness-of-the-king-january-21-2024",
+      "speaker": "Josh McGee",
+      "speakerRole": "Guest Speaker",
+      "scripture": "2 Samuel 9–10",
+      "sermonStartSeconds": 364,
+      "pointStartSeconds": [
+        660,
+        1159,
+        1336
+      ]
+    },
+    {
+      "videoId": "1mPN2IqsPY4",
+      "titleClue": "The Second Advent Is Christ Coming To Rule (Part III)",
+      "source": "Official public @LBCSarasota replay and English auto-generated transcript verified",
+      "verifiedStreamedDate": "2024-01-17",
+      "dateEvidence": "Expanded replay: Streamed live on January 17, 2024",
+      "captionStatus": "Verified actual preached scripture, outline and timestamps; linked recurring series and prior corroborated speaker. January 17 speaker explicitly self-identifies Dr. Gary Jackson at 62:17.",
+      "archiveSlug": "the-second-advent-is-christ-coming-to-rule-part-3-january-17-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Revelation 19:14–16",
+      "sermonStartSeconds": 1796,
+      "pointStartSeconds": [
+        2118,
+        2501,
+        3012,
+        3454
+      ]
+    },
+    {
+      "videoId": "_XEX580hZYI",
+      "titleClue": "Life's Couplets: https://livestream.com/accounts/12474748/events/11066695",
+      "source": "Official public @LBCSarasota replay and English auto-generated transcript verified",
+      "verifiedStreamedDate": "2024-01-14",
+      "dateEvidence": "Expanded replay: Streamed live on January 14, 2024",
+      "captionStatus": "Verified actual preached scripture, outline and timestamps; linked recurring series and prior corroborated speaker. January 17 speaker explicitly self-identifies Dr. Gary Jackson at 62:17.",
+      "archiveSlug": "lifes-couplets-january-14-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Colossians 1:2",
+      "sermonStartSeconds": 1766,
+      "pointStartSeconds": [
+        1901,
+        2267,
+        2611
+      ]
+    },
+    {
+      "videoId": "NvaOQMYrFLM",
+      "titleClue": "Salvation Is By Faith Not Works",
+      "source": "Official public @LBCSarasota replay and English auto-generated transcript verified",
+      "verifiedStreamedDate": "2024-01-14",
+      "dateEvidence": "Expanded replay: Streamed live on January 14, 2024",
+      "captionStatus": "Verified actual preached scripture, outline and timestamps; linked recurring series and prior corroborated speaker. January 17 speaker explicitly self-identifies Dr. Gary Jackson at 62:17.",
+      "archiveSlug": "salvation-is-by-faith-not-works-january-14-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Romans 4:1–5",
+      "sermonStartSeconds": 2664,
+      "pointStartSeconds": [
+        3014,
+        3474,
+        3907
+      ]
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
