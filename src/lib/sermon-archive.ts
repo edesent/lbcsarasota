@@ -8891,6 +8891,252 @@ export const sermonArchive: ArchivedSermon[] = [
       "Resurrection",
       "Christology"
     ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "VNoBF16kD2Y",
+    "slug": "by-one-man-sin-entered-the-world-by-another-redemption-march-24-2024",
+    "title": "By One Man Sin Entered the World, by Another Redemption",
+    "scripture": "Romans 5:13–21",
+    "scriptureBook": "Romans",
+    "date": "2024-03-24",
+    "duration": "PT55M3S",
+    "sermonStart": 782,
+    "description": "In his Rubies from Romans series, Dr. Gary Jackson contrasts Adam, through whom sin and death entered the world, with Jesus Christ, through whom God offers justification, life and hope. Five contrasts from Romans 5 explain the grace available in Christ and the call to receive His free gift.",
+    "points": [
+      {
+        "heading": "By Adam was an offense; by Christ was a free gift",
+        "scripture": "Romans 5:15",
+        "startSeconds": 1284,
+        "explanation": "Adam's offense brought death, while God offers salvation freely through Jesus Christ."
+      },
+      {
+        "heading": "By Adam was condemnation; by Christ was justification",
+        "scripture": "Romans 5:16",
+        "startSeconds": 1561,
+        "explanation": "Christ's finished work provides the righteousness that sinners cannot achieve for themselves."
+      },
+      {
+        "heading": "By Adam was death; by Christ is life",
+        "scripture": "Romans 5:17–18; 2 Corinthians 5:17",
+        "startSeconds": 1860,
+        "explanation": "The death brought by Adam is contrasted with eternal life and a new life in Christ."
+      },
+      {
+        "heading": "By Adam was disobedience; by Christ is obedience",
+        "scripture": "Romans 5:19; John 17:4",
+        "startSeconds": 2152,
+        "explanation": "Jesus obeyed the Father and finished His work so that sinners could be made righteous."
+      },
+      {
+        "heading": "By Adam was hopelessness; by Christ there is hope",
+        "scripture": "Romans 5:20–21",
+        "startSeconds": 2617,
+        "explanation": "God's grace abounds over sin and gives hope of eternal life to those who trust Christ."
+      }
+    ],
+    "topics": [
+      "Salvation",
+      "Grace",
+      "Justification",
+      "Romans"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "uRzgVqwZkbI",
+    "slug": "the-last-judgment-part-iii-march-20-2024",
+    "title": "The Last Judgment (Part III)",
+    "scripture": "Revelation 20:14–15",
+    "scriptureBook": "Revelation",
+    "date": "2024-03-20",
+    "duration": "PT1H7M33S",
+    "sermonStart": 1499,
+    "description": "In the third message on the great white throne judgment, Dr. Gary Jackson concludes his study of Revelation 20 with the tragedy, test and torment of the final judgment. He emphasizes the urgency of trusting Jesus Christ for salvation.",
+    "points": [
+      {
+        "heading": "The last judgment's tragedy",
+        "scripture": "Revelation 20:14",
+        "startSeconds": 1740,
+        "explanation": "Death and hell are cast into the lake of fire; Jackson calls this the second death and explains how Christ's sacrifice gives believers deliverance."
+      },
+      {
+        "heading": "The last judgment's test",
+        "scripture": "Revelation 20:15",
+        "startSeconds": 2400,
+        "explanation": "The decisive question is whether a person's name is written in the book of life."
+      },
+      {
+        "heading": "The last judgment's torment",
+        "scripture": "Revelation 20:15; Matthew 10:28; Mark 9:43–47",
+        "startSeconds": 2663,
+        "explanation": "Jackson contrasts the biblical descriptions of Hades and the final lake of fire and urges listeners to receive Christ."
+      }
+    ],
+    "topics": [
+      "Judgment",
+      "Bible Prophecy",
+      "Salvation",
+      "Revelation"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "ZD1-hAsy0hA",
+    "slug": "sin-is-the-cause-of-death-march-17-2024",
+    "title": "Sin Is the Cause of Death",
+    "scripture": "Romans 5:12",
+    "scriptureBook": "Romans",
+    "date": "2024-03-17",
+    "duration": "PT1H19M31S",
+    "sermonStart": 2164,
+    "description": "Why must everyone die? Dr. Gary Jackson explains Paul's three arguments in Romans 5:12 about sin entering through Adam, death entering through sin, and death spreading to humanity. He distinguishes spiritual, physical and eternal death and presents salvation in Jesus Christ.",
+    "points": [
+      {
+        "heading": "Sin entered the world through one man",
+        "scripture": "Romans 5:12; Genesis 2:15–17",
+        "startSeconds": 2639,
+        "explanation": "Paul traces human sin to Adam's disobedience and explains humanity's fallen nature."
+      },
+      {
+        "heading": "Death entered the world through sin",
+        "scripture": "Romans 5:12; Genesis 3:4; Romans 6:23",
+        "startSeconds": 3421,
+        "explanation": "Jackson explains the consequence of sin and distinguishes spiritual, physical and eternal death."
+      },
+      {
+        "heading": "Death spread to all because all have sinned",
+        "scripture": "Romans 5:12",
+        "startSeconds": 4097,
+        "explanation": "The preacher explains Paul's argument that death has passed to humanity, making Christ's salvation essential."
+      }
+    ],
+    "topics": [
+      "Sin",
+      "Salvation",
+      "Death",
+      "Romans"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "7nwftUdIFB0",
+    "slug": "the-last-judgment-part-ii-march-13-2024",
+    "title": "The Last Judgment (Part II)",
+    "scripture": "Revelation 20:12–13",
+    "scriptureBook": "Revelation",
+    "date": "2024-03-13",
+    "duration": "PT1H12M19S",
+    "sermonStart": 1842,
+    "description": "In part two of his study of the great white throne judgment, Dr. Gary Jackson examines those who appear at the judgment, the testimony of the books, and the turnout described in Revelation 20:12–13. He urges listeners to be certain of salvation through Christ.",
+    "points": [
+      {
+        "heading": "The last judgment's throngs",
+        "scripture": "Revelation 20:12",
+        "startSeconds": 2120,
+        "explanation": "Jackson identifies the dead, small and great, as the throng appearing before God and explains the sequence of resurrection and judgment."
+      },
+      {
+        "heading": "The last judgment's testimony",
+        "scripture": "Revelation 20:12–13; John 12:48",
+        "startSeconds": 2749,
+        "explanation": "The books provide the testimony of judgment; the preacher discusses God's Word, the record of works and the book of life."
+      },
+      {
+        "heading": "The last judgment's turnout",
+        "scripture": "Revelation 20:13",
+        "startSeconds": 3507,
+        "explanation": "The sea, death and hell give up their dead for judgment. Jackson stresses that no one can avoid the accountability described in the passage."
+      }
+    ],
+    "topics": [
+      "Judgment",
+      "Bible Prophecy",
+      "Resurrection",
+      "Revelation"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "zzv8LlgZz-s",
+    "slug": "looking-for-success-in-all-the-wrong-places-march-10-2024",
+    "title": "Looking for Success in All the Wrong Places",
+    "scripture": "Colossians 1:18",
+    "scriptureBook": "Colossians",
+    "date": "2024-03-10",
+    "duration": "PT58M57S",
+    "sermonStart": 1525,
+    "description": "True spiritual success begins by giving Jesus Christ preeminence. Dr. Gary Jackson examines the city of Colossae, the church established there and the false teaching threatening it. His challenge is to give Christ first place instead of seeking spiritual success through worldly or man-made ideas.",
+    "points": [
+      {
+        "heading": "The city",
+        "scripture": "Colossians 4:13–16",
+        "startSeconds": 1897,
+        "explanation": "Jackson introduces Colossae and its neighboring cities as the setting of Paul's letter."
+      },
+      {
+        "heading": "The church",
+        "scripture": "Colossians 1:4–9; 4:17",
+        "startSeconds": 2298,
+        "explanation": "The church's development illustrates what God can do through willing servants who put Christ first."
+      },
+      {
+        "heading": "The crisis",
+        "scripture": "Colossians 2:3, 8, 16–22",
+        "startSeconds": 2766,
+        "explanation": "False teaching threatened Christ's preeminence. Jackson points to Paul's warnings about worldly philosophy, purported knowledge and human religious requirements."
+      }
+    ],
+    "topics": [
+      "Christian Living",
+      "Christ",
+      "Church",
+      "Colossians"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "1uEEnJ3kwlM",
+    "slug": "the-benefits-of-salvation-part-iii-march-10-2024",
+    "title": "The Benefits of Salvation (Part III)",
+    "scripture": "Romans 5:6–11",
+    "scriptureBook": "Romans",
+    "date": "2024-03-10",
+    "duration": "PT1H21M3S",
+    "sermonStart": 2521,
+    "description": "What benefits can Christians experience now because they are saved? In part three of his study of Romans 5, Dr. Gary Jackson continues the outline with God's strength, deliverance and joy. The message emphasizes Christ's sacrifice for sinners and the joy available even amid trials.",
+    "points": [
+      {
+        "heading": "The strength of God",
+        "scripture": "Romans 5:6–8",
+        "startSeconds": 2972,
+        "explanation": "Sinners are unable to save themselves. Christ died for the ungodly, and faith in Him is counted for righteousness."
+      },
+      {
+        "heading": "The deliverance of God",
+        "scripture": "Romans 5:9–10",
+        "startSeconds": 3386,
+        "explanation": "Through Christ's death and life believers are reconciled to God and delivered from the coming wrath."
+      },
+      {
+        "heading": "The joy of God",
+        "scripture": "Romans 5:11",
+        "startSeconds": 3872,
+        "explanation": "Because believers have received atonement through Christ, they can rejoice in God through the difficulties of daily life."
+      }
+    ],
+    "topics": [
+      "Salvation",
+      "Joy",
+      "Grace",
+      "Romans"
+    ]
   }
 ];
 
