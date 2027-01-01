@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 245 detailed candidates tracked; 200 archived, 41 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, 642 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 249 detailed candidates tracked; 203 archived, 41 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 638 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -3540,6 +3540,70 @@
         2460,
         2727
       ]
+    },
+    {
+      "videoId": "t4sJ9R_GKUQ",
+      "titleClue": "Successful Prayer",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-04-21",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on April 21, 2024",
+      "captionStatus": "verified actual English caption transcript; Actual English transcript confirms Colossians 2:1, three explicit points and preacher's continuing Colossians series (18:59); corroborated by adjacent April 28 and May 5 series.",
+      "archiveSlug": "successful-prayer-april-21-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Colossians 2:1",
+      "sermonStartSeconds": 1132,
+      "pointStartSeconds": [
+        1641,
+        1869,
+        2068
+      ]
+    },
+    {
+      "videoId": "-ZTbROFmDNs",
+      "titleClue": "The Old Man is Dead!",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-04-21",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on April 21, 2024",
+      "captionStatus": "verified actual English caption transcript; Actual English transcript confirms Romans 6:6–7 and three explicit points, preacher identifies his Romans series (36:31) and earlier sanctification sermons; corroborated by adjacent April 28 and May 5 Romans series.",
+      "archiveSlug": "the-old-man-is-dead-april-21-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Romans 6:6–7",
+      "sermonStartSeconds": 2191,
+      "pointStartSeconds": [
+        2541,
+        3243,
+        3638
+      ]
+    },
+    {
+      "videoId": "_xIh9u_hwBM",
+      "titleClue": "The New Heaven And The New Earth (Part IV)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-04-17",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on April 17, 2024",
+      "captionStatus": "verified actual English caption transcript; Actual English transcript confirms Revelation 21:2 and five points; preacher identifies continuation of part four (22:34); corroborated by adjacent April 24 and May 1 series, latter explicit founder identification.",
+      "archiveSlug": "the-new-heaven-and-the-new-earth-part-iv-april-17-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Revelation 21:2",
+      "sermonStartSeconds": 1343,
+      "pointStartSeconds": [
+        1443,
+        1795,
+        2075,
+        2594,
+        2842
+      ]
+    },
+    {
+      "videoId": "N9pr9QUJcvw",
+      "titleClue": "Annual Workers Meeting 2024",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-04-14",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on Apr 14, 2024",
+      "captionStatus": "excluded non-sermon administrative volunteer workers meeting; actual English transcript confirms review of service booklet, worker covenants, policies and procedures throughout. No separate general sermon or lesson found; no archive republication or metadata change."
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
