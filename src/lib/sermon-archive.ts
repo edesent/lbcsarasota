@@ -8643,6 +8643,133 @@ export const sermonArchive: ArchivedSermon[] = [
       "Bible Prophecy",
       "Revelation"
     ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "1asF59DsJ8Y",
+    "slug": "the-secret-to-peace-april-7-2024",
+    "title": "The Secret to Peace",
+    "scripture": "Colossians 1:20–23",
+    "scriptureBook": "Colossians",
+    "date": "2024-04-07",
+    "duration": "PT1H18M22S",
+    "sermonStart": 1716,
+    "description": "Dr. Gary Jackson studies five aspects of reconciliation in Colossians 1:20–23. He teaches that peace with God comes through Christ's cross, and that reconciliation produces holiness, steadfast faith and a responsibility to share the gospel.",
+    "points": [
+      {
+        "heading": "The plan of reconciliation",
+        "scripture": "Colossians 1:20",
+        "startSeconds": 2275,
+        "explanation": "Christ makes peace through the blood of His cross, restoring harmony with God for those who believe; Jackson distinguishes reconciliation from universal salvation."
+      },
+      {
+        "heading": "The people of reconciliation",
+        "scripture": "Colossians 1:21",
+        "startSeconds": 2490,
+        "explanation": "Before salvation people are alienated from God; through Christ they are reconciled to Him."
+      },
+      {
+        "heading": "The purpose of reconciliation",
+        "scripture": "Colossians 1:22",
+        "startSeconds": 2654,
+        "explanation": "Christ's death makes possible the believer's standing holy, blameless and without reproach before God."
+      },
+      {
+        "heading": "The proof of reconciliation",
+        "scripture": "Colossians 1:23",
+        "startSeconds": 2834,
+        "explanation": "Continuing in the faith, grounded in the gospel's hope, gives evidence of reconciliation already received."
+      },
+      {
+        "heading": "The preaching of reconciliation",
+        "scripture": "Colossians 1:23",
+        "startSeconds": 3202,
+        "explanation": "Those who have received peace with God are called to proclaim the same gospel to every person."
+      }
+    ],
+    "topics": [
+      "Peace",
+      "Salvation",
+      "Reconciliation",
+      "Gospel"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "-XMw5_cweLA",
+    "slug": "positional-and-practical-sanctification-april-7-2024",
+    "title": "Positional and Practical Sanctification",
+    "scripture": "Romans 6:1–3",
+    "scriptureBook": "Romans",
+    "date": "2024-04-07",
+    "sermonStart": 1844,
+    "description": "Dr. Gary Jackson explains the difference between the believer's standing in Christ at salvation and the ongoing practice of holiness. Romans 6:1–3 teaches that grace does not excuse continuing in sin, that believers are dead to sin, and that spiritual baptism identifies them with Christ in His death.",
+    "points": [
+      {
+        "heading": "Positional sanctification does not permit continuing in sin",
+        "scripture": "Romans 6:1–2",
+        "startSeconds": 2847,
+        "explanation": "Paul rejects the idea that God's grace gives believers permission to persist in sin. Salvation should lead to changed daily conduct."
+      },
+      {
+        "heading": "Positional sanctification means the believer is dead to sin",
+        "scripture": "Romans 6:2",
+        "startSeconds": 3406,
+        "explanation": "The believer's standing in Christ means sin no longer has its former dominion; Christians must pursue practical holiness."
+      },
+      {
+        "heading": "Positional sanctification means being baptized into Christ",
+        "scripture": "Romans 6:3–4",
+        "startSeconds": 3768,
+        "explanation": "Jackson distinguishes spiritual identification with Christ at salvation from the water baptism that pictures it."
+      }
+    ],
+    "topics": [
+      "Sanctification",
+      "Salvation",
+      "Baptism",
+      "Christian Living"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "8l9bSsNmJNM",
+    "slug": "the-new-heaven-and-the-new-earth-part-ii-april-3-2024",
+    "title": "The New Heaven and the New Earth (Part II)",
+    "scripture": "Revelation 21:1",
+    "scriptureBook": "Revelation",
+    "date": "2024-04-03",
+    "sermonStart": 1412,
+    "description": "Continuing his study of the importance of the new heaven and new earth, Dr. Gary Jackson develops three further points: the frequent biblical references to heaven, heaven as a real place, and the activities believers anticipate there.",
+    "points": [
+      {
+        "heading": "Heaven is referred to often in Scripture",
+        "scripture": "Revelation 21:1; 2 Corinthians 12:2; Genesis 1:20",
+        "startSeconds": 1601,
+        "explanation": "Jackson examines the Bible's use of heaven for the atmosphere, the celestial heavens and the third heaven."
+      },
+      {
+        "heading": "Heaven is an actual place",
+        "scripture": "Genesis 5:24; 2 Kings 2:11; Luke 23:43; 2 Corinthians 5:8",
+        "startSeconds": 2072,
+        "explanation": "The biblical accounts of Enoch and Elijah and promises to believers describe a real destination rather than a mere state of mind."
+      },
+      {
+        "heading": "Heaven is a place of activities",
+        "scripture": "Revelation 14:3; 15:3; 1 Corinthians 13:9–10",
+        "startSeconds": 2678,
+        "explanation": "The preacher describes singing, service and learning as part of the believer's anticipated life with the Lord."
+      }
+    ],
+    "topics": [
+      "Heaven",
+      "Eternity",
+      "Bible Prophecy",
+      "Revelation"
+    ]
   }
 ];
 
