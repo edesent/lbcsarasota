@@ -9830,6 +9830,52 @@ export const sermonArchive: ArchivedSermon[] = [
       "Justification",
       "Romans"
     ]
+  },
+  {
+    "videoId": "iweaqR6rW2I",
+    "title": "The Second Advent Is Christ Coming to Earth (Part II)",
+    "slug": "the-second-advent-is-christ-coming-to-earth-part-2-january-10-2024",
+    "date": "2024-01-10",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Revelation 19:12–13",
+    "scriptureBook": "Revelation",
+    "sermonStart": 1605,
+    "duration": "PT57M39S",
+    "description": "Continuing his Revelation series, Dr. Gary Jackson explains four more descriptions of Jesus Christ at His second advent: His penetrating eyes, royal crowns, revealed and unrevealed names, and garment depicting judgment. He urges believers to be prepared for Christ's return and to share the Gospel with others.",
+    "points": [
+      {
+        "heading": "Christ will come with His eyes as a flame of fire",
+        "scripture": "Revelation 19:12; Hebrews 4:13",
+        "startSeconds": 1846,
+        "explanation": "Christ sees the hearts of people; nothing escapes His vision or judgment."
+      },
+      {
+        "heading": "Christ will come with crowns on His head",
+        "scripture": "Revelation 19:12; Philippians 2:9–11",
+        "startSeconds": 2268,
+        "explanation": "The many crowns signify His royal rank and rightful authority over all."
+      },
+      {
+        "heading": "Christ will come with a name no man knows and a name all men know",
+        "scripture": "Revelation 19:12–13; John 1:1, 14",
+        "startSeconds": 2517,
+        "explanation": "Jackson contrasts what God has not disclosed with Christ's revealed identity as the Word of God, urging reliance on what Scripture teaches rather than speculation."
+      },
+      {
+        "heading": "Christ will come with a vesture dipped in blood",
+        "scripture": "Revelation 19:13; Isaiah 63:1–6",
+        "startSeconds": 2803,
+        "explanation": "The garment is interpreted as a picture of judgment at Christ's return; the message closes with a call to trust Christ and share the Gospel."
+      }
+    ],
+    "topics": [
+      "Second Coming",
+      "Revelation",
+      "Prophecy",
+      "Judgment",
+      "Salvation"
+    ]
   }
 ];
 
