@@ -9426,6 +9426,161 @@ export const sermonArchive: ArchivedSermon[] = [
       "Christian Living",
       "Colossians"
     ]
+  },
+  {
+    "videoId": "Zk8Xc5SXunc",
+    "title": "The Benefits of Salvation (Part I)",
+    "slug": "the-benefits-of-salvation-part-i-february-11-2024",
+    "date": "2024-02-11",
+    "scripture": "Romans 5:1–2",
+    "scriptureBook": "Romans",
+    "sermonStart": 2294,
+    "duration": "PT1H19M10S",
+    "description": "Dr. Gary Jackson begins his study of the blessings of salvation in Romans 5. He explains that justification by faith brings peace with God, access to God and the confident hope of glory.",
+    "points": [
+      {
+        "heading": "Peace with God",
+        "scripture": "Romans 5:1",
+        "startSeconds": 2763,
+        "explanation": "Through faith in Jesus Christ, believers are justified and reconciled to God; their standing rests on Christ's righteousness rather than their own works."
+      },
+      {
+        "heading": "Access to God",
+        "scripture": "Romans 5:2",
+        "startSeconds": 3455,
+        "explanation": "Christ brings believers into God's presence and gives them access by faith to the grace in which they stand."
+      },
+      {
+        "heading": "The hope of God",
+        "scripture": "Romans 5:2",
+        "startSeconds": 3844,
+        "explanation": "The believer can rejoice in confident expectation of glory and trust the Lord with the future."
+      }
+    ],
+    "topics": [
+      "Salvation",
+      "Faith",
+      "Hope",
+      "Romans"
+    ],
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor"
+  },
+  {
+    "videoId": "K87ipTAoIrs",
+    "title": "The Saints of God Will Reign",
+    "slug": "the-saints-of-god-will-reign-february-7-2024",
+    "date": "2024-02-07",
+    "scripture": "Revelation 20:4–6",
+    "scriptureBook": "Revelation",
+    "sermonStart": 1807,
+    "duration": "PT1H1M41S",
+    "description": "Continuing his Wednesday evening study of Revelation, Dr. Gary Jackson teaches about the reign of the saints with Christ, the first resurrection and the blessings of those who belong to Him.",
+    "points": [
+      {
+        "heading": "The saints will reign on royal thrones",
+        "scripture": "Revelation 20:4",
+        "startSeconds": 2106,
+        "explanation": "Jackson explains the authority and responsibility associated with the thrones and encourages faithful service to the Lord now."
+      },
+      {
+        "heading": "The saints will reign after the first resurrection",
+        "scripture": "Revelation 20:5–6",
+        "startSeconds": 2669,
+        "explanation": "He distinguishes the resurrection of believers from the later resurrection and urges listeners to know Christ as Savior."
+      },
+      {
+        "heading": "The saints will reign rapturously",
+        "scripture": "Revelation 20:6",
+        "startSeconds": 3031,
+        "explanation": "The second death has no power over Christ's people, who are described as priests of God and Christ and will reign with Him."
+      }
+    ],
+    "topics": [
+      "Revelation",
+      "Prophecy",
+      "Resurrection",
+      "Faithfulness"
+    ],
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor"
+  },
+  {
+    "videoId": "9DhiPXxqYBI",
+    "title": "Praying for Success for the New Year",
+    "slug": "praying-for-success-for-the-new-year-february-4-2024",
+    "date": "2024-02-04",
+    "scripture": "Colossians 1:9–11",
+    "scriptureBook": "Colossians",
+    "sermonStart": 1705,
+    "description": "In his Sunday evening study of Colossians, Dr. Gary Jackson looks at Paul's prayer for spiritual success. He encourages believers to pray for knowledge of God's will, a life that pleases the Lord and strength from God's power.",
+    "points": [
+      {
+        "heading": "Be filled with the knowledge of God's will",
+        "scripture": "Colossians 1:9",
+        "startSeconds": 2205,
+        "explanation": "Paul prays that believers will know God's will with wisdom and spiritual understanding, rather than being deceived by false teaching."
+      },
+      {
+        "heading": "Walk worthy of the Lord unto all pleasing",
+        "scripture": "Colossians 1:10",
+        "startSeconds": 2448,
+        "explanation": "A spiritual walk is the believer's everyday life, marked by fruitful good works, growing knowledge of God and a continual attitude of prayer."
+      },
+      {
+        "heading": "Be strengthened according to His glorious power",
+        "scripture": "Colossians 1:11",
+        "startSeconds": 2758,
+        "explanation": "Paul prays for God's strength to produce patience, longsuffering and joyfulness; Christians need divine power rather than relying on themselves."
+      }
+    ],
+    "topics": [
+      "Prayer",
+      "Christian Living",
+      "God's Will",
+      "Colossians"
+    ],
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor"
+  },
+  {
+    "videoId": "lMixc7sSPk0",
+    "title": "Abraham's Faith",
+    "slug": "abrahams-faith-february-4-2024",
+    "date": "2024-02-04",
+    "scripture": "Romans 4:18–25",
+    "scriptureBook": "Romans",
+    "sermonStart": 2325,
+    "duration": "PT1H28M39S",
+    "description": "Dr. Gary Jackson explains that Abraham was justified by faith, not by works. He relates Abraham's trust in God's promise to salvation through the death and resurrection of Jesus Christ and urges believers to leave a legacy of faith.",
+    "points": [
+      {
+        "heading": "Abraham's faith was in what God said",
+        "scripture": "Romans 4:18–21",
+        "startSeconds": 3079,
+        "explanation": "Abraham trusted God's promise even when circumstances seemed impossible. Jackson connects biblical faith to trusting the Lord's word."
+      },
+      {
+        "heading": "Abraham's faith was counted as righteousness",
+        "scripture": "Romans 4:22",
+        "startSeconds": 3762,
+        "explanation": "God credited righteousness to Abraham on the basis of faith; the preacher explains imputation and the believer's standing before God."
+      },
+      {
+        "heading": "Abraham's faith was an example",
+        "scripture": "Romans 4:23–25",
+        "startSeconds": 4471,
+        "explanation": "Abraham's example was recorded for later believers, who look to the crucified and risen Christ and should leave an example of faith for others."
+      }
+    ],
+    "topics": [
+      "Faith",
+      "Salvation",
+      "Justification",
+      "Romans"
+    ],
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor"
   }
 ];
 
