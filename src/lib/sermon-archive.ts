@@ -8510,6 +8510,139 @@ export const sermonArchive: ArchivedSermon[] = [
       "New Jerusalem",
       "Bible Prophecy"
     ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "slug": "for-his-bodys-sake-april-14-2024",
+    "videoId": "D3OfPEezOSQ",
+    "title": "For His Body's Sake",
+    "scripture": "Colossians 1:24–29",
+    "scriptureBook": "Colossians",
+    "date": "2024-04-14",
+    "duration": "PT51M49S",
+    "sermonStart": 1343,
+    "description": "Dr. Gary Jackson concludes Colossians 1 by describing the kind of pastor a church needs: one who serves sacrificially, proclaims God's Word and the mystery of Christ, teaches believers toward spiritual maturity, and labors in Christ's strength. He applies these responsibilities to the whole church as well.",
+    "points": [
+      {
+        "heading": "Willing to suffer for others",
+        "scripture": "Colossians 1:24",
+        "startSeconds": 1657,
+        "explanation": "Paul rejoices in serving Christ's body despite personal suffering. Pastoral service requires putting the needs of others ahead of personal comfort."
+      },
+      {
+        "heading": "Called by God to proclaim His Word",
+        "scripture": "Colossians 1:25; 2 Timothy 4:2",
+        "startSeconds": 1978,
+        "explanation": "The pastor receives a stewardship from God to preach the whole counsel of Scripture faithfully."
+      },
+      {
+        "heading": "Share the mystery of God",
+        "scripture": "Colossians 1:26–27",
+        "startSeconds": 2179,
+        "explanation": "The heart of the message is Christ in the believer, the hope of glory, and the gospel must be shared with others."
+      },
+      {
+        "heading": "Preach, warn and teach every person",
+        "scripture": "Colossians 1:28",
+        "startSeconds": 2517,
+        "explanation": "Preaching, warning and teaching aim at spiritual maturity in Christ rather than merely gaining information."
+      },
+      {
+        "heading": "Labor and strive depending on Christ's power",
+        "scripture": "Colossians 1:29",
+        "startSeconds": 2653,
+        "explanation": "Paul serves in the strength Christ supplies; the pastor and church members alike should labor together in dependence on Him."
+      }
+    ],
+    "topics": [
+      "Church",
+      "Pastoral Ministry",
+      "Service",
+      "Christian Maturity"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "slug": "the-believer-is-buried-with-christ-by-baptism-april-14-2024",
+    "videoId": "ZK1SiDB0mFE",
+    "title": "The Believer Is Buried With Christ by Baptism",
+    "scripture": "Romans 6:4–5",
+    "scriptureBook": "Romans",
+    "date": "2024-04-14",
+    "sermonStart": 1792,
+    "description": "Continuing the Sunday morning Romans series, Dr. Gary Jackson explains believers' baptism as a symbol of salvation already received, a memorial of Christ's death and resurrection, a prophecy of the believer's resurrection, and a picture of walking in newness of life.",
+    "points": [
+      {
+        "heading": "Baptism is a symbol",
+        "scripture": "Romans 6:4; 1 Peter 3:21",
+        "startSeconds": 2201,
+        "explanation": "Water baptism outwardly pictures identification with Christ and is not the means of obtaining salvation."
+      },
+      {
+        "heading": "Baptism is a memorial",
+        "scripture": "Romans 6:4",
+        "startSeconds": 2768,
+        "explanation": "The act of immersion and rising from the water reminds the church of Jesus Christ's death, burial and resurrection."
+      },
+      {
+        "heading": "Baptism is a prophecy",
+        "scripture": "Romans 6:5; 1 Thessalonians 4:13–18",
+        "startSeconds": 2920,
+        "explanation": "The likeness of Christ's resurrection points forward to the promised bodily resurrection of those who have died in Him."
+      },
+      {
+        "heading": "Baptism is a picture",
+        "scripture": "Romans 6:4–5",
+        "startSeconds": 3211,
+        "explanation": "The raised believer pictures the change Christ brings and the call to walk in newness of life."
+      }
+    ],
+    "topics": [
+      "Baptism",
+      "Salvation",
+      "Resurrection",
+      "Christian Living"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "slug": "the-new-heaven-and-the-new-earth-part-iii-april-10-2024",
+    "videoId": "kzuzmGVGgNw",
+    "title": "The New Heaven and the New Earth (Part III)",
+    "scripture": "Revelation 21:1",
+    "scriptureBook": "Revelation",
+    "date": "2024-04-10",
+    "sermonStart": 1451,
+    "description": "In the third part of his Wednesday evening study of the new heaven and the new earth, Dr. Gary Jackson considers its appearance in Revelation 21:1. John witnesses it in the vision, believers will witness it themselves, God's eternal creation is genuinely new, and the present sea will be no more.",
+    "points": [
+      {
+        "heading": "The appearance was witnessed",
+        "scripture": "Revelation 21:1; 20:11",
+        "startSeconds": 1643,
+        "explanation": "John saw the new creation in his God-given vision. The preacher also looks forward to believers witnessing and living in the new heaven and earth."
+      },
+      {
+        "heading": "The appearance will be new",
+        "scripture": "Revelation 21:1",
+        "startSeconds": 2315,
+        "explanation": "The new creation is not merely the next thing in chronological order; it will be different from the present heaven and earth."
+      },
+      {
+        "heading": "There will no longer be any sea",
+        "scripture": "Revelation 21:1",
+        "startSeconds": 2691,
+        "explanation": "John's description of a world without the sea distinguishes the new creation from the world we know now."
+      }
+    ],
+    "topics": [
+      "Heaven",
+      "Eternity",
+      "Bible Prophecy",
+      "Revelation"
+    ]
   }
 ];
 
