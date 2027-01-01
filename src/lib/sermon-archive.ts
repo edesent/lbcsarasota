@@ -9581,6 +9581,255 @@ export const sermonArchive: ArchivedSermon[] = [
     ],
     "speaker": "Dr. Gary Jackson",
     "speakerRole": "Founding Pastor"
+  },
+  {
+    "videoId": "w53WsqZTyNY",
+    "title": "Faithful Brethren",
+    "slug": "faithful-brethren-january-21-2024",
+    "date": "2024-01-21",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Colossians 1:2–8",
+    "scriptureBook": "Colossians",
+    "sermonStart": 1658,
+    "duration": "PT1H3M14S",
+    "description": "Dr. Gary Jackson follows his study of the couplets in Colossians 1 with four marks of faithful believers. He explains how hearing the gospel, believing in Christ, discipleship and spiritual fruit lead to a life of faithfulness.",
+    "points": [
+      {
+        "heading": "The faithful brethren heard the gospel",
+        "scripture": "Colossians 1:5–7",
+        "startSeconds": 1951,
+        "explanation": "The good news of Christ is the word of truth and the message of God's grace for the world."
+      },
+      {
+        "heading": "The faithful brethren believed in Jesus Christ",
+        "scripture": "Colossians 1:4",
+        "startSeconds": 2631,
+        "explanation": "The gospel calls for personal faith in Jesus Christ, not merely hearing its message."
+      },
+      {
+        "heading": "The faithful brethren were discipled",
+        "scripture": "Colossians 1:7",
+        "startSeconds": 2815,
+        "explanation": "Epaphras is presented as a faithful minister who taught the believers, illustrating the importance of discipleship."
+      },
+      {
+        "heading": "The faithful brethren became fruitful",
+        "scripture": "Colossians 1:6–8",
+        "startSeconds": 3113,
+        "explanation": "As the gospel bears fruit in a believer's life, love and faithfulness become visible. Jackson challenges the church to bear spiritual fruit."
+      }
+    ],
+    "topics": [
+      "Faithfulness",
+      "Gospel",
+      "Discipleship",
+      "Christian living"
+    ]
+  },
+  {
+    "videoId": "xIZBmVQr_U4",
+    "title": "Those Who Are Saved by Faith Are Blessed",
+    "slug": "those-who-are-saved-by-faith-are-blessed-january-21-2024",
+    "date": "2024-01-21",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 4:6–8",
+    "scriptureBook": "Romans",
+    "sermonStart": 2161,
+    "duration": "PT1H11M15S",
+    "description": "In his Rubies from Romans series, Dr. Gary Jackson explains the blessedness Paul describes through David's testimony: sins forgiven without works, sins covered, and sin not imputed against the believer.",
+    "points": [
+      {
+        "heading": "Their sins are forgiven without works",
+        "scripture": "Romans 4:6–7",
+        "startSeconds": 2601,
+        "explanation": "God credits righteousness to the believer through faith rather than human effort."
+      },
+      {
+        "heading": "Their sins are covered",
+        "scripture": "Romans 4:7",
+        "startSeconds": 2937,
+        "explanation": "David's testimony illustrates the forgiveness given by God, which Jackson connects to trusting in Christ."
+      },
+      {
+        "heading": "Their sins are not imputed against them",
+        "scripture": "Romans 4:8",
+        "startSeconds": 3503,
+        "explanation": "The believer's sin is not credited against his account; Jackson relates justification to God's gift of righteousness."
+      }
+    ],
+    "topics": [
+      "Salvation",
+      "Faith",
+      "Forgiveness",
+      "Justification",
+      "Romans"
+    ]
+  },
+  {
+    "videoId": "-NyCYXdYqkU",
+    "title": "The Kindness of the King",
+    "slug": "the-kindness-of-the-king-january-21-2024",
+    "date": "2024-01-21",
+    "speaker": "Josh McGee",
+    "speakerRole": "Guest Speaker",
+    "scripture": "2 Samuel 9–10",
+    "scriptureBook": "2 Samuel",
+    "sermonStart": 364,
+    "duration": "PT34M21S",
+    "description": "Guest speaker Josh McGee contrasts Mephibosheth's acceptance of David's kindness with Hanun's rejection of it. He connects the narratives to the extravagant grace of Christ and challenges believers to express that kindness toward other people. The descriptive archive title reflects the message; the original replay is titled Josh Mcgee.",
+    "points": [
+      {
+        "heading": "Kindness received and extended",
+        "scripture": "2 Samuel 9:1–13",
+        "startSeconds": 660,
+        "explanation": "David remembered his covenant with Jonathan and welcomed Mephibosheth to his table, illustrating undeserved kindness."
+      },
+      {
+        "heading": "The kindness of God toward sinners",
+        "scripture": "Romans 5:8; Titus 3:4–5",
+        "startSeconds": 1159,
+        "explanation": "McGee relates David's kindness to the grace of Christ and asks believers whether their kindness reflects what they have received."
+      },
+      {
+        "heading": "The kindness of the king can be rejected",
+        "scripture": "2 Samuel 10:1–6; Revelation 3:20",
+        "startSeconds": 1336,
+        "explanation": "Hanun rejected David's goodwill, in contrast with Mephibosheth. McGee urges hearers to respond humbly to God's grace and show kindness to others."
+      }
+    ],
+    "topics": [
+      "Kindness",
+      "Grace",
+      "Salvation",
+      "Relationships"
+    ]
+  },
+  {
+    "videoId": "1mPN2IqsPY4",
+    "title": "The Second Advent Is Christ Coming to Rule (Part III)",
+    "slug": "the-second-advent-is-christ-coming-to-rule-part-3-january-17-2024",
+    "date": "2024-01-17",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Revelation 19:14–16",
+    "scriptureBook": "Revelation",
+    "sermonStart": 1796,
+    "duration": "PT1H8M",
+    "description": "Continuing his Revelation series, Dr. Gary Jackson teaches about Christ's second advent and future reign, tracing four expressions of His rule through Revelation 19:14–16 and urging hearers to trust Him as Lord.",
+    "points": [
+      {
+        "heading": "Christ will rule with His saints",
+        "scripture": "Revelation 19:14; 20:6",
+        "startSeconds": 2118,
+        "explanation": "Jackson identifies the armies following Christ and discusses the saints' participation in His future reign."
+      },
+      {
+        "heading": "Christ will rule with a sword",
+        "scripture": "Revelation 19:15",
+        "startSeconds": 2501,
+        "explanation": "The sword proceeding from Christ's mouth portrays His authority to judge the nations."
+      },
+      {
+        "heading": "Christ will rule with a rod of iron",
+        "scripture": "Revelation 19:15",
+        "startSeconds": 3012,
+        "explanation": "The rod of iron signifies firm authority and judgment at the outset of the reign."
+      },
+      {
+        "heading": "Christ will rule sovereignly",
+        "scripture": "Revelation 19:16",
+        "startSeconds": 3454,
+        "explanation": "The name King of kings and Lord of lords expresses the supreme authority of Jesus Christ."
+      }
+    ],
+    "topics": [
+      "Second Coming",
+      "Revelation",
+      "Prophecy",
+      "Kingdom of Christ"
+    ]
+  },
+  {
+    "videoId": "_XEX580hZYI",
+    "title": "Life's Couplets",
+    "slug": "lifes-couplets-january-14-2024",
+    "date": "2024-01-14",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Colossians 1:2",
+    "scriptureBook": "Colossians",
+    "sermonStart": 1766,
+    "duration": "PT54M48S",
+    "description": "Dr. Gary Jackson identifies three pairs of spiritual truths in Paul's greeting to the Colossians: saints and faithful brethren, in Christ and at Colossae, grace and peace. He applies each pair to spiritual maturity and a successful Christian life.",
+    "points": [
+      {
+        "heading": "Two levels of spiritual maturity",
+        "scripture": "Colossians 1:2",
+        "startSeconds": 1901,
+        "explanation": "Jackson distinguishes being a saint through salvation from living faithfully as a disciple and urges believers to grow."
+      },
+      {
+        "heading": "Two dimensions of being",
+        "scripture": "Colossians 1:2",
+        "startSeconds": 2267,
+        "explanation": "The believer's position in Christ and earthly setting at Colossae illustrate heavenly identity alongside present responsibilities."
+      },
+      {
+        "heading": "Two basic spiritual needs: grace and peace",
+        "scripture": "Colossians 1:2",
+        "startSeconds": 2611,
+        "explanation": "God's grace and peace are essential to spiritual success in the midst of life's pressures."
+      }
+    ],
+    "topics": [
+      "Christian living",
+      "Spiritual maturity",
+      "Grace",
+      "Peace",
+      "Colossians"
+    ]
+  },
+  {
+    "videoId": "NvaOQMYrFLM",
+    "title": "Salvation Is by Faith Not Works",
+    "slug": "salvation-is-by-faith-not-works-january-14-2024",
+    "date": "2024-01-14",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 4:1–5",
+    "scriptureBook": "Romans",
+    "sermonStart": 2664,
+    "duration": "PT1H21M27S",
+    "description": "Continuing his study of Romans, Dr. Gary Jackson teaches that salvation is by faith rather than works, using Abraham's example, the exposition of Scripture and the exclusive contrast between grace and debt.",
+    "points": [
+      {
+        "heading": "Taught by example",
+        "scripture": "Romans 4:1–3",
+        "startSeconds": 3014,
+        "explanation": "Abraham is presented as an example of justification by faith, not grounds for boasting in human works."
+      },
+      {
+        "heading": "Taught by exposition",
+        "scripture": "Romans 4:3; Genesis 15:6",
+        "startSeconds": 3474,
+        "explanation": "Paul's quotation of Scripture establishes that Abraham believed God and was counted righteous."
+      },
+      {
+        "heading": "Taught exclusively",
+        "scripture": "Romans 4:4–5",
+        "startSeconds": 3907,
+        "explanation": "The contrast between wages owed as debt and righteousness credited through faith excludes works as a means of salvation."
+      }
+    ],
+    "topics": [
+      "Salvation",
+      "Faith",
+      "Grace",
+      "Justification",
+      "Romans"
+    ]
   }
 ];
 
