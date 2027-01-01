@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 288 detailed candidates tracked; 236 archived, 47 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 599 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 289 detailed candidates tracked; 237 archived, 47 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 598 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -4253,6 +4253,25 @@
         3014,
         3474,
         3907
+      ]
+    },
+    {
+      "videoId": "iweaqR6rW2I",
+      "titleClue": "The Second Advent is Christ Coming To Earth (Part II)",
+      "source": "Official public @LBCSarasota replay and English auto-generated transcript verified",
+      "verifiedStreamedDate": "2024-01-10",
+      "dateEvidence": "Expanded replay: Streamed live on January 10, 2024",
+      "captionStatus": "Verified actual preached scripture, recurring series and outline timestamps; adjacent January 17 Part III self-identifies Dr. Gary Jackson.",
+      "archiveSlug": "the-second-advent-is-christ-coming-to-earth-part-2-january-10-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Revelation 19:12–13",
+      "sermonStartSeconds": 1605,
+      "pointStartSeconds": [
+        1846,
+        2268,
+        2517,
+        2803
       ]
     }
   ],
