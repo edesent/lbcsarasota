@@ -8770,6 +8770,127 @@ export const sermonArchive: ArchivedSermon[] = [
       "Bible Prophecy",
       "Revelation"
     ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "5NzDbQ4OTS0",
+    "slug": "the-power-of-the-resurrection-march-31-2024",
+    "title": "The Power of the Resurrection",
+    "scripture": "Philippians 3:10; Mark 15:33–16:11",
+    "scriptureBook": "Philippians",
+    "date": "2024-03-31",
+    "duration": "PT1H21M32S",
+    "sermonStart": 2554,
+    "description": "In this Easter Sunday message, Dr. Gary Jackson begins with Paul's desire to know Christ and the power of His resurrection. He follows Mark's account of Christ's death, burial and resurrection, emphasizing the real historical events and the transforming power of Christ for believers today.",
+    "points": [
+      {
+        "heading": "Resurrection power in Christ's death",
+        "scripture": "Mark 15:33–39",
+        "startSeconds": 3088,
+        "explanation": "The preacher emphasizes that Christ truly died, that the witnesses testify to His death, and that the cross accomplishes what sinners could not accomplish for themselves."
+      },
+      {
+        "heading": "Resurrection power in Christ's burial",
+        "scripture": "Mark 15:43–47",
+        "startSeconds": 3510,
+        "explanation": "Joseph of Arimathea received and buried Christ's body; the burial is part of the actual gospel events."
+      },
+      {
+        "heading": "Resurrection power in Christ's resurrection",
+        "scripture": "Mark 16:1–11; Philippians 3:10",
+        "startSeconds": 3904,
+        "explanation": "The empty tomb and the message that Jesus rose show His victory over death. Jackson calls listeners to trust Christ and experience His transforming power."
+      }
+    ],
+    "topics": [
+      "Easter",
+      "Resurrection",
+      "Salvation",
+      "Gospel"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "QI67b0BfUK8",
+    "slug": "the-new-heaven-and-the-new-earth-part-i-march-27-2024",
+    "title": "The New Heaven and the New Earth (Part I)",
+    "scripture": "Revelation 21:1",
+    "scriptureBook": "Revelation",
+    "date": "2024-03-27",
+    "sermonStart": 1337,
+    "description": "Dr. Gary Jackson introduces the importance of the new heaven and the new earth in Revelation 21:1. He encourages believers to focus on heaven, recognize its vital importance to their eternal destiny, and allow the hope of heaven to influence daily conduct and witness.",
+    "points": [
+      {
+        "heading": "Heaven is to be our focus",
+        "scripture": "Philippians 3:20; James 4:4",
+        "startSeconds": 1626,
+        "explanation": "Believers belong to heaven and are called to direct their affections and priorities toward eternal rather than merely worldly things."
+      },
+      {
+        "heading": "Heaven is vital",
+        "scripture": "John 14:1–3; Hebrews 12:23; Philippians 4:3",
+        "startSeconds": 2128,
+        "explanation": "The believer's eternal home, heavenly Father, Savior and fellow believers are bound up with the promise of heaven."
+      },
+      {
+        "heading": "Heaven is a powerful influence",
+        "scripture": "1 John 3:3; 2 Peter 3:14",
+        "startSeconds": 2811,
+        "explanation": "A longing for heaven encourages purity and faithfulness and shapes the believer's witness to the people around them."
+      }
+    ],
+    "topics": [
+      "Heaven",
+      "Eternity",
+      "Christian Living",
+      "Bible Prophecy"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "ip9XSBQLjhg",
+    "slug": "christ-is-the-head-of-the-church-march-24-2024",
+    "title": "Christ Is the Head of the Church",
+    "scripture": "Colossians 1:18–19",
+    "scriptureBook": "Colossians",
+    "date": "2024-03-24",
+    "sermonStart": 1536,
+    "description": "Dr. Gary Jackson examines Colossians 1:18–19 and four reasons Jesus Christ is the head of His church: He is its beginning, the firstborn from the dead, preeminent in all things, and the fullness of God. He calls believers to give Christ His rightful place in church and personal life.",
+    "points": [
+      {
+        "heading": "Christ is the beginning of the church",
+        "scripture": "Colossians 1:18; Matthew 16:18",
+        "startSeconds": 1782,
+        "explanation": "Jesus is the originator and foundation of His church. Human leaders serve under Christ's authority."
+      },
+      {
+        "heading": "Christ is the firstborn from the dead",
+        "scripture": "Colossians 1:18",
+        "startSeconds": 2047,
+        "explanation": "Christ's resurrection establishes His victory and His place as the firstborn from the dead."
+      },
+      {
+        "heading": "Christ is preeminent",
+        "scripture": "Colossians 1:18",
+        "startSeconds": 2339,
+        "explanation": "Christ deserves first place in the church and in every area of the believer's life."
+      },
+      {
+        "heading": "Christ is the fullness of God",
+        "scripture": "Colossians 1:19",
+        "startSeconds": 2717,
+        "explanation": "The Father's fullness dwells in Christ permanently; Christ's deity is the foundation for His rightful authority."
+      }
+    ],
+    "topics": [
+      "Jesus Christ",
+      "Church",
+      "Resurrection",
+      "Christology"
+    ]
   }
 ];
 
