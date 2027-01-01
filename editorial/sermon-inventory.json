@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 239 detailed candidates tracked; 194 archived, 41 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, 648 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 242 detailed candidates tracked; 197 archived, 41 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, 645 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -3429,6 +3429,63 @@
       "verifiedStreamedDate": "2024-05-08",
       "dateEvidence": "Expanded YouTube replay, Streamed live on May 8, 2024",
       "captionStatus": "excluded memorial; English captions confirm memorial service, personal eulogy and faith reflections interwoven throughout, no distinct general sermon separated without personal details. No public archive republication or metadata change."
+    },
+    {
+      "videoId": "McNjVfbFB5w",
+      "titleClue": "When Growth Stops, Decay Begins",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-05-05",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on May 5, 2024",
+      "captionStatus": "verified actual English caption transcript; English transcript confirms exact six pictures and Colossians passage. Pastor identifies himself as preaching the Colossians series; speaker attribution corroborated by same series and previously verified May 19 recording tPRxwrI-lA0.",
+      "archiveSlug": "when-growth-stops-decay-begins-may-5-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Colossians 2:4–7",
+      "sermonStartSeconds": 2168,
+      "pointStartSeconds": [
+        2963,
+        3208,
+        3365,
+        3591,
+        3673,
+        3839
+      ]
+    },
+    {
+      "videoId": "X4vOK7yqM74",
+      "titleClue": "The Believer Can Have Victory Over Sin",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-05-05",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on May 5, 2024",
+      "captionStatus": "verified actual English caption transcript; English transcript confirms Romans 6:11 and exact three steps. Speaker identifies himself as pastor teaching the Sunday morning Romans series; attribution corroborated by previously verified June 2 and June 9 recordings fAY9cgdn1DM and 1Xypd9ZVxI.",
+      "archiveSlug": "the-believer-can-have-victory-over-sin-may-5-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Romans 6:11",
+      "sermonStartSeconds": 2389,
+      "pointStartSeconds": [
+        2918,
+        3581,
+        3922
+      ]
+    },
+    {
+      "videoId": "3-LADbULuog",
+      "titleClue": "The New Heaven and the New Earth (Part VI)",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-05-01",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on May 1, 2024",
+      "captionStatus": "verified actual English caption transcript; English transcript confirms exact three points, Revelation 21:4–6, preacher identifies himself as founder of 46 years and as Brother Jackson at 50:45–51:50.",
+      "archiveSlug": "the-new-heaven-and-the-new-earth-part-vi-may-1-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Revelation 21:4–6",
+      "sermonStartSeconds": 1701,
+      "pointStartSeconds": [
+        1882,
+        2697,
+        3151
+      ]
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
