@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 237 detailed candidates tracked; 193 archived, 41 caption export/incomplete-source gaps, two speaker attribution gaps, one memorial excluded, 650 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 239 detailed candidates tracked; 194 archived, 41 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, 648 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -3409,6 +3409,26 @@
       "verifiedStreamedDate": "2024-05-08",
       "dateEvidence": "Expanded YouTube replay, Streamed live on May 8, 2024",
       "captionStatus": "caption export timeout; no page or metadata draft without verified actual speaker, scripture and outline"
+    },
+    {
+      "videoId": "ru5no3wT1RI",
+      "titleClue": "A Special Salute Should Be Given To Mothers",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-05-12",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on May 12, 2024",
+      "captionStatus": "verified actual English caption transcript; speaker identifies as Pastor Jackson at 1:16:41 and 1:17:13; exact stated three points and scripture verified",
+      "archiveSlug": "a-special-salute-should-be-given-to-mothers-may-12-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Romans 16:13"
+    },
+    {
+      "videoId": "Gl0JmKTBSGY",
+      "titleClue": "Memorial service",
+      "source": "Official public @LBCSarasota Live tab roster; exact owner confirmed on replay.",
+      "verifiedStreamedDate": "2024-05-08",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on May 8, 2024",
+      "captionStatus": "excluded memorial; English captions confirm memorial service, personal eulogy and faith reflections interwoven throughout, no distinct general sermon separated without personal details. No public archive republication or metadata change."
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
