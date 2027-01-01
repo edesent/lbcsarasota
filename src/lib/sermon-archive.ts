@@ -9876,6 +9876,53 @@ export const sermonArchive: ArchivedSermon[] = [
       "Judgment",
       "Salvation"
     ]
+  },
+  {
+    "slug": "an-introduction-to-success-january-7-2024",
+    "videoId": "Yiow3IrMs4E",
+    "title": "An Introduction to Success",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Colossians 1:1",
+    "scriptureBook": "Colossians",
+    "date": "2024-01-07",
+    "videoPublishedDate": "2024-01-07",
+    "duration": "PT1H33M33S",
+    "sermonStart": 2195,
+    "description": "In the introduction to Colossians, Dr. Gary Jackson identifies four qualities of spiritual success in Paul's greeting: his authority as a sent one, his role as Christ's ambassador, his appointment by God's will, and his humility toward fellow believers. Drawing on his own call to ministry, Jackson encourages Christians to submit to God's will and represent Christ faithfully rather than seek personal recognition.",
+    "points": [
+      {
+        "heading": "Paul was authoritative",
+        "scripture": "Colossians 1:1",
+        "startSeconds": 2421,
+        "explanation": "Paul identifies himself as an apostle, a sent one. Believers should ground their witness in God's authority and know His Word."
+      },
+      {
+        "heading": "Paul was an ambassador",
+        "scripture": "Colossians 1:1; 2 Corinthians 5:17–20",
+        "startSeconds": 2776,
+        "explanation": "Spiritual success means representing Jesus Christ rather than promoting ourselves."
+      },
+      {
+        "heading": "Paul was appointed",
+        "scripture": "Colossians 1:1; John 15:16; 1 Thessalonians 5:24",
+        "startSeconds": 3006,
+        "explanation": "Paul's appointment was by God's will. Jackson illustrates how yielding to God's leading shapes a life of service."
+      },
+      {
+        "heading": "Paul was abased",
+        "scripture": "Colossians 1:1–2; Philippians 4:12",
+        "startSeconds": 4076,
+        "explanation": "Paul calls Timothy his brother, modeling humility rather than treating others as inferior."
+      }
+    ],
+    "topics": [
+      "Colossians",
+      "Christian Growth",
+      "God's Will",
+      "Humility",
+      "Witness"
+    ]
   }
 ];
 
