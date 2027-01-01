@@ -8262,6 +8262,125 @@ export const sermonArchive: ArchivedSermon[] = [
       "Redemption",
       "Bible Prophecy"
     ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "slug": "the-church-thats-strong-april-28-2024",
+    "videoId": "ys-7NgVPaL0",
+    "title": "The Church That's Strong",
+    "scripture": "Colossians 2:2–3",
+    "scriptureBook": "Colossians",
+    "date": "2024-04-28",
+    "duration": "PT1H9M37S",
+    "sermonStart": 2042,
+    "description": "Dr. Gary Jackson explains Paul's prayer for a spiritually strong church from Colossians 2:2–3. He urges believers to be strengthened by the Holy Spirit, united in love and established in their knowledge of Christ so they can withstand false teaching.",
+    "points": [
+      {
+        "heading": "That their hearts might be comforted",
+        "scripture": "Colossians 2:2",
+        "startSeconds": 2477,
+        "explanation": "Paul prays for inward strengthening and courage, not merely consolation. Believers need God's power to withstand opposition."
+      },
+      {
+        "heading": "That they might be knit together in love",
+        "scripture": "Colossians 2:2; Ephesians 4:16",
+        "startSeconds": 2951,
+        "explanation": "A strong congregation is united in Christian love, with its members working together harmoniously."
+      },
+      {
+        "heading": "That they might have full assurance of understanding",
+        "scripture": "Colossians 2:2–3; Colossians 1:26–27",
+        "startSeconds": 3245,
+        "explanation": "Spiritual maturity grows through knowledge of Christ, in whom all treasures of wisdom and knowledge are found."
+      }
+    ],
+    "topics": [
+      "Church",
+      "Unity",
+      "Christian Growth",
+      "Discernment",
+      "Faith"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "slug": "the-believer-is-dead-with-christ-april-28-2024",
+    "videoId": "XpSqNlVWQXI",
+    "title": "The Believer is Dead with Christ",
+    "scripture": "Romans 6:8–10",
+    "scriptureBook": "Romans",
+    "date": "2024-04-28",
+    "duration": "PT1H14M47S",
+    "sermonStart": 2605,
+    "description": "From Romans 6:8–10, Dr. Gary Jackson explains three positive consequences of the believer's identification with Christ in His death and resurrection: eternal life, victory over sin and the ability to live unto God despite life's pressures.",
+    "points": [
+      {
+        "heading": "The believer has eternal life",
+        "scripture": "Romans 6:8–9; 2 Timothy 1:10",
+        "startSeconds": 2951,
+        "explanation": "Because Christ rose from the dead and death has no more dominion over Him, believers have the promise of living with Him eternally."
+      },
+      {
+        "heading": "The believer has victory over sin",
+        "scripture": "Romans 6:10; 2 Corinthians 5:21",
+        "startSeconds": 3290,
+        "explanation": "Christ's once-for-all sacrifice delivers believers from sin's penalty and gives them power to overcome sin."
+      },
+      {
+        "heading": "The believer can live unto God",
+        "scripture": "Romans 6:10",
+        "startSeconds": 3608,
+        "explanation": "Through their relationship with Christ, believers can live faithfully unto God rather than yielding to the world's pressures."
+      }
+    ],
+    "topics": [
+      "Eternal Life",
+      "Salvation",
+      "Victory Over Sin",
+      "Christian Living"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "slug": "the-new-heaven-and-the-new-earth-part-v-april-24-2024",
+    "videoId": "Y4g9vKzIFG0",
+    "title": "The New Heaven and the New Earth (Part V)",
+    "scripture": "Revelation 21:3",
+    "scriptureBook": "Revelation",
+    "date": "2024-04-24",
+    "duration": "PT1H4M2S",
+    "sermonStart": 1448,
+    "description": "Dr. Gary Jackson explores the presence of God in the new heaven and the new earth from Revelation 21:3. He considers the announcement of God's presence, the wonder of dwelling personally with Him, and the reality of perfect fellowship, worship and service in eternity.",
+    "points": [
+      {
+        "heading": "The announcement of the presence of God",
+        "scripture": "Revelation 21:3",
+        "startSeconds": 1676,
+        "explanation": "A great voice announces that God Himself will dwell with His people, emphasizing this extraordinary promise."
+      },
+      {
+        "heading": "The awesomeness of the presence of God",
+        "scripture": "Revelation 21:3; Hebrews 10:19",
+        "startSeconds": 2460,
+        "explanation": "God will dwell personally with His people, with nothing separating them from Him."
+      },
+      {
+        "heading": "The actuality of the presence of God",
+        "scripture": "1 John 1:3; 1 John 3:2; Revelation 4:10; Revelation 22:3",
+        "startSeconds": 2727,
+        "explanation": "Believers will enjoy complete fellowship, see God, worship Him and serve Him in His presence."
+      }
+    ],
+    "topics": [
+      "Heaven",
+      "Eternity",
+      "Fellowship",
+      "Worship",
+      "Bible Prophecy"
+    ]
   }
 ];
 
