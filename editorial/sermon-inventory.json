@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 276 detailed candidates tracked; 226 archived, 45 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 611 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 282 detailed candidates tracked; 230 archived, 47 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 605 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -4055,6 +4055,94 @@
       "source": "Official public @LBCSarasota replay verified",
       "verifiedStreamedDate": "2024-02-18",
       "dateEvidence": "Expanded YouTube replay, Streamed live on February 18, 2024",
+      "captionStatus": "Caption export timed out; actual message speaker, scripture and timestamps cannot be verified from this source. No archive entry or Studio metadata draft until verified via a distinct authorized source."
+    },
+    {
+      "videoId": "Zk8Xc5SXunc",
+      "titleClue": "The Benefits of Salvation",
+      "source": "Official public @LBCSarasota replay and English auto-generated transcript verified",
+      "verifiedStreamedDate": "2024-02-11",
+      "dateEvidence": "Expanded replay: Streamed live on February 11, 2024",
+      "captionStatus": "Verified actual preached scripture, outline and timestamps. Speaker confirmed by connected recurring Romans/Colossians/Revelation series and prior corroborated Founding Pastor identity; same speaker describes his regular teaching series.",
+      "archiveSlug": "the-benefits-of-salvation-part-i-february-11-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Romans 5:1–2",
+      "sermonStartSeconds": 2294,
+      "pointStartSeconds": [
+        2763,
+        3455,
+        3844
+      ]
+    },
+    {
+      "videoId": "K87ipTAoIrs",
+      "titleClue": "The Saints Of God Will Reign",
+      "source": "Official public @LBCSarasota replay and English auto-generated transcript verified",
+      "verifiedStreamedDate": "2024-02-07",
+      "dateEvidence": "Expanded replay: Streamed live on February 7, 2024",
+      "captionStatus": "Verified actual preached scripture, outline and timestamps. Speaker confirmed by connected recurring Romans/Colossians/Revelation series and prior corroborated Founding Pastor identity; same speaker describes his regular teaching series.",
+      "archiveSlug": "the-saints-of-god-will-reign-february-7-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Revelation 20:4–6",
+      "sermonStartSeconds": 1807,
+      "pointStartSeconds": [
+        2106,
+        2669,
+        3031
+      ]
+    },
+    {
+      "videoId": "9DhiPXxqYBI",
+      "titleClue": "Praying For Success For The New Year",
+      "source": "Official public @LBCSarasota replay and English auto-generated transcript verified",
+      "verifiedStreamedDate": "2024-02-04",
+      "dateEvidence": "Expanded replay: Streamed live on February 4, 2024",
+      "captionStatus": "Verified actual preached scripture, outline and timestamps. Speaker confirmed by connected recurring Romans/Colossians/Revelation series and prior corroborated Founding Pastor identity; same speaker describes his regular teaching series.",
+      "archiveSlug": "praying-for-success-for-the-new-year-february-4-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Colossians 1:9–11",
+      "sermonStartSeconds": 1705,
+      "pointStartSeconds": [
+        2205,
+        2448,
+        2758
+      ]
+    },
+    {
+      "videoId": "lMixc7sSPk0",
+      "titleClue": "Abraham's Faith",
+      "source": "Official public @LBCSarasota replay and English auto-generated transcript verified",
+      "verifiedStreamedDate": "2024-02-04",
+      "dateEvidence": "Expanded replay: Streamed live on February 4, 2024",
+      "captionStatus": "Verified actual preached scripture, outline and timestamps. Speaker confirmed by connected recurring Romans/Colossians/Revelation series and prior corroborated Founding Pastor identity; the speaker self-references Gary Jackson at 59:35.",
+      "archiveSlug": "abrahams-faith-february-4-2024",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Romans 4:18–25",
+      "sermonStartSeconds": 2325,
+      "pointStartSeconds": [
+        3079,
+        3762,
+        4471
+      ]
+    },
+    {
+      "videoId": "xK6PKw5J-rQ",
+      "titleClue": "The Day Of The Devil's Removal",
+      "source": "Official public @LBCSarasota replay verified",
+      "verifiedStreamedDate": "2024-01-31",
+      "dateEvidence": "Expanded replay: Streamed live on January 31, 2024",
+      "captionStatus": "Caption export timed out; actual message speaker, scripture and timestamps cannot be verified from this source. No archive entry or Studio metadata draft until verified via a distinct authorized source."
+    },
+    {
+      "videoId": "AWTxJfqazlI",
+      "titleClue": "Finding The Will Of God",
+      "source": "Official public @LBCSarasota replay verified",
+      "verifiedStreamedDate": "2024-01-28",
+      "dateEvidence": "Expanded replay: Streamed live on January 28, 2024",
       "captionStatus": "Caption export timed out; actual message speaker, scripture and timestamps cannot be verified from this source. No archive entry or Studio metadata draft until verified via a distinct authorized source."
     }
   ],
