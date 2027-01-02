@@ -10509,6 +10509,52 @@ export const sermonArchive: ArchivedSermon[] = [
         "explanation": "Jesus is God’s unspeakable gift, through whom believers receive eternal life by grace through faith."
       }
     ]
+  },
+  {
+    "videoId": "R6Nfjpf-34M",
+    "slug": "the-fall-of-babylon-part-iii-november-15-2023",
+    "title": "The Fall of Babylon (Part III)",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2023-11-15",
+    "videoPublishedDate": "2023-11-15",
+    "scripture": "Revelation 18:9–20",
+    "scriptureBook": "Revelation",
+    "sermonStart": 1667,
+    "description": "In the third installment of his Revelation study on the fall of Babylon, Dr. Gary Jackson examines the reactions of earthly leaders, merchants, shipmasters and those in heaven to God’s judgment. He contrasts sorrow over worldly loss with heavenly rejoicing at God’s justice, urging listeners to be ready for Christ’s return.",
+    "topics": [
+      "Revelation",
+      "Prophecy",
+      "Judgment",
+      "Second Coming",
+      "Christian Living"
+    ],
+    "points": [
+      {
+        "heading": "The reaction of the leaders",
+        "scripture": "Revelation 18:9–10",
+        "startSeconds": 2099,
+        "explanation": "The kings mourn as Babylon falls suddenly; the pastor emphasizes the need to be ready for Christ’s return."
+      },
+      {
+        "heading": "The reaction of the businessmen",
+        "scripture": "Revelation 18:11–17",
+        "startSeconds": 2570,
+        "explanation": "The merchants mourn the loss of their trade, illustrating how quickly material wealth can pass away."
+      },
+      {
+        "heading": "The reaction of the shipmasters",
+        "scripture": "Revelation 18:17–19",
+        "startSeconds": 3116,
+        "explanation": "Those who profited from maritime trade lament the destruction of the city and their lost prosperity."
+      },
+      {
+        "heading": "The reaction of those in heaven",
+        "scripture": "Revelation 18:20; Revelation 6:9–11",
+        "startSeconds": 3224,
+        "explanation": "Heaven rejoices at God’s justice and the vindication of the martyrs, contrasting with the lament of those who depended on Babylon."
+      }
+    ]
   }
 ];
 
