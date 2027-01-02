@@ -10133,6 +10133,93 @@ export const sermonArchive: ArchivedSermon[] = [
         "explanation": "The marriage supper of the Lamb and John's encounter with the angel point to the joy of being with Christ; only the Lord is worthy of worship. The pastor urges believers to cultivate praise in the present."
       }
     ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2023-12-17",
+    "videoPublishedDate": "2023-12-17",
+    "videoId": "72B8AltdE7A",
+    "slug": "the-death-of-the-christ-of-christmas-december-17-2023",
+    "title": "The Death of the Christ of Christmas",
+    "scripture": "Mark 10:45",
+    "scriptureBook": "Mark",
+    "sermonStart": 1430,
+    "description": "In this evening message from Mark 10:45, Dr. Gary Jackson explains why Christ came to earth to give His life as a ransom for many. The sermon connects the incarnation with the death, burial and resurrection of Jesus, the necessity of His sacrifice for salvation, and heaven’s interest in the work of Christ.",
+    "topics": [
+      "Christmas",
+      "Incarnation",
+      "Gospel",
+      "Salvation",
+      "Cross of Christ"
+    ],
+    "points": [
+      {
+        "heading": "The chief purpose of the incarnation",
+        "scripture": "Mark 10:45; Hebrews 2:9, 14; 1 John 3:5",
+        "startSeconds": 1663,
+        "explanation": "Jesus did not come primarily to be an example; His purpose in taking on flesh was to die for our sins."
+      },
+      {
+        "heading": "The fundamental theme of the Gospel",
+        "scripture": "1 Corinthians 15:1–4",
+        "startSeconds": 2072,
+        "explanation": "The good news is that Jesus died for our sins, was buried and rose again, paying the penalty for sin and giving eternal life."
+      },
+      {
+        "heading": "Essential to our salvation",
+        "scripture": "John 3:14–15; Romans 3:25–26",
+        "startSeconds": 2274,
+        "explanation": "Without Christ’s sacrifice on the cross there would be no pardon for sin; salvation depends on His completed work."
+      },
+      {
+        "heading": "Of supreme interest in heaven",
+        "scripture": "Luke 9:30–31",
+        "startSeconds": 2556,
+        "explanation": "Moses and Elijah spoke with Jesus about the death He would accomplish in Jerusalem, demonstrating the significance of His sacrifice."
+      }
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2023-12-17",
+    "videoPublishedDate": "2023-12-17",
+    "videoId": "vUADgpGcbgo",
+    "slug": "god-brings-joy-december-17-2023",
+    "title": "Lessons From the Christmas Story (Part III): God Brings Joy",
+    "scripture": "Luke 1:39–56",
+    "scriptureBook": "Luke",
+    "sermonStart": 2115,
+    "description": "In this Christmas series message, Dr. Gary Jackson explores the joy of Elizabeth, the unborn John the Baptist and Mary in Luke 1. He explains how joy comes through the Holy Spirit, faith in Christ and praise for God’s mercy, power, provision and faithfulness, rather than depending on outward circumstances.",
+    "topics": [
+      "Christmas",
+      "Joy",
+      "Holy Spirit",
+      "Mary",
+      "John the Baptist",
+      "Luke"
+    ],
+    "points": [
+      {
+        "heading": "The joy of Elizabeth",
+        "scripture": "Luke 1:39–45; Galatians 5:22",
+        "startSeconds": 2531,
+        "explanation": "Elizabeth was filled with the Holy Spirit and spoke blessings to Mary. The sermon emphasizes that lasting joy is a fruit of the Spirit."
+      },
+      {
+        "heading": "The joy of the unborn son John",
+        "scripture": "Luke 1:41, 44; Romans 8:12–15",
+        "startSeconds": 3013,
+        "explanation": "John leaped for joy at Mary’s greeting. The sermon distinguishes the Spirit’s indwelling from yielding to His control and connects John’s joy with Christ’s coming."
+      },
+      {
+        "heading": "The joy of Mary",
+        "scripture": "Luke 1:46–56; 1 Samuel 2:1–10",
+        "startSeconds": 3520,
+        "explanation": "Mary magnifies the Lord and rejoices in God her Savior. Her song praises His mercy, power and provision and His faithfulness to His promises."
+      }
+    ]
   }
 ];
 
