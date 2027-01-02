@@ -10555,6 +10555,106 @@ export const sermonArchive: ArchivedSermon[] = [
         "explanation": "Heaven rejoices at God’s justice and the vindication of the martyrs, contrasting with the lament of those who depended on Babylon."
       }
     ]
+  },
+  {
+    "videoId": "31n3NBdIjkc",
+    "slug": "how-to-live-in-an-unpredictable-world-part-ii-november-12-2023",
+    "title": "How to Live in an Unpredictable World (Part II)",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2023-11-12",
+    "videoPublishedDate": "2023-11-12",
+    "scripture": "Ecclesiastes 12:1–8",
+    "scriptureBook": "Ecclesiastes",
+    "sermonStart": 1611,
+    "description": "Continuing his study of Ecclesiastes, Dr. Gary Jackson urges listeners to remember God now, while they still have the opportunity. He traces Solomon’s pictures of aging and loss of physical ability, warning against putting off service to the Lord. He closes with an invitation to receive Christ as Savior and share the gospel while there is still time.",
+    "topics": [
+      "Christian Living",
+      "Ecclesiastes",
+      "Aging",
+      "Stewardship",
+      "Salvation"
+    ],
+    "points": [
+      {
+        "heading": "Remember God before distressful years arrive",
+        "scripture": "Ecclesiastes 12:1",
+        "startSeconds": 2184,
+        "explanation": "Keep the things of God first before the trials and losses of later life."
+      },
+      {
+        "heading": "Remember God before difficult days come",
+        "scripture": "Ecclesiastes 12:2",
+        "startSeconds": 2366,
+        "explanation": "The image of darkening skies illustrates the hardship that comes with age."
+      },
+      {
+        "heading": "Remember God before the disablement of your strength",
+        "scripture": "Ecclesiastes 12:3; Romans 12:1–2",
+        "startSeconds": 2413,
+        "explanation": "Dedicate your strength and abilities to God while you can."
+      },
+      {
+        "heading": "Remember God before the depletion of your teeth",
+        "scripture": "Ecclesiastes 12:3",
+        "startSeconds": 2467,
+        "explanation": "The failing grinders picture physical abilities that may not always remain."
+      },
+      {
+        "heading": "Remember God before deterioration of your sight",
+        "scripture": "Ecclesiastes 12:3; Psalm 119:18",
+        "startSeconds": 2583,
+        "explanation": "Use your eyesight to behold the truths of Scripture while you have it."
+      },
+      {
+        "heading": "Remember God before difficulties in speaking arise",
+        "scripture": "Ecclesiastes 12:4; Psalm 35:28",
+        "startSeconds": 2638,
+        "explanation": "Use your tongue for the Lord and His praise."
+      },
+      {
+        "heading": "Remember God before the disruption of your rest",
+        "scripture": "Ecclesiastes 12:4; Psalm 37:7",
+        "startSeconds": 2686,
+        "explanation": "Remember the Lord and wait patiently upon Him even as physical rest becomes more difficult."
+      },
+      {
+        "heading": "Remember God before deafness afflicts your ears",
+        "scripture": "Ecclesiastes 12:4; Proverbs 5:1",
+        "startSeconds": 2729,
+        "explanation": "Use your hearing to listen to the wisdom of God."
+      },
+      {
+        "heading": "Remember God before fear of heights",
+        "scripture": "Ecclesiastes 12:5",
+        "startSeconds": 2767,
+        "explanation": "With age, tasks that once seemed easy may become more difficult or frightening."
+      },
+      {
+        "heading": "Remember God before the development of gray hair",
+        "scripture": "Ecclesiastes 12:5",
+        "startSeconds": 2960,
+        "explanation": "The almond blossom illustrates advancing age; do not postpone serving the Lord."
+      },
+      {
+        "heading": "Remember God before the drain of your strength",
+        "scripture": "Ecclesiastes 12:5",
+        "startSeconds": 3085,
+        "explanation": "The grasshopper image illustrates lost energy; make the most of the strength you have today."
+      },
+      {
+        "heading": "Remember God before your desires begin to wane",
+        "scripture": "Ecclesiastes 12:5",
+        "startSeconds": 3303,
+        "explanation": "Do not wait to use your enthusiasm and ability for God."
+      },
+      {
+        "heading": "Remember God before your death",
+        "scripture": "Ecclesiastes 12:5–8; Hebrews 9:27",
+        "startSeconds": 3364,
+        "explanation": "Life is brief and death is certain; trust the Lord and serve Him now."
+      }
+    ]
   }
 ];
 
