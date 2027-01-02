@@ -10469,6 +10469,46 @@ export const sermonArchive: ArchivedSermon[] = [
         "explanation": "The same God justifies Jews and Gentiles by faith. Everyone needs salvation, and the gospel is offered to all."
       }
     ]
+  },
+  {
+    "videoId": "OkWwL7XgqEk",
+    "slug": "be-ye-thankful-november-19-2023",
+    "title": "Be Ye Thankful",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2023-11-19",
+    "videoPublishedDate": "2023-11-19",
+    "scripture": "Colossians 3:15",
+    "scriptureBook": "Colossians",
+    "sermonStart": 2703,
+    "description": "In a Thanksgiving-week message, Dr. Gary Jackson urges Christians to practice gratitude throughout the year, not just on one holiday. He highlights three everyday reasons to give thanks: God’s provision of food, the privilege of prayer through Christ, and the immeasurable gift of Jesus Christ and eternal life.",
+    "topics": [
+      "Thanksgiving",
+      "Gratitude",
+      "Prayer",
+      "Salvation",
+      "Christian Living"
+    ],
+    "points": [
+      {
+        "heading": "Be thankful to God for our food",
+        "scripture": "Acts 27:35; Luke 22:19",
+        "startSeconds": 3020,
+        "explanation": "Paul and Jesus gave thanks before eating; the pastor encourages believers to recognize God’s provision and thank Him for it."
+      },
+      {
+        "heading": "Be thankful to God for prayer",
+        "scripture": "Colossians 4:2; Philippians 4:6; 1 Timothy 2:5–6",
+        "startSeconds": 3391,
+        "explanation": "Prayer is itself a privilege for which Christians can give thanks, because they can come to God through Jesus Christ as mediator."
+      },
+      {
+        "heading": "Be thankful to God for Jesus",
+        "scripture": "2 Corinthians 9:15; Romans 6:23; Ephesians 2:8–9",
+        "startSeconds": 3645,
+        "explanation": "Jesus is God’s unspeakable gift, through whom believers receive eternal life by grace through faith."
+      }
+    ]
   }
 ];
 
