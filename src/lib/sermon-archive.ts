@@ -10220,6 +10220,93 @@ export const sermonArchive: ArchivedSermon[] = [
         "explanation": "Mary magnifies the Lord and rejoices in God her Savior. Her song praises His mercy, power and provision and His faithfulness to His promises."
       }
     ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "Qr06Uk9Bs9g",
+    "slug": "the-king-is-the-key-december-10-2023",
+    "title": "The King Is the Key",
+    "date": "2023-12-10",
+    "videoPublishedDate": "2023-12-10",
+    "scripture": "Matthew 2:1–11",
+    "scriptureBook": "Matthew",
+    "sermonStart": 1046,
+    "duration": "PT46M31S",
+    "description": "From the account of the wise men in Matthew 2, Dr. Gary Jackson explains that recognizing Jesus as King leads to genuine worship. The message considers the time and place of worship, its purpose, humility before Christ and bringing Him an acceptable offering.",
+    "topics": [
+      "Christmas",
+      "Worship",
+      "Wise Men",
+      "Kingship of Christ",
+      "Matthew"
+    ],
+    "points": [
+      {
+        "heading": "Worship usually demands a certain time and place",
+        "scripture": "Matthew 2:11",
+        "startSeconds": 1345,
+        "explanation": "The wise men intentionally came to the place where Jesus was. The pastor encourages setting aside time for worship rather than treating it as incidental."
+      },
+      {
+        "heading": "Worship has a specific purpose",
+        "scripture": "Matthew 2:2, 11",
+        "startSeconds": 1624,
+        "explanation": "The wise men came to worship Jesus Himself. Christ, not the people or other attractions surrounding church attendance, is the focus."
+      },
+      {
+        "heading": "Worship is submissive",
+        "scripture": "Matthew 2:11; John 4:24",
+        "startSeconds": 2002,
+        "explanation": "The wise men fell down before the King. True worship involves humility, yielding and worshipping God in spirit and truth."
+      },
+      {
+        "heading": "Worship is to bring an acceptable offering",
+        "scripture": "Matthew 2:11; 1 Chronicles 16:29; 2 Corinthians 8:1–5",
+        "startSeconds": 2249,
+        "explanation": "The wise men presented gifts fitting a king. The message calls believers to give themselves first to the Lord and honor Him in their offerings."
+      }
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "-qfOk0AfMu0",
+    "slug": "the-hallelujahs-in-heaven-december-6-2023",
+    "title": "The Hallelujahs in Heaven",
+    "date": "2023-12-06",
+    "videoPublishedDate": "2023-12-06",
+    "scripture": "Revelation 19:1",
+    "scriptureBook": "Revelation",
+    "sermonStart": 1382,
+    "description": "In the opening message of the Hallelujahs in Heaven series, Dr. Gary Jackson teaches Revelation 19:1 in the context of the fall of Babylon. He considers who praises the Lord, what hallelujah means and why heaven celebrates salvation, glory, honor and power belonging to God.",
+    "topics": [
+      "Revelation",
+      "Prophecy",
+      "Praise",
+      "Worship",
+      "Redemption"
+    ],
+    "points": [
+      {
+        "heading": "The congregation of the hallelujah",
+        "scripture": "Revelation 19:1",
+        "startSeconds": 1756,
+        "explanation": "The preacher examines the great voice of much people in heaven praising God after the fall of Babylon and encourages believers to praise the Lord."
+      },
+      {
+        "heading": "The definition and distinction of the hallelujah",
+        "scripture": "Revelation 19:1; Psalm 104:35",
+        "startSeconds": 2127,
+        "explanation": "Hallelujah means praise the Lord. The sermon traces the word from its Old Testament usage to its distinctive appearance in Revelation."
+      },
+      {
+        "heading": "The explanation of the hallelujah",
+        "scripture": "Revelation 19:1",
+        "startSeconds": 2556,
+        "explanation": "The praise celebrates God's salvation, glory, honor and power. The message distinguishes final redemption from justification and looks forward to freedom from the presence of sin."
+      }
+    ]
   }
 ];
 
