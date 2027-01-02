@@ -10655,6 +10655,46 @@ export const sermonArchive: ArchivedSermon[] = [
         "explanation": "Life is brief and death is certain; trust the Lord and serve Him now."
       }
     ]
+  },
+  {
+    "slug": "god-has-a-plan-of-salvation-for-sinners-part-ii-november-12-2023",
+    "videoId": "cQGfSbBfCMY",
+    "title": "God Has a Plan of Salvation for Sinners (Part II)",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "scripture": "Romans 3:21–25",
+    "scriptureBook": "Romans",
+    "date": "2023-11-12",
+    "duration": "PT1H10M55S",
+    "sermonStart": 2030,
+    "description": "Continuing his study of Romans, Dr. Gary Jackson explains that salvation is offered to every sinner, given freely through grace, and accomplished through the redemption that Jesus Christ purchased. He distinguishes justification from simple forgiveness and emphasizes that salvation is free to the believer because Christ paid the price.",
+    "topics": [
+      "Salvation",
+      "Grace",
+      "Redemption",
+      "Justification",
+      "Faith in Christ"
+    ],
+    "points": [
+      {
+        "heading": "Salvation is provided for all",
+        "scripture": "Romans 3:22–23",
+        "startSeconds": 2647,
+        "explanation": "Every person falls short of God's standard, and the gospel offers salvation to all who believe in Christ."
+      },
+      {
+        "heading": "Salvation is freely given through grace",
+        "scripture": "Romans 3:24",
+        "startSeconds": 2851,
+        "explanation": "Justification is not earned; it is given freely through the unmerited favor of God and Christ's finished work."
+      },
+      {
+        "heading": "Salvation is accomplished by redemption",
+        "scripture": "Romans 3:24–25",
+        "startSeconds": 3461,
+        "explanation": "Jesus Christ paid the ransom to set sinners free, satisfying the demands of divine justice through His sacrificial death."
+      }
+    ]
   }
 ];
 
