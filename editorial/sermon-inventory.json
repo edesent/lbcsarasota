@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 316 detailed candidates tracked; 259 archived, 52 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 571 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 318 detailed candidates tracked; 261 archived, 52 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 569 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -4726,6 +4726,42 @@
         3530,
         3830,
         4220
+      ]
+    },
+    {
+      "videoId": "K1xRi5WXQDc",
+      "titleClue": "The Practice Of Witchcraft...What The Bible Says",
+      "source": "Official public @LBCSarasota replay and English captions verified; English transcript verifies Deuteronomy 18:10–12 and three stated points. Speaker introduces Martha at 13:05, and his Oct22 pastoral announcements (_BphS3egxnU) explicitly identify this coming Wednesday message and the following Oct29 Israel message (already verified founding pastor); attribution corroborated.",
+      "verifiedStreamedDate": "2023-10-25",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on October 25, 2023",
+      "captionStatus": "English captions verified, archive published",
+      "archiveSlug": "the-practice-of-witchcraft-what-the-bible-says-october-25-2023",
+      "speaker": "Dr. Gary Jackson",
+      "speakerRole": "Founding Pastor",
+      "scripture": "Deuteronomy 18:10–12",
+      "sermonStartSeconds": 917,
+      "pointStartSeconds": [
+        1222,
+        1801,
+        2084
+      ]
+    },
+    {
+      "videoId": "_BphS3egxnU",
+      "titleClue": "Richard Crotts...Missionary to Papua New Guinea",
+      "source": "Official public @LBCSarasota replay and English captions verified; English transcript verifies guest preacher identified by host as Richard Crotts III at 32:20, missionary to Papua New Guinea at 32:38, and speaker's own mission presentation at 34:16. Spoken title at 39:31, John 1:6–9 and three points independently verified; second point is restated at 1:06:12.",
+      "verifiedStreamedDate": "2023-10-22",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on October 22, 2023",
+      "captionStatus": "English captions verified, archive published",
+      "archiveSlug": "are-you-fulfilling-your-purpose-in-life-october-22-2023",
+      "speaker": "Richard Crotts III",
+      "speakerRole": "Missionary to Papua New Guinea",
+      "scripture": "John 1:6–9",
+      "sermonStartSeconds": 2301,
+      "pointStartSeconds": [
+        2596,
+        3021,
+        3963
       ]
     }
   ],
