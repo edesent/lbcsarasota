@@ -11085,6 +11085,84 @@ export const sermonArchive: ArchivedSermon[] = [
       "Salvation",
       "Christian Living"
     ]
+  },
+  {
+    "videoId": "Iz6b3Tt3iTY",
+    "slug": "reaching-the-world-through-christian-radio-october-11-2023",
+    "title": "Reaching the World Through Christian Radio",
+    "speaker": "George Zarris",
+    "speakerRole": "Christian Radio International",
+    "scripture": "Matthew 24:14; Mark 16:15; Acts 6:1",
+    "scriptureBook": "Matthew",
+    "date": "2023-10-11",
+    "duration": "PT1H17M5S",
+    "sermonStart": 1651,
+    "description": "George Zarris presents an eighteen-year ministry retrospective for Christian Radio International, beginning with Matthew 24:14 and the Great Commission. He encourages Liberty Baptist Church to keep sharing the gospel and describes how radio, television and other media can extend missionary outreach.",
+    "points": [
+      {
+        "heading": "The global reach of the gospel",
+        "scripture": "Matthew 24:14; Mark 16:15",
+        "startSeconds": 1727,
+        "explanation": "Zarris offers his perspective on religious change and recounts examples of people hearing and responding to the Christian message."
+      },
+      {
+        "heading": "No closed countries: keep sharing the gospel",
+        "scripture": "2 Peter 3:9",
+        "startSeconds": 2431,
+        "explanation": "He encourages prayer and gospel witness even in places where Christian ministry faces restrictions."
+      },
+      {
+        "heading": "God is the God of multiplication",
+        "scripture": "Acts 2:41, 47; Acts 6:1",
+        "startSeconds": 2589,
+        "explanation": "Drawing on the distinction between adding and multiplying disciples in Acts, he explains his ministry's approach to gospel broadcasting."
+      },
+      {
+        "heading": "The Christian radio ministry in practice",
+        "scripture": "Matthew 24:14; Mark 16:15",
+        "startSeconds": 2804,
+        "explanation": "He describes international broadcasting projects, testimonies and ways the ministry seeks to support local churches and preachers."
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Evangelism",
+      "Christian Living",
+      "Stewardship"
+    ]
+  },
+  {
+    "videoId": "Q6j3TvvtEfI",
+    "slug": "what-does-your-master-want-october-8-2023",
+    "title": "What Does Your Master Want?",
+    "speaker": "Mike Pelletier",
+    "speakerRole": "Evangelist",
+    "scripture": "Matthew 6:19–34",
+    "scriptureBook": "Matthew",
+    "date": "2023-10-08",
+    "duration": "PT1H22M30S",
+    "sermonStart": 2900,
+    "description": "Evangelist Mike Pelletier preaches from Matthew 6:24 about choosing whom to serve. After a missions report, he explains Jesus' teaching on earthly possessions, heavenly treasure and trusting God, then applies it to love, faith and participation in missions.",
+    "points": [
+      {
+        "heading": "Love your Master",
+        "scripture": "Matthew 6:24; John 14:15",
+        "startSeconds": 3757,
+        "explanation": "Pelletier calls believers to love God above material things and express that love through obedience and service."
+      },
+      {
+        "heading": "Hold to your Master",
+        "scripture": "Matthew 6:24–34",
+        "startSeconds": 4146,
+        "explanation": "He urges listeners to place their ultimate confidence in God rather than possessions, while distinguishing trusting God from neglecting responsible planning."
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Faith",
+      "Stewardship",
+      "Christian Living"
+    ]
   }
 ];
 
