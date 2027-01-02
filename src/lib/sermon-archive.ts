@@ -10092,6 +10092,47 @@ export const sermonArchive: ArchivedSermon[] = [
         "explanation": "The shepherds believed the announcement, went to see the Savior, and shared what they had heard. Their response models faith and faithful witness."
       }
     ]
+  },
+  {
+    "videoId": "HlHoaj49ocs",
+    "slug": "the-hallelujahs-in-heaven-part-iii-december-20-2023",
+    "title": "The Hallelujahs in Heaven (Part III)",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2023-12-20",
+    "videoPublishedDate": "2023-12-20",
+    "scripture": "Revelation 19:6–10",
+    "scriptureBook": "Revelation",
+    "duration": "PT59M8S",
+    "sermonStart": 1340,
+    "description": "Continuing his Revelation series, Dr. Gary Jackson teaches Revelation 19:6–10, where heaven resounds with praise as Christ reigns and the marriage of the Lamb draws near. He considers the sensation, occasion, and celebration of the heavenly hallelujahs, and encourages believers to begin praising the Lord now.",
+    "topics": [
+      "Revelation",
+      "Prophecy",
+      "Worship",
+      "Marriage of the Lamb",
+      "Praise"
+    ],
+    "points": [
+      {
+        "heading": "The sensation of the hallelujahs in heaven",
+        "scripture": "Revelation 19:6",
+        "startSeconds": 1656,
+        "explanation": "The redeemed join the great multitude in praise, described in Scripture as the voice of many waters and mighty thunderings, rejoicing in the reign of the Lord."
+      },
+      {
+        "heading": "The occasion of the hallelujahs",
+        "scripture": "Revelation 19:7–8",
+        "startSeconds": 2138,
+        "explanation": "The occasion is to honor Christ and usher in the marriage of the Lamb. The message explains Christ as the Bridegroom and the church as His bride, calling believers to prepare for that joyful day."
+      },
+      {
+        "heading": "The celebration of the hallelujahs",
+        "scripture": "Revelation 19:9–10",
+        "startSeconds": 2569,
+        "explanation": "The marriage supper of the Lamb and John's encounter with the angel point to the joy of being with Christ; only the Lord is worthy of worship. The pastor urges believers to cultivate praise in the present."
+      }
+    ]
   }
 ];
 
