@@ -10775,6 +10775,102 @@ export const sermonArchive: ArchivedSermon[] = [
       "Bible Prophecy",
       "Second Coming"
     ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2023-11-01",
+    "slug": "the-fall-of-babylon-november-1-2023",
+    "videoId": "1YKk0MUeIuo",
+    "title": "The Fall of Babylon",
+    "scripture": "Revelation 18:1–3",
+    "scriptureBook": "Revelation",
+    "duration": "PT59M15S",
+    "sermonStart": 1183,
+    "description": "Dr. Gary Jackson introduces Revelation 18 and examines the fall of political and economic Babylon. He considers the meaning, timing, prophecy and reason for its judgment, urging believers to remain faithful to the Lord rather than placing their confidence in a rebellious world system.",
+    "points": [
+      {
+        "heading": "The interpretation of the fall of Babylon",
+        "scripture": "Revelation 18:1–3; Isaiah 13:19–22",
+        "startSeconds": 1447,
+        "explanation": "Jackson discusses ancient Babylon and interprets the city in Revelation 18 as representing the political and economic system associated with the Antichrist."
+      },
+      {
+        "heading": "The time of the fall of Babylon",
+        "scripture": "Revelation 18:1; Revelation 16:19",
+        "startSeconds": 1871,
+        "explanation": "The sermon relates the judgment described in chapter 18 to the preceding fall of religious Babylon in chapter 17 and the return of Christ."
+      },
+      {
+        "heading": "The prophecy of the fall of Babylon",
+        "scripture": "Revelation 18:1–2; Revelation 14:8",
+        "startSeconds": 2344,
+        "explanation": "An angel announces Babylon's downfall and its desolation, demonstrating the certainty of the judgment promised by God."
+      },
+      {
+        "heading": "The reason for the fall of Babylon",
+        "scripture": "Revelation 18:3",
+        "startSeconds": 2846,
+        "explanation": "Jackson explains that the city's rebellion against God and influence upon nations, rulers and merchants are central to the judgment described in the passage."
+      }
+    ],
+    "topics": [
+      "Bible Prophecy",
+      "Judgment",
+      "Faithfulness",
+      "Revelation"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2023-10-29",
+    "slug": "five-facts-you-should-know-about-israel-october-29-2023",
+    "videoId": "83vve90b9S0",
+    "title": "Five Facts You Should Know About Israel",
+    "scripture": "Deuteronomy 7:6–8",
+    "scriptureBook": "Deuteronomy",
+    "duration": "PT1H25M36S",
+    "sermonStart": 2411,
+    "description": "Dr. Gary Jackson presents five facts about Israel from his reading of the Bible, beginning with Deuteronomy 7:6. He discusses God's relationship with Israel, the reason for that relationship, Israel's purpose and future in biblical prophecy, and the land promised in Scripture.",
+    "points": [
+      {
+        "heading": "Israel has a unique relationship with God",
+        "scripture": "Deuteronomy 7:6; Exodus 4:22–23; Romans 9:4",
+        "startSeconds": 2740,
+        "explanation": "Jackson traces the special privileges described in Scripture, including God's covenant, the law, His promises and the coming of Jesus through Israel."
+      },
+      {
+        "heading": "A unique reason exists for the special relationship between God and Israel",
+        "scripture": "Deuteronomy 7:7–8; Romans 11:28",
+        "startSeconds": 3302,
+        "explanation": "The sermon emphasizes God's sovereign choice and covenant love rather than any claim of inherent superiority."
+      },
+      {
+        "heading": "God has a unique purpose for Israel",
+        "scripture": "Deuteronomy 28:1; Isaiah 43:7",
+        "startSeconds": 3530,
+        "explanation": "Jackson considers God's purpose for Israel in bringing glory to Himself and blessing other nations through His covenant promises."
+      },
+      {
+        "heading": "Israel has a unique future",
+        "scripture": "Zechariah 13:9; Romans 11:26; Revelation 20:2–4",
+        "startSeconds": 3830,
+        "explanation": "The sermon examines biblical prophecy concerning suffering, restoration and the future reign of Christ."
+      },
+      {
+        "heading": "Israel has been given permanent ownership of a unique land",
+        "scripture": "Genesis 12:7; Genesis 17:8",
+        "startSeconds": 4220,
+        "explanation": "Jackson explains his understanding of the land promise associated with God's covenant with Abraham."
+      }
+    ],
+    "topics": [
+      "Israel",
+      "Covenants",
+      "Bible Prophecy",
+      "Scripture"
+    ]
   }
 ];
 
