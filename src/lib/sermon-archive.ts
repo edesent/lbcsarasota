@@ -10388,6 +10388,87 @@ export const sermonArchive: ArchivedSermon[] = [
         "explanation": "The message connects Babylon’s fall to the conclusion of the times of the Gentiles and Christ’s coming kingdom. The pastor calls listeners to serve the Lord and reach others with the gospel while awaiting His return."
       }
     ]
+  },
+  {
+    "videoId": "6W4R6QUyCnQ",
+    "slug": "the-bible-is-a-book-of-wisdom-november-26-2023",
+    "title": "The Bible Is a Book of Wisdom",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2023-11-26",
+    "videoPublishedDate": "2023-11-26",
+    "scripture": "Ecclesiastes 12:9–14",
+    "scriptureBook": "Ecclesiastes",
+    "sermonStart": 2012,
+    "description": "Dr. Gary Jackson concludes his series in Ecclesiastes by examining the final six verses of the book. He explains why Scripture deserves diligent study, how it gives truth for daily life, and why reverence for God and obedience to His commandments are central to a fulfilled life and preparation for God’s judgment.",
+    "topics": [
+      "Bible Study",
+      "Wisdom",
+      "Christian Living",
+      "Fear of God",
+      "Ecclesiastes"
+    ],
+    "points": [
+      {
+        "heading": "The Bible should be studied",
+        "scripture": "Ecclesiastes 12:9–11",
+        "startSeconds": 2297,
+        "explanation": "Solomon’s experience and trustworthy words give instruction for life. The pastor explains how Scripture motivates believers and establishes them in truth."
+      },
+      {
+        "heading": "The Bible gives truth for life",
+        "scripture": "Ecclesiastes 12:12",
+        "startSeconds": 3085,
+        "explanation": "Although human books can be useful, the pastor encourages listeners to give priority to the wisdom of God’s Word above human opinions."
+      },
+      {
+        "heading": "The Bible teaches us to fear God",
+        "scripture": "Ecclesiastes 12:13–14",
+        "startSeconds": 3371,
+        "explanation": "The conclusion of Solomon’s study calls believers to fear God and keep His commandments. The preacher connects obedience with fulfillment, purpose and accountability before God."
+      }
+    ]
+  },
+  {
+    "videoId": "tcLeraOh-e8",
+    "slug": "god-is-just-and-the-justifier-november-26-2023",
+    "title": "God Is Just and the Justifier",
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2023-11-26",
+    "videoPublishedDate": "2023-11-26",
+    "scripture": "Romans 3:26–30",
+    "scriptureBook": "Romans",
+    "sermonStart": 1980,
+    "description": "Preaching in his Romans series, Dr. Gary Jackson explains how God can remain righteous while justifying those who believe in Jesus Christ. He emphasizes that human boasting is excluded, salvation is received by faith rather than works, and God offers the same way of salvation to Jews and Gentiles.",
+    "topics": [
+      "Romans",
+      "Salvation",
+      "Justification",
+      "Faith",
+      "Gospel",
+      "Grace"
+    ],
+    "points": [
+      {
+        "heading": "Man cannot boast",
+        "scripture": "Romans 3:26–27",
+        "startSeconds": 2505,
+        "explanation": "Since God justifies believers by faith in Jesus, the preacher explains that salvation gives no ground for boasting in personal merit."
+      },
+      {
+        "heading": "Man is saved without the works of the law",
+        "scripture": "Romans 3:28; Titus 3:5",
+        "startSeconds": 2727,
+        "explanation": "Justification comes through faith in Christ alone rather than keeping the law or accumulating good works."
+      },
+      {
+        "heading": "Man is dealt with equally by God",
+        "scripture": "Romans 3:29–30",
+        "startSeconds": 3198,
+        "explanation": "The same God justifies Jews and Gentiles by faith. Everyone needs salvation, and the gospel is offered to all."
+      }
+    ]
   }
 ];
 
