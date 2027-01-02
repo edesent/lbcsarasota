@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 321 detailed candidates tracked; 264 archived, 52 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, one non-sermon administrative meeting excluded, 566 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 322 detailed candidates tracked; 264 archived, 52 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, two non-sermon exclusions (administrative meeting and service opening/partial recording), 565 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -4820,6 +4820,15 @@
         1638,
         1738
       ]
+    },
+    {
+      "videoId": "xsHC6gu5_E4",
+      "titleClue": "Missionary Terry Sturgill - (Seedline South)",
+      "source": "Official public @LBCSarasota October 15 2023 replay, 18:18, English transcript verified. Opening worship, faith-promise testimony and church announcements followed by prayer for offering as recording ends; no Terry Sturgill sermon appears. Actual same-day sermon separately verified at BEh2FKhjRjA.",
+      "verifiedStreamedDate": "2023-10-15",
+      "dateEvidence": "Expanded YouTube replay, Streamed live on October 15, 2023",
+      "captionStatus": "Excluded: non-sermon service opening/partial recording; actual complete sermon separately archived",
+      "relatedVideoId": "BEh2FKhjRjA"
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
