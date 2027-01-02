@@ -10307,6 +10307,47 @@ export const sermonArchive: ArchivedSermon[] = [
         "explanation": "The praise celebrates God's salvation, glory, honor and power. The message distinguishes final redemption from justification and looks forward to freedom from the presence of sin."
       }
     ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "tHUtumRFkP8",
+    "slug": "god-has-a-plan-for-your-life-december-3-2023",
+    "title": "Lessons From the Christmas Story (Part I): God Has a Plan for Your Life",
+    "date": "2023-12-03",
+    "videoPublishedDate": "2023-12-03",
+    "scripture": "Luke 1:5–25, 64",
+    "scriptureBook": "Luke",
+    "sermonStart": 1615,
+    "description": "Dr. Gary Jackson opens his Christmas series with the account of Zacharias and Elizabeth in Luke 1. God had a purpose for their lives, and the message encourages believers to live righteously, serve diligently and believe wholeheartedly as they seek His will. The conclusion emphasizes the Word of God, the Holy Spirit and circumstances, and the need to trust Christ for salvation.",
+    "topics": [
+      "Christmas",
+      "God's Will",
+      "Faith",
+      "Christian Service",
+      "Zacharias and Elizabeth",
+      "Luke"
+    ],
+    "points": [
+      {
+        "heading": "Live righteously",
+        "scripture": "Luke 1:5–6",
+        "startSeconds": 2346,
+        "explanation": "Zacharias and Elizabeth remained faithful to God's commands even in a difficult period. The pastor encourages believers to obey God rather than allowing circumstances to determine their obedience."
+      },
+      {
+        "heading": "Serve diligently",
+        "scripture": "Luke 1:7–17",
+        "startSeconds": 2743,
+        "explanation": "Zacharias was faithfully carrying out his priestly duties when the angel announced God's purpose for their son. The message encourages steady service wherever God has placed us."
+      },
+      {
+        "heading": "Believe wholeheartedly",
+        "scripture": "Luke 1:18–25, 64; 2 Corinthians 5:7; Hebrews 11:6",
+        "startSeconds": 3375,
+        "explanation": "Zacharias initially doubted the promise and lost his ability to speak, but later praised the Lord. The pastor calls believers to walk by faith and trust God's Word rather than demand a sign."
+      }
+    ]
   }
 ];
 
