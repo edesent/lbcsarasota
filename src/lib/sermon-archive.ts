@@ -10950,6 +10950,90 @@ export const sermonArchive: ArchivedSermon[] = [
       "Purpose",
       "Christian Living"
     ]
+  },
+  {
+    "videoId": "-0kYE7O1QLA",
+    "slug": "lifting-up-jesus-christ-october-18-2023",
+    "title": "Lifting Up Jesus Christ",
+    "speaker": "Garth Piper",
+    "speakerRole": "Missionary to New Zealand",
+    "scripture": "John 3:3–21",
+    "scriptureBook": "John",
+    "date": "2023-10-18",
+    "duration": "PT1H8M6S",
+    "sermonStart": 2615,
+    "description": "Missionary Garth Piper shares a ministry report from New Zealand and turns to Christ’s conversation with Nicodemus. He emphasizes the necessity of the new birth, lifting up Christ so others can believe the gospel, and living in a way that magnifies Christ. The sermon closes with Philippians 1:20–21.",
+    "points": [
+      {
+        "heading": "The necessity of the new birth",
+        "scripture": "John 3:3–10",
+        "explanation": "Piper explains that religious position and familiarity cannot replace trusting Christ as Savior.",
+        "startSeconds": 2615
+      },
+      {
+        "heading": "Lift up Jesus Christ",
+        "scripture": "John 3:14–16",
+        "explanation": "Jesus’ words about the serpent in the wilderness provide the basis for proclaiming Christ and His saving work.",
+        "startSeconds": 2790
+      },
+      {
+        "heading": "Send the light of the gospel",
+        "scripture": "John 3:17–21",
+        "explanation": "Piper contrasts unbelief and the light of truth, encouraging believers to make the gospel known.",
+        "startSeconds": 3630
+      },
+      {
+        "heading": "Magnify Christ in your life",
+        "scripture": "Philippians 1:20–21",
+        "explanation": "The closing exhortation calls believers to dedicate their lives, abilities and resources to Christ.",
+        "startSeconds": 3884
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Evangelism",
+      "Salvation",
+      "Christian Living"
+    ]
+  },
+  {
+    "videoId": "0yvkgRnc_Ok",
+    "slug": "sending-light-love-and-life-october-15-2023",
+    "title": "Sending Light, Love, and Life",
+    "speaker": "Terry Sturgill",
+    "speakerRole": "Missionary, Seedline South",
+    "scripture": "1 Chronicles 16:24; Psalm 96:3",
+    "scriptureBook": "1 Chronicles",
+    "date": "2023-10-15",
+    "duration": "PT1H28M47S",
+    "sermonStart": 2379,
+    "description": "During Liberty’s missions candlelight service, missionary Terry Sturgill explains what happens when churches send missionaries and distribute Scripture. From 1 Chronicles 16:24 and Psalm 96:3, he calls believers to share God's glory locally and around the world.",
+    "points": [
+      {
+        "heading": "Light is sent into a dark world",
+        "scripture": "John 8:12",
+        "explanation": "Sturgill explains how the gospel brings spiritual light and hope to people in darkness.",
+        "startSeconds": 2665
+      },
+      {
+        "heading": "Love is sent into a hateful world",
+        "scripture": "John 3:16; 1 John 4:19",
+        "explanation": "He points to the selfless, sacrificial love of God as motivation for sharing and supporting the gospel.",
+        "startSeconds": 2921
+      },
+      {
+        "heading": "Life is sent into a lost and dying world",
+        "scripture": "Hebrews 4:12",
+        "explanation": "He emphasizes the life-changing power of God's Word and urges believers to help others hear the gospel.",
+        "startSeconds": 3363
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Evangelism",
+      "Scripture",
+      "Stewardship"
+    ]
   }
 ];
 
