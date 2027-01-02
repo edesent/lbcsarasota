@@ -10348,6 +10348,46 @@ export const sermonArchive: ArchivedSermon[] = [
         "explanation": "Zacharias initially doubted the promise and lost his ability to speak, but later praised the Lord. The pastor calls believers to walk by faith and trust God's Word rather than demand a sign."
       }
     ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "videoId": "OwpeAQLH44M",
+    "slug": "the-fall-of-babylon-part-iv-november-29-2023",
+    "title": "The Fall of Babylon (Part IV)",
+    "date": "2023-11-29",
+    "videoPublishedDate": "2023-11-29",
+    "scripture": "Revelation 18:21–24",
+    "scriptureBook": "Revelation",
+    "sermonStart": 1547,
+    "description": "Dr. Gary Jackson concludes his study of the fall of Babylon by examining the devastation pictured in Revelation 18:21–23, the reasons for its judgment and the significance of that judgment in his teaching on the coming kingdom of Christ. The message urges believers to stand faithfully, be ready for Christ’s return and share the gospel with a burden for the lost.",
+    "topics": [
+      "Revelation",
+      "Bible Prophecy",
+      "Judgment",
+      "Kingdom of Christ",
+      "Evangelism"
+    ],
+    "points": [
+      {
+        "heading": "The devastation of the fall of Babylon",
+        "scripture": "Revelation 18:21–23; Isaiah 13:19–22",
+        "startSeconds": 1946,
+        "explanation": "The millstone thrown into the sea illustrates a decisive judgment. The disappearance of ordinary life in the city describes the completeness of Babylon’s destruction."
+      },
+      {
+        "heading": "The justification for the fall of Babylon",
+        "scripture": "Revelation 18:23–24; James 5:4–6",
+        "startSeconds": 2714,
+        "explanation": "The pastor identifies exploitation through dishonest commerce, deception that turns nations away from God and persecution of God’s people. He encourages believers to remain faithful when they face opposition."
+      },
+      {
+        "heading": "The distinction of the fall of Babylon",
+        "scripture": "Revelation 18:24; Luke 21:24; Revelation 11:15",
+        "startSeconds": 3236,
+        "explanation": "The message connects Babylon’s fall to the conclusion of the times of the Gentiles and Christ’s coming kingdom. The pastor calls listeners to serve the Lord and reach others with the gospel while awaiting His return."
+      }
+    ]
   }
 ];
 
