@@ -2,7 +2,7 @@
   "channelId": "UCo86RoK75Yc8V0z-CjDqBgQ",
   "observedAt": "2026-12-30",
   "approximateStudioLiveRows": 902,
-  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 322 detailed candidates tracked; 264 archived, 52 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, two non-sermon exclusions (administrative meeting and service opening/partial recording), 565 other unclassified.",
+  "coverage": "887 unique public livestream candidate recording IDs verified in editorial/public-livestream-ids.json. 324 detailed candidates tracked; 266 archived, 52 caption export/incomplete-source gaps, two speaker attribution gaps, two memorials excluded, two non-sermon exclusions (administrative meeting and service opening/partial recording), 563 other unclassified.",
   "rows": [
     {
       "videoId": "qXoFWFHZmYA",
@@ -4829,6 +4829,42 @@
       "dateEvidence": "Expanded YouTube replay, Streamed live on October 15, 2023",
       "captionStatus": "Excluded: non-sermon service opening/partial recording; actual complete sermon separately archived",
       "relatedVideoId": "BEh2FKhjRjA"
+    },
+    {
+      "videoId": "Iz6b3Tt3iTY",
+      "titleClue": "18 yrs. of Christian Radio International ..with George Zarris",
+      "source": "Official public @LBCSarasota replay and English captions. George Zarris introduced at 23:41 and describes CRI at 27:11. Matthew24:14 at 27:33, sections at 28:47,40:31,43:09,46:44. Descriptive neutral headings, unverified demographic assertions and personal details not repeated.",
+      "verifiedStreamedDate": "2023-10-11",
+      "dateEvidence": "Expanded official replay, Streamed live on October 11, 2023",
+      "captionStatus": "English captions verified, archive published",
+      "archiveSlug": "reaching-the-world-through-christian-radio-october-11-2023",
+      "speaker": "George Zarris",
+      "speakerRole": "Christian Radio International",
+      "scripture": "Matthew 24:14; Mark 16:15; Acts 6:1",
+      "sermonStartSeconds": 1651,
+      "pointStartSeconds": [
+        1727,
+        2431,
+        2589,
+        2804
+      ]
+    },
+    {
+      "videoId": "Q6j3TvvtEfI",
+      "titleClue": "Evangelist Mike Pelletier...What Does Your Master Want?",
+      "source": "Official public @LBCSarasota replay and English captions. Named title and speaker in public source; after missions report turns to Matthew 6 at 48:20, reads 6:24 at 49:14, explicitly identifies two points at 1:02:37 and 1:09:06–1:09:14 and says no third point.",
+      "verifiedStreamedDate": "2023-10-08",
+      "dateEvidence": "Expanded official replay, Streamed live on October 8, 2023",
+      "captionStatus": "English captions verified, archive published",
+      "archiveSlug": "what-does-your-master-want-october-8-2023",
+      "speaker": "Mike Pelletier",
+      "speakerRole": "Evangelist",
+      "scripture": "Matthew 6:19–34",
+      "sermonStartSeconds": 2900,
+      "pointStartSeconds": [
+        3757,
+        4146
+      ]
     }
   ],
   "installationDateVerified": "2026-07-12: public channel lists exact Installation Service of Pastor Anthony Aiken, video r-dA5-_uios."
