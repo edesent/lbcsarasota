@@ -10695,6 +10695,86 @@ export const sermonArchive: ArchivedSermon[] = [
         "explanation": "Jesus Christ paid the ransom to set sinners free, satisfying the demands of divine justice through His sacrificial death."
       }
     ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2023-11-05",
+    "slug": "how-to-live-in-an-unpredictable-world-part-i-november-5-2023",
+    "videoId": "4eZSPMgzRqs",
+    "title": "How to Live in an Unpredictable World (Part I)",
+    "scripture": "Ecclesiastes 11:1–10",
+    "scriptureBook": "Ecclesiastes",
+    "duration": "PT1H4M52S",
+    "sermonStart": 1447,
+    "description": "Dr. Gary Jackson studies the wisdom of Ecclesiastes 11 for an uncertain world. The first part of this message covers two practical themes: living responsibly with what God has entrusted to us and rejoicing in the life He gives instead of letting uncertainty take away our joy.",
+    "points": [
+      {
+        "heading": "Invest carefully",
+        "scripture": "Ecclesiastes 11:1–6",
+        "startSeconds": 1763,
+        "explanation": "Solomon's counsel illustrates prudent stewardship and the importance of acting diligently despite life's uncertainties, rather than waiting for perfect circumstances."
+      },
+      {
+        "heading": "Live joyfully",
+        "scripture": "Ecclesiastes 11:7–10; Psalm 118:24",
+        "startSeconds": 2819,
+        "explanation": "Believers are encouraged to receive each day gratefully, cultivate joy from youth, and trust God's care rather than allowing worries and difficulties to steal their joy."
+      }
+    ],
+    "topics": [
+      "Wisdom",
+      "Stewardship",
+      "Joy",
+      "Christian Living",
+      "Faith"
+    ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2023-11-05",
+    "slug": "what-does-the-bible-say-about-war-november-5-2023",
+    "videoId": "zFwhUTHpRUg",
+    "title": "What Does the Bible Say About War?",
+    "scripture": "James 4:1",
+    "scriptureBook": "James",
+    "duration": "PT1H23M33S",
+    "sermonStart": 2134,
+    "description": "In this message, Dr. Gary Jackson examines war from a biblical perspective, beginning with James 4:1. He discusses sin as a cause of conflict, Scripture's accounts of judgment, the believer's responsibilities toward God and civil authority, and the hope of lasting peace through Christ.",
+    "points": [
+      {
+        "heading": "Wars are a result of sin",
+        "scripture": "James 4:1; Romans 5:12",
+        "startSeconds": 2373,
+        "explanation": "Jackson traces the underlying source of human conflict to sinful desires and the consequences of humanity's fallen nature."
+      },
+      {
+        "heading": "Wars are used for judgment",
+        "scripture": "Exodus 23:31–33; Romans 13:1–7",
+        "startSeconds": 2837,
+        "explanation": "The sermon considers biblical examples of judgment and the role of governing authorities as described in Scripture."
+      },
+      {
+        "heading": "Wars test our loyalty to God and country",
+        "scripture": "Matthew 22:21",
+        "startSeconds": 3604,
+        "explanation": "Jesus' teaching about the things due to Caesar and the things due to God frames the discussion of civic responsibilities and devotion to God."
+      },
+      {
+        "heading": "Wars will not cease until Jesus returns",
+        "scripture": "Matthew 24:6–7; Revelation 19:11",
+        "startSeconds": 4100,
+        "explanation": "Jackson points to Christ's return as the ultimate hope for lasting peace and encourages listeners to seek the peace of God through personal faith in Christ."
+      }
+    ],
+    "topics": [
+      "War and Peace",
+      "Sin",
+      "Christian Living",
+      "Bible Prophecy",
+      "Second Coming"
+    ]
   }
 ];
 
