@@ -11034,6 +11034,57 @@ export const sermonArchive: ArchivedSermon[] = [
       "Scripture",
       "Stewardship"
     ]
+  },
+  {
+    "videoId": "BEh2FKhjRjA",
+    "slug": "the-value-of-a-soul-october-15-2023",
+    "title": "The Value of a Soul",
+    "speaker": "Terry Sturgill",
+    "speakerRole": "Missionary, Seedline South",
+    "scripture": "John 3:14–17",
+    "scriptureBook": "John",
+    "date": "2023-10-15",
+    "duration": "PT59M",
+    "sermonStart": 798,
+    "description": "Missionary Terry Sturgill preaches from John 3:14–17 about the value of every human soul. He explains five reasons why souls matter to God and urges Christians to share Scripture, support missions and point others to salvation through Jesus Christ.",
+    "points": [
+      {
+        "heading": "The identity of the Creator",
+        "scripture": "John 3:16",
+        "startSeconds": 1065,
+        "explanation": "A soul's value comes from the One who made it, not from its earthly possessions."
+      },
+      {
+        "heading": "The potential it possesses",
+        "scripture": "Romans 8:29; Philippians 4:13",
+        "startSeconds": 1216,
+        "explanation": "Sturgill encourages Christians to recognize their ability through Christ to reach people close to them."
+      },
+      {
+        "heading": "Its durability",
+        "scripture": "John 3:15–17",
+        "startSeconds": 1335,
+        "explanation": "Because souls are eternal, the work of sharing the gospel has lasting significance."
+      },
+      {
+        "heading": "Its rarity",
+        "scripture": "John 3:16",
+        "startSeconds": 1638,
+        "explanation": "Every individual is unique and irreplaceable; each person matters to God."
+      },
+      {
+        "heading": "The price that was offered",
+        "scripture": "John 3:14–17",
+        "startSeconds": 1738,
+        "explanation": "The sacrifice of Jesus Christ demonstrates the value God places on souls and motivates believers to share the gospel."
+      }
+    ],
+    "topics": [
+      "Missions",
+      "Evangelism",
+      "Salvation",
+      "Christian Living"
+    ]
   }
 ];
 
