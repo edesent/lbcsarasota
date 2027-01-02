@@ -10871,6 +10871,85 @@ export const sermonArchive: ArchivedSermon[] = [
       "Bible Prophecy",
       "Scripture"
     ]
+  },
+  {
+    "speaker": "Dr. Gary Jackson",
+    "speakerRole": "Founding Pastor",
+    "date": "2023-10-25",
+    "slug": "the-practice-of-witchcraft-what-the-bible-says-october-25-2023",
+    "videoId": "K1xRi5WXQDc",
+    "title": "The Practice of Witchcraft: What the Bible Says",
+    "scripture": "Deuteronomy 18:10–12",
+    "scriptureBook": "Deuteronomy",
+    "duration": "PT53M19S",
+    "sermonStart": 917,
+    "description": "Dr. Gary Jackson examines Deuteronomy 18:10–12 and biblical teaching about witchcraft. He discusses the spiritual nature of forbidden practices, their various forms, and the warning to seek counsel from God and His Word instead.",
+    "points": [
+      {
+        "heading": "The worship of witchcraft",
+        "scripture": "1 Chronicles 10:13–14",
+        "startSeconds": 1222,
+        "explanation": "Jackson interprets the account of Saul's disobedience and the biblical warnings against seeking spiritual guidance through forbidden practices."
+      },
+      {
+        "heading": "The web of witchcraft",
+        "scripture": "Deuteronomy 18:10–12",
+        "startSeconds": 1801,
+        "explanation": "The sermon examines several forms of divination and related practices described in Deuteronomy and cautions believers against participating in them."
+      },
+      {
+        "heading": "The warning of witchcraft",
+        "scripture": "Isaiah 8:19–20; Galatians 5:19–20",
+        "startSeconds": 2084,
+        "explanation": "Jackson urges Christians to seek God rather than forbidden spiritual counsel and evaluate spiritual claims according to His Word."
+      }
+    ],
+    "topics": [
+      "Discernment",
+      "Spiritual Warfare",
+      "Christian Living",
+      "Scripture"
+    ]
+  },
+  {
+    "speaker": "Richard Crotts III",
+    "speakerRole": "Missionary to Papua New Guinea",
+    "date": "2023-10-22",
+    "slug": "are-you-fulfilling-your-purpose-in-life-october-22-2023",
+    "videoId": "_BphS3egxnU",
+    "title": "Are You Fulfilling Your Purpose in Life?",
+    "scripture": "John 1:6–9",
+    "scriptureBook": "John",
+    "duration": "PT1H19M54S",
+    "sermonStart": 2301,
+    "description": "Missionary Richard Crotts III preaches from John 1:6–9 about the believer's purpose. Using John the Baptist's witness to the light as an example, he calls listeners to reconciliation with God through Christ, to serve as His witnesses, and to direct others' attention to Christ rather than themselves.",
+    "points": [
+      {
+        "heading": "Be reconciled unto God",
+        "scripture": "John 1:8–9; Titus 3:5; John 3:16",
+        "startSeconds": 2596,
+        "explanation": "Crotts begins with salvation through God's mercy rather than human works, calling those who have not trusted Christ to put their faith in Him."
+      },
+      {
+        "heading": "Be a messenger sent from God",
+        "scripture": "John 1:6–7; Romans 10:14–15",
+        "startSeconds": 3021,
+        "explanation": "Like John the Baptist, believers have a responsibility to testify truthfully to the gospel and share what God has revealed, so others may hear and believe."
+      },
+      {
+        "heading": "Draw the attention of others to God",
+        "scripture": "2 Corinthians 4:5; John 3:30",
+        "startSeconds": 3963,
+        "explanation": "Crotts emphasizes proclaiming Christ rather than seeking recognition for oneself. John the Baptist's humility illustrates the goal of glorifying God."
+      }
+    ],
+    "topics": [
+      "Salvation",
+      "Evangelism",
+      "Missions",
+      "Purpose",
+      "Christian Living"
+    ]
   }
 ];
 
